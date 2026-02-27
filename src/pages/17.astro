@@ -1,0 +1,318 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Nexora | The Neural Grid" theme="dark">
+  <div class="bg-[#030305] text-[#e2e8f0] font-sans min-h-screen relative overflow-x-hidden selection:bg-cyan-500/30 selection:text-cyan-200">
+    
+    <!-- ThreeJS WebGL Background -->
+    <div id="three-canvas" class="fixed inset-0 z-0 pointer-events-none opacity-80"></div>
+
+    <!-- UI Overlay Grid Lines -->
+    <div class="fixed inset-0 z-10 pointer-events-none opacity-10 bg-[linear-gradient(rgba(255,255,255,0.1)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.1)_1px,transparent_1px)] bg-[size:4rem_4rem]"></div>
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 border-b border-white/5 bg-[#030305]/50 backdrop-blur-xl">
+      <div class="max-w-[1600px] mx-auto px-6 py-4 flex justify-between items-center">
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 rounded bg-gradient-to-br from-cyan-400 to-blue-600 flex items-center justify-center">
+            <div class="w-3 h-3 bg-[#030305] rounded-full"></div>
+          </div>
+          <span class="font-display font-medium text-xl tracking-wide text-white">NEXORA</span>
+        </div>
+        <div class="hidden md:flex gap-8 text-sm text-zinc-400 font-medium">
+          <a href="#expertise" class="hover:text-cyan-400 transition-colors">Expertise</a>
+          <a href="#impact" class="hover:text-cyan-400 transition-colors">Impact</a>
+          <a href="#agency" class="hover:text-cyan-400 transition-colors">Agency</a>
+        </div>
+        <a href="#contact" class="px-5 py-2 rounded-full border border-cyan-500/30 text-cyan-400 hover:bg-cyan-500/10 transition-colors text-sm font-medium">
+          Let's Talk
+        </a>
+      </div>
+    </header>
+
+    <main class="relative z-20">
+      
+      <!-- Hero Section -->
+      <section class="min-h-[100dvh] flex items-center pt-20 px-6 max-w-[1600px] mx-auto">
+        <div class="max-w-4xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-xs font-mono mb-8">
+            <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+            Software Architecture Studio
+          </div>
+          <h1 class="text-5xl md:text-7xl lg:text-8xl font-display tracking-tight text-white leading-[1.1] mb-8 drop-shadow-2xl">
+            We build the software that powers industry leaders.
+          </h1>
+          <p class="text-xl md:text-2xl text-zinc-400 leading-relaxed max-w-2xl mb-12 border-l-2 border-cyan-500 pl-6">
+            Nexora is a specialized development team in Ulaanbaatar crafting robust, highly scalable digital products. We turn complex requirements into elegant, high-conversion realities.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <button class="px-8 py-4 bg-cyan-600 hover:bg-cyan-500 text-white rounded-lg font-medium transition-colors shadow-[0_0_30px_-5px_rgba(8,145,178,0.5)]">
+              Explore Our Work
+            </button>
+            <button class="px-8 py-4 bg-white/5 border border-white/10 hover:bg-white/10 text-white rounded-lg font-medium transition-colors backdrop-blur-md">
+              View Our Stack
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats Bar -->
+      <section class="border-y border-white/5 bg-[#030305]/80 backdrop-blur-xl">
+        <div class="max-w-[1600px] mx-auto px-6 grid grid-cols-2 md:grid-cols-4 divide-x divide-white/5">
+          <div class="p-8 text-center">
+            <div class="text-4xl md:text-5xl font-mono text-cyan-400 mb-2">120+</div>
+            <div class="text-sm text-zinc-500 font-medium">Projects Shipped</div>
+          </div>
+          <div class="p-8 text-center">
+            <div class="text-4xl md:text-5xl font-mono text-blue-400 mb-2">99.9%</div>
+            <div class="text-sm text-zinc-500 font-medium">Uptime Guarantee</div>
+          </div>
+          <div class="p-8 text-center">
+            <div class="text-4xl md:text-5xl font-mono text-cyan-400 mb-2">&lt;1s</div>
+            <div class="text-sm text-zinc-500 font-medium">Load Times</div>
+          </div>
+          <div class="p-8 text-center">
+            <div class="text-4xl md:text-5xl font-mono text-blue-400 mb-2">5x</div>
+            <div class="text-sm text-zinc-500 font-medium">Avg. ROI</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Deep Content: Expertise -->
+      <section id="expertise" class="py-32 px-6 max-w-[1600px] mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+          <div class="lg:col-span-4 sticky top-32 self-start">
+            <h2 class="text-4xl md:text-5xl font-display text-white mb-6">Core<br/>Expertise</h2>
+            <p class="text-zinc-400 leading-relaxed mb-8">We don't just write code; we architect solutions that scale seamlessly from day one. Our cross-functional teams specialize in solving hard technical problems.</p>
+            <div class="w-full h-[1px] bg-gradient-to-r from-cyan-500 to-transparent"></div>
+          </div>
+          
+          <div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- Expertise Cards -->
+            <div class="p-8 rounded-2xl bg-white/[0.02] border border-white/[0.05] hover:border-cyan-500/30 transition-colors group">
+              <div class="w-12 h-12 rounded-xl bg-cyan-500/10 flex items-center justify-center mb-6 text-cyan-400 group-hover:scale-110 transition-transform">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+              </div>
+              <h3 class="text-2xl text-white mb-4">Web Applications</h3>
+              <p class="text-zinc-400 text-sm leading-relaxed mb-6">Complex, state-heavy Single Page Applications (SPAs) built with React, Vue, or Svelte. We ensure offline support, optimistic UI updates, and perfect state management.</p>
+              <ul class="text-xs font-mono text-zinc-500 space-y-2">
+                <li>+ Next.js / Nuxt</li>
+                <li>+ Redux / Zustand</li>
+                <li>+ PWA Integration</li>
+              </ul>
+            </div>
+
+            <div class="p-8 rounded-2xl bg-white/[0.02] border border-white/[0.05] hover:border-blue-500/30 transition-colors group">
+              <div class="w-12 h-12 rounded-xl bg-blue-500/10 flex items-center justify-center mb-6 text-blue-400 group-hover:scale-110 transition-transform">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"/></svg>
+              </div>
+              <h3 class="text-2xl text-white mb-4">Backend Infrastructure</h3>
+              <p class="text-zinc-400 text-sm leading-relaxed mb-6">Robust APIs, microservices, and massive databases. We design schemas that don't bottleneck and APIs that respond in milliseconds.</p>
+              <ul class="text-xs font-mono text-zinc-500 space-y-2">
+                <li>+ Node.js / Go / Rust</li>
+                <li>+ PostgreSQL / Redis</li>
+                <li>+ GraphQL / REST / tRPC</li>
+              </ul>
+            </div>
+
+            <div class="p-8 rounded-2xl bg-white/[0.02] border border-white/[0.05] hover:border-cyan-500/30 transition-colors group">
+              <div class="w-12 h-12 rounded-xl bg-cyan-500/10 flex items-center justify-center mb-6 text-cyan-400 group-hover:scale-110 transition-transform">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 002-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+              </div>
+              <h3 class="text-2xl text-white mb-4">Cloud & DevOps</h3>
+              <p class="text-zinc-400 text-sm leading-relaxed mb-6">Automated deployments, zero-downtime migrations, and infinite scalability using the latest serverless and container technologies.</p>
+              <ul class="text-xs font-mono text-zinc-500 space-y-2">
+                <li>+ AWS / Google Cloud</li>
+                <li>+ Docker / Kubernetes</li>
+                <li>+ CI/CD Pipelines</li>
+              </ul>
+            </div>
+
+            <div class="p-8 rounded-2xl bg-white/[0.02] border border-white/[0.05] hover:border-blue-500/30 transition-colors group">
+              <div class="w-12 h-12 rounded-xl bg-blue-500/10 flex items-center justify-center mb-6 text-blue-400 group-hover:scale-110 transition-transform">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/></svg>
+              </div>
+              <h3 class="text-2xl text-white mb-4">Design Engineering</h3>
+              <p class="text-zinc-400 text-sm leading-relaxed mb-6">Bridging the gap between Figma and code. We implement pixel-perfect, highly animated interfaces that feel alive.</p>
+              <ul class="text-xs font-mono text-zinc-500 space-y-2">
+                <li>+ Framer Motion / GSAP</li>
+                <li>+ Tailwind CSS</li>
+                <li>+ WebGL / Three.js</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Massive Case Study Block -->
+      <section class="py-32 border-y border-white/5 bg-[#030305]/80 backdrop-blur-xl relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-cyan-900/10 to-transparent pointer-events-none"></div>
+        <div class="max-w-[1600px] mx-auto px-6">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div>
+              <div class="text-cyan-400 font-mono text-sm mb-4">Featured Case Study</div>
+              <h2 class="text-5xl md:text-7xl font-display text-white mb-8">Quantum Data Analytics Platform</h2>
+              <p class="text-xl text-zinc-400 leading-relaxed mb-8">
+                We rebuilt the entire front-end and back-end architecture for a leading financial data provider. The legacy system was taking 8 seconds to load heavy data tables. We brought that down to 0.4 seconds.
+              </p>
+              <div class="grid grid-cols-2 gap-8 mb-12">
+                <div>
+                  <div class="text-3xl font-display text-white mb-1">95%</div>
+                  <div class="text-zinc-500 text-sm">Reduction in load time</div>
+                </div>
+                <div>
+                  <div class="text-3xl font-display text-white mb-1">2.4M</div>
+                  <div class="text-zinc-500 text-sm">Rows rendered instantly</div>
+                </div>
+              </div>
+              <button class="px-8 py-4 bg-white text-black rounded-lg font-medium hover:bg-zinc-200 transition-colors">
+                Read Full Technical Breakdown
+              </button>
+            </div>
+            <div class="relative">
+              <div class="aspect-square rounded-full bg-cyan-500/5 absolute -inset-8 blur-3xl"></div>
+              <div class="rounded-2xl border border-white/10 bg-[#0a0a0a] p-2 relative z-10 shadow-2xl overflow-hidden">
+                <img src="https://picsum.photos/seed/dash123/1200/900" alt="Dashboard UI" class="rounded-xl w-full h-auto opacity-80 hover:opacity-100 transition-opacity duration-500" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer CTA -->
+      <footer id="contact" class="py-32 px-6 max-w-[1600px] mx-auto text-center relative z-20">
+        <h2 class="text-5xl md:text-7xl font-display text-white mb-6 max-w-4xl mx-auto">Ready to build something extraordinary?</h2>
+        <p class="text-xl text-zinc-400 mb-12 max-w-2xl mx-auto">
+          We have limited capacity for Q3 2026. Reach out now to discuss your architecture and see if we're a fit.
+        </p>
+        <a href="mailto:hello@nexora.mn" class="inline-flex items-center gap-3 px-10 py-5 bg-gradient-to-r from-cyan-600 to-blue-600 text-white rounded-full font-medium text-lg hover:shadow-[0_0_40px_-10px_rgba(8,145,178,0.8)] transition-all hover:-translate-y-1">
+          hello@nexora.mn
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+        </a>
+        
+        <div class="mt-32 pt-8 border-t border-white/10 text-zinc-500 text-sm flex flex-col md:flex-row justify-between items-center gap-4">
+          <p>Nexora © 2026. All rights reserved.</p>
+          <div class="flex gap-6">
+            <a href="#" class="hover:text-white transition-colors">GitHub</a>
+            <a href="#" class="hover:text-white transition-colors">Twitter</a>
+            <a href="#" class="hover:text-white transition-colors">LinkedIn</a>
+          </div>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+</Layout>
+
+<script>
+  import * as THREE from 'three';
+
+  const initThree = () => {
+    const container = document.getElementById('three-canvas');
+    if (!container) return;
+
+    const scene = new THREE.Scene();
+    scene.fog = new THREE.FogExp2(0x030305, 0.001);
+
+    const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 1, 1000);
+    camera.position.z = 200;
+
+    const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    container.appendChild(renderer.domElement);
+
+    // Create interconnected network (Points + Lines)
+    const group = new THREE.Group();
+    scene.add(group);
+
+    const particleCount = 400;
+    const geometry = new THREE.BufferGeometry();
+    const positions = new Float32Array(particleCount * 3);
+    const maxRange = 400;
+
+    for (let i = 0; i < particleCount * 3; i++) {
+        positions[i] = (Math.random() - 0.5) * maxRange;
+    }
+
+    geometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+
+    const material = new THREE.PointsMaterial({
+        color: 0x06b6d4, // Cyan 500
+        size: 1.5,
+        transparent: true,
+        opacity: 0.8
+    });
+
+    const particles = new THREE.Points(geometry, material);
+    group.add(particles);
+
+    // Connect lines
+    const lineMaterial = new THREE.LineBasicMaterial({
+        color: 0x06b6d4,
+        transparent: true,
+        opacity: 0.15
+    });
+
+    // To keep it performant, we won't draw *all* lines, just a fixed geometry
+    const lineGeometry = new THREE.BufferGeometry();
+    const linePositions = [];
+
+    // Simple distance check to create lines
+    for(let i=0; i<particleCount; i++) {
+        for(let j=i+1; j<particleCount; j++) {
+            const x1 = positions[i*3];
+            const y1 = positions[i*3+1];
+            const z1 = positions[i*3+2];
+
+            const x2 = positions[j*3];
+            const y2 = positions[j*3+1];
+            const z2 = positions[j*3+2];
+
+            const dist = Math.sqrt(Math.pow(x1-x2, 2) + Math.pow(y1-y2, 2) + Math.pow(z1-z2, 2));
+
+            if(dist < 40) {
+                linePositions.push(x1, y1, z1);
+                linePositions.push(x2, y2, z2);
+            }
+        }
+    }
+
+    lineGeometry.setAttribute('position', new THREE.Float32BufferAttribute(linePositions, 3));
+    const lines = new THREE.LineSegments(lineGeometry, lineMaterial);
+    group.add(lines);
+
+    // Animation
+    let mouseX = 0;
+    let mouseY = 0;
+    
+    document.addEventListener('mousemove', (e) => {
+        mouseX = (e.clientX - window.innerWidth / 2) * 0.05;
+        mouseY = (e.clientY - window.innerHeight / 2) * 0.05;
+    });
+
+    const animate = () => {
+        requestAnimationFrame(animate);
+
+        group.rotation.x += 0.001;
+        group.rotation.y += 0.002;
+
+        camera.position.x += (mouseX - camera.position.x) * 0.05;
+        camera.position.y += (-mouseY - camera.position.y) * 0.05;
+        camera.lookAt(scene.position);
+
+        renderer.render(scene, camera);
+    };
+
+    animate();
+
+    window.addEventListener('resize', () => {
+        camera.aspect = window.innerWidth / window.innerHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+  };
+
+  initThree();
+</script>

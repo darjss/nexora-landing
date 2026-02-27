@@ -1,0 +1,164 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Nexora | Spatial Bento" theme="dark">
+  <div class="min-h-[100dvh] bg-zinc-950 text-zinc-100 overflow-x-hidden relative font-sans">
+    
+    <!-- Ambient Background Blobs -->
+    <div class="fixed inset-0 overflow-hidden pointer-events-none z-0">
+      <div class="absolute top-[-10%] left-[-10%] w-[50vw] h-[50vw] rounded-full bg-cyan-600/20 blur-[150px] mix-blend-screen animate-blob"></div>
+      <div class="absolute bottom-[-10%] right-[-10%] w-[60vw] h-[60vw] rounded-full bg-emerald-600/10 blur-[150px] mix-blend-screen animate-blob animation-delay-2000"></div>
+      <div class="absolute top-[40%] left-[60%] w-[40vw] h-[40vw] rounded-full bg-indigo-600/20 blur-[150px] mix-blend-screen animate-blob animation-delay-4000"></div>
+    </div>
+
+    <!-- Navigation Pill -->
+    <nav class="fixed top-8 left-1/2 -translate-x-1/2 z-50 w-[90%] max-w-lg">
+      <div class="backdrop-blur-xl bg-white/5 border border-white/10 rounded-full px-6 py-4 flex justify-between items-center shadow-[inset_0_1px_0_rgba(255,255,255,0.1),0_8px_32px_rgba(0,0,0,0.4)]">
+        <span class="font-display font-medium text-lg tracking-wide text-zinc-100">Nexora</span>
+        <div class="flex gap-6 text-sm text-zinc-400">
+          <a href="#" class="hover:text-cyan-400 transition-colors">Services</a>
+          <a href="#" class="hover:text-cyan-400 transition-colors">Work</a>
+          <a href="#" class="hover:text-cyan-400 transition-colors">About</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="relative z-10 pt-40 pb-32 px-4 md:px-8 max-w-[1400px] mx-auto">
+      
+      <!-- Hero Section -->
+      <div class="text-center mb-24 anim-fade-in-up">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-xs font-mono mb-8 backdrop-blur-md">
+          <span class="relative flex h-2 w-2">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-cyan-500"></span>
+          </span>
+          Accepting new projects
+        </div>
+        <h1 class="text-5xl md:text-8xl font-display tracking-tighter leading-[0.9] text-transparent bg-clip-text bg-gradient-to-b from-white via-zinc-200 to-zinc-500 mb-8 max-w-4xl mx-auto">
+          Digital experiences engineered with precision.
+        </h1>
+        <p class="text-zinc-400 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
+          Nexora is a premium software agency in Ulaanbaatar crafting highly scalable platforms, immersive web applications, and conversion-focused architectures.
+        </p>
+      </div>
+
+      <!-- Bento Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 md:grid-rows-3 gap-6 auto-rows-[250px] md:h-[900px]">
+        
+        <!-- Large Hero Card -->
+        <div class="md:col-span-2 md:row-span-2 rounded-[2.5rem] bg-white/5 backdrop-blur-md border border-white/10 shadow-[inset_0_1px_0_rgba(255,255,255,0.05),0_20px_40px_-15px_rgba(0,0,0,0.3)] p-10 relative overflow-hidden group hover:-translate-y-1 transition-transform duration-500 anim-stagger-1">
+          <div class="absolute inset-0 bg-gradient-to-br from-cyan-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          <div class="relative z-10 h-full flex flex-col justify-between">
+            <div class="w-12 h-12 rounded-2xl bg-cyan-500/20 flex items-center justify-center border border-cyan-500/30 text-cyan-400">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+            </div>
+            <div>
+              <h3 class="text-3xl font-display text-white mb-3">Enterprise Web Apps</h3>
+              <p class="text-zinc-400 text-lg leading-relaxed max-w-md">We build complex, data-heavy applications that feel weightless. React, Next.js, Astro, and sophisticated state management.</p>
+            </div>
+          </div>
+          <!-- Decorative UI Element -->
+          <div class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-1/4 w-[60%] h-[80%] rounded-2xl border border-white/10 bg-black/20 backdrop-blur-xl shadow-2xl p-6 hidden md:flex flex-col gap-4 opacity-50 group-hover:opacity-100 group-hover:translate-x-[15%] transition-all duration-700 ease-out">
+             <div class="h-4 w-1/3 bg-white/10 rounded-full"></div>
+             <div class="space-y-2">
+               <div class="h-8 w-full bg-cyan-500/20 rounded-lg"></div>
+               <div class="h-8 w-4/5 bg-white/5 rounded-lg"></div>
+               <div class="h-8 w-full bg-white/5 rounded-lg"></div>
+             </div>
+          </div>
+        </div>
+
+        <!-- Stat Card 1 -->
+        <div class="rounded-[2.5rem] bg-white/5 backdrop-blur-md border border-white/10 shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] p-10 flex flex-col justify-between hover:-translate-y-1 transition-transform duration-500 anim-stagger-2 group">
+          <p class="text-zinc-400 font-medium">Average Performance Score</p>
+          <div>
+            <div class="text-6xl font-display text-emerald-400 mb-2 group-hover:scale-105 origin-left transition-transform duration-500">99<span class="text-4xl text-emerald-600">%</span></div>
+            <div class="h-2 w-full bg-white/5 rounded-full overflow-hidden">
+              <div class="h-full bg-emerald-400 w-0 group-hover:w-[99%] transition-all duration-1000 delay-100 ease-out"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Snippet -->
+        <div class="rounded-[2.5rem] bg-white/5 backdrop-blur-md border border-white/10 shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] p-0 relative overflow-hidden group hover:-translate-y-1 transition-transform duration-500 anim-stagger-3">
+          <img src="https://picsum.photos/seed/nexora1/600/600" alt="Nexus App" class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-105 group-hover:opacity-70 transition-all duration-700" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-8">
+            <span class="text-xs font-mono text-cyan-400 mb-2 block">Case Study</span>
+            <h3 class="text-2xl font-display text-white">Nova Fintech</h3>
+          </div>
+        </div>
+
+        <!-- Wide Tech Stack Card -->
+        <div class="md:col-span-2 rounded-[2.5rem] bg-white/5 backdrop-blur-md border border-white/10 shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] p-10 flex flex-col justify-center overflow-hidden hover:-translate-y-1 transition-transform duration-500 anim-stagger-4 group relative">
+          <p class="text-zinc-400 font-medium mb-6 relative z-10">Our Engineering Stack</p>
+          <div class="flex gap-4 flex-wrap relative z-10">
+            {['React', 'TypeScript', 'Tailwind', 'Node.js', 'PostgreSQL', 'Framer Motion', 'Redis', 'AWS'].map((tech, i) => (
+              <span class="px-4 py-2 rounded-full border border-white/10 bg-white/5 text-zinc-300 text-sm font-mono backdrop-blur-md hover:bg-cyan-500/20 hover:border-cyan-500/50 hover:text-cyan-300 transition-colors cursor-default">
+                {tech}
+              </span>
+            ))}
+          </div>
+          <!-- Subtle glow effect on hover -->
+          <div class="absolute -bottom-1/2 -right-1/4 w-full h-full bg-cyan-500/10 blur-[100px] opacity-0 group-hover:opacity-100 transition-opacity duration-1000"></div>
+        </div>
+
+        <!-- CTA Card -->
+        <a href="#" class="rounded-[2.5rem] bg-gradient-to-br from-cyan-600 to-indigo-600 p-10 flex flex-col justify-between text-white shadow-[0_20px_40px_-15px_rgba(8,145,178,0.5)] hover:-translate-y-1 transition-all duration-500 anim-stagger-5 group relative overflow-hidden">
+          <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMiIgY3k9IjIiIHI9IjEiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC4xNSkiLz48L3N2Zz4=')] [mask-image:linear-gradient(to_bottom,white,transparent)] opacity-50"></div>
+          <h3 class="text-3xl font-display z-10 relative">Start your next project.</h3>
+          <div class="w-12 h-12 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center group-hover:scale-110 transition-transform duration-300 z-10 relative">
+            <svg class="w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </div>
+        </a>
+
+      </div>
+    </main>
+
+  </div>
+</Layout>
+
+<style>
+  @keyframes blob {
+    0% { transform: translate(0px, 0px) scale(1); }
+    33% { transform: translate(30px, -50px) scale(1.1); }
+    66% { transform: translate(-20px, 20px) scale(0.9); }
+    100% { transform: translate(0px, 0px) scale(1); }
+  }
+  .animate-blob {
+    animation: blob 15s infinite alternate ease-in-out;
+  }
+  .animation-delay-2000 {
+    animation-delay: 2s;
+  }
+  .animation-delay-4000 {
+    animation-delay: 4s;
+  }
+
+  /* Entrance animations */
+  .anim-fade-in-up {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+  
+  [class*="anim-stagger-"] {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  
+  .anim-stagger-1 { animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.1s forwards; }
+  .anim-stagger-2 { animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.2s forwards; }
+  .anim-stagger-3 { animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.3s forwards; }
+  .anim-stagger-4 { animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.4s forwards; }
+  .anim-stagger-5 { animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.5s forwards; }
+
+  @keyframes fadeInUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+</style>

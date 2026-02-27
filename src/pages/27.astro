@@ -1,0 +1,95 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SwarmScene from '../components/SwarmScene.jsx';
+---
+
+<Layout title="Nexora | The Swarm" theme="light">
+  <div class="bg-[#f4f4f5] text-zinc-900 min-h-screen relative overflow-x-hidden font-sans selection:bg-[#ff0044]/20 selection:text-[#ff0044]">
+    
+    <SwarmScene client:load />
+
+    <!-- Frosted Overlay to keep text readable -->
+    <div class="fixed inset-0 z-10 pointer-events-none bg-gradient-to-r from-white/80 via-white/50 to-transparent"></div>
+
+    <main class="relative z-20 min-h-[100dvh] flex flex-col justify-between p-8 md:p-16 max-w-[1600px] mx-auto">
+      <header class="flex justify-between items-center w-full">
+        <div class="font-display text-2xl font-bold tracking-tighter">NEXORA</div>
+        <div class="font-mono text-xs uppercase tracking-widest text-zinc-500">Mongolia / Worldwide</div>
+      </header>
+
+      <div class="flex flex-col gap-8 max-w-4xl py-20">
+        <h1 class="text-6xl md:text-9xl font-black font-display tracking-tighter leading-[0.8] mb-8 text-zinc-900 mix-blend-multiply">
+          Code<br/>In Motion.
+        </h1>
+        <p class="text-xl md:text-3xl font-light text-zinc-700 leading-relaxed max-w-2xl mix-blend-multiply">
+          We construct complex, highly interactive digital products. We don't just write functions, we choreograph data.
+        </p>
+        
+        <div class="mt-12 flex gap-4">
+          <a href="#about" class="px-8 py-4 bg-zinc-900 text-white font-bold uppercase tracking-widest text-sm rounded-full hover:bg-[#ff0044] transition-colors shadow-2xl">
+            Read Manifesto
+          </a>
+        </div>
+      </div>
+
+      <div class="flex justify-between items-end border-t-2 border-zinc-900/10 pt-8 mix-blend-multiply">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-16 w-full font-mono text-xs uppercase tracking-widest text-zinc-600">
+          <div>
+            <div class="text-zinc-900 font-bold mb-2">Location</div>
+            Ulaanbaatar, MN
+          </div>
+          <div>
+            <div class="text-zinc-900 font-bold mb-2">Focus</div>
+            Full-Stack / WebGL
+          </div>
+          <div class="hidden md:block">
+            <div class="text-zinc-900 font-bold mb-2">Status</div>
+            Accepting Q3 Projects
+          </div>
+          <div class="text-right">
+            <div class="text-zinc-900 font-bold mb-2">Connect</div>
+            <a href="mailto:hello@nexora.mn" class="hover:text-[#ff0044] transition-colors">hello@nexora.mn</a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <section class="relative z-20 bg-white min-h-screen py-32 px-8 md:px-16">
+      <div class="max-w-[1600px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16">
+        <div class="lg:col-span-5 lg:sticky lg:top-32 self-start">
+          <h2 class="text-4xl md:text-6xl font-display font-black mb-8">Creative Engineering at Scale.</h2>
+          <p class="text-lg text-zinc-600 leading-relaxed mb-8">
+            The gap between a beautiful Figma file and the final deployed product is usually massive. We bridge that gap using advanced mathematics, React Three Fiber, and obsessive attention to Framer Motion physics.
+          </p>
+          <div class="h-1 w-20 bg-[#ff0044]"></div>
+        </div>
+        
+        <div class="lg:col-span-7 flex flex-col gap-32">
+          <!-- Featured Case Study -->
+          <div class="group">
+            <div class="aspect-[16/10] bg-zinc-100 mb-8 overflow-hidden rounded-2xl">
+              <img src="https://picsum.photos/seed/awww3/1200/800" alt="Work" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000 ease-out" />
+            </div>
+            <div class="flex justify-between items-baseline">
+              <h3 class="text-4xl font-display font-bold group-hover:text-[#ff0044] transition-colors">Vanguard Core</h3>
+              <span class="font-mono text-sm text-zinc-400">01</span>
+            </div>
+            <p class="mt-4 text-zinc-500 font-mono text-sm uppercase tracking-widest">Financial Dashboard / Data Viz</p>
+          </div>
+
+          <div class="group">
+            <div class="aspect-[16/10] bg-zinc-100 mb-8 overflow-hidden rounded-2xl">
+              <img src="https://picsum.photos/seed/awww4/1200/800" alt="Work" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000 ease-out grayscale group-hover:grayscale-0" />
+            </div>
+            <div class="flex justify-between items-baseline">
+              <h3 class="text-4xl font-display font-bold group-hover:text-[#ff0044] transition-colors">Onyx Retail</h3>
+              <span class="font-mono text-sm text-zinc-400">02</span>
+            </div>
+            <p class="mt-4 text-zinc-500 font-mono text-sm uppercase tracking-widest">E-Commerce / Headless Shopify</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</Layout>

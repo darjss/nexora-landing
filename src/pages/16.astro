@@ -1,0 +1,296 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Nexora | Dark Matter" theme="dark">
+  <div class="bg-black text-zinc-300 font-sans min-h-screen relative selection:bg-indigo-500/30 selection:text-indigo-200">
+    
+    <!-- ThreeJS Canvas Container -->
+    <div id="canvas-container" class="fixed inset-0 z-0 pointer-events-none opacity-60"></div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 mix-blend-difference px-6 py-6 flex justify-between items-center">
+      <div class="text-2xl font-display font-bold tracking-tighter text-white">NEXORA</div>
+      <div class="hidden md:flex gap-8 text-xs font-mono uppercase tracking-widest text-zinc-400">
+        <a href="#services" class="hover:text-white transition-colors">Capabilities</a>
+        <a href="#process" class="hover:text-white transition-colors">Architecture</a>
+        <a href="#work" class="hover:text-white transition-colors">Case Studies</a>
+        <a href="#contact" class="hover:text-white transition-colors">Engage</a>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="relative z-10">
+      
+      <!-- Hero -->
+      <section class="min-h-[100dvh] flex flex-col justify-center px-6 md:px-20 max-w-7xl mx-auto pt-20">
+        <p class="text-indigo-400 font-mono text-sm mb-6 uppercase tracking-widest">[ System Initialized ]</p>
+        <h1 class="text-6xl md:text-8xl lg:text-[10rem] font-display font-black tracking-tighter leading-[0.85] text-white mb-8">
+          Engineering<br/>
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-500 via-purple-500 to-white">The Future.</span>
+        </h1>
+        <p class="text-xl md:text-3xl text-zinc-400 max-w-3xl leading-relaxed font-light mb-12">
+          We are Nexora. A specialized software development agency forging high-performance, scalable web architectures for ambitious global enterprises.
+        </p>
+        <div class="flex flex-wrap gap-6">
+          <a href="#contact" class="px-8 py-4 bg-white text-black font-medium hover:bg-zinc-200 transition-colors uppercase tracking-widest text-sm rounded-full">
+            Start a Project
+          </a>
+          <a href="#services" class="px-8 py-4 border border-zinc-700 text-white hover:border-indigo-500 transition-colors uppercase tracking-widest text-sm rounded-full backdrop-blur-sm">
+            Our Capabilities
+          </a>
+        </div>
+      </section>
+
+      <!-- Philosophy / About -->
+      <section class="py-32 px-6 md:px-20 bg-zinc-950/80 backdrop-blur-xl border-y border-zinc-900">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+          <div>
+            <h2 class="text-4xl md:text-6xl font-display font-bold text-white mb-8">Beyond Code. <br/>Pure Logic.</h2>
+            <p class="text-lg text-zinc-400 leading-relaxed mb-6">
+              Located at the intersection of rigorous computer science and elite design engineering, Nexora operates out of Ulaanbaatar to serve a global clientele. We do not believe in templates. We do not believe in bloated architectures.
+            </p>
+            <p class="text-lg text-zinc-400 leading-relaxed">
+              Every system we build is meticulously crafted from first principles. We leverage Next.js, Astro, Node.js, and advanced WebGL to deliver experiences that are not just fast, but physically tangible in their responsiveness.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="p-8 border border-zinc-800 bg-black/50 rounded-2xl">
+              <div class="text-5xl font-mono text-indigo-400 mb-2">99.9%</div>
+              <div class="text-sm text-zinc-500 uppercase tracking-widest">Uptime SLAs</div>
+            </div>
+            <div class="p-8 border border-zinc-800 bg-black/50 rounded-2xl translate-y-8">
+              <div class="text-5xl font-mono text-purple-400 mb-2">&lt;100</div>
+              <div class="text-sm text-zinc-500 uppercase tracking-widest">MS Latency</div>
+            </div>
+            <div class="p-8 border border-zinc-800 bg-black/50 rounded-2xl">
+              <div class="text-5xl font-mono text-indigo-400 mb-2">5x</div>
+              <div class="text-sm text-zinc-500 uppercase tracking-widest">Conversion Uplift</div>
+            </div>
+            <div class="p-8 border border-zinc-800 bg-black/50 rounded-2xl translate-y-8">
+              <div class="text-5xl font-mono text-purple-400 mb-2">24/7</div>
+              <div class="text-sm text-zinc-500 uppercase tracking-widest">Global Support</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section id="services" class="py-32 px-6 md:px-20 max-w-7xl mx-auto">
+        <div class="mb-20">
+          <span class="text-indigo-500 font-mono uppercase tracking-widest mb-4 block">01 / Capabilities</span>
+          <h2 class="text-5xl md:text-7xl font-display font-bold text-white">Full-Stack<br/>Dominance.</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          {[
+            { title: "Frontend Architecture", desc: "React, Next.js, Astro, and Framer Motion. We build interactive, cinematic UIs that never drop a frame." },
+            { title: "Backend Systems", desc: "Node.js, Go, and PostgreSQL. Microservices and event-driven architectures designed for massive scale." },
+            { title: "3D & WebGL", desc: "Three.js and custom shaders. We break out of the 2D DOM to create deeply immersive spatial experiences." },
+            { title: "Cloud Infrastructure", desc: "AWS, GCP, and Cloudflare. Automated CI/CD pipelines and highly resilient serverless deployments." },
+            { title: "Technical SEO", desc: "Server-side rendering, sub-second LCP, and perfect core web vitals to dominate search rankings." },
+            { title: "UI/UX Engineering", desc: "Design systems that prioritize conversion, accessibility, and high-end aesthetics without compromise." }
+          ].map((service, i) => (
+            <div class="p-10 border border-zinc-800 bg-black/40 hover:bg-zinc-900/80 transition-colors rounded-3xl group">
+              <div class="text-zinc-700 font-mono text-xl mb-6 group-hover:text-indigo-500 transition-colors">0{i+1}</div>
+              <h3 class="text-2xl font-display text-white mb-4">{service.title}</h3>
+              <p class="text-zinc-400 leading-relaxed">{service.desc}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <!-- Case Studies -->
+      <section id="work" class="py-32 px-6 md:px-20 bg-zinc-950/80 border-y border-zinc-900 backdrop-blur-xl">
+        <div class="max-w-7xl mx-auto">
+          <div class="mb-20">
+            <span class="text-indigo-500 font-mono uppercase tracking-widest mb-4 block">02 / Selected Works</span>
+            <h2 class="text-5xl md:text-7xl font-display font-bold text-white">Proof of Concept.</h2>
+          </div>
+
+          <div class="space-y-32">
+            <!-- Project 1 -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+              <div class="lg:col-span-7">
+                <div class="aspect-[16/9] overflow-hidden rounded-2xl border border-zinc-800 relative group">
+                  <div class="absolute inset-0 bg-indigo-500/20 mix-blend-overlay z-10"></div>
+                  <img src="https://picsum.photos/seed/dark1/1600/900" alt="Project 1" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" />
+                </div>
+              </div>
+              <div class="lg:col-span-5 flex flex-col justify-center">
+                <h3 class="text-4xl md:text-5xl font-display font-bold text-white mb-6">Aether Financial</h3>
+                <p class="text-xl text-zinc-400 mb-8 leading-relaxed">A complete architectural rewrite for a global fintech platform. Transitioned from legacy monolith to a globally distributed edge network.</p>
+                <ul class="space-y-4 font-mono text-sm text-zinc-500 mb-10">
+                  <li class="flex items-center gap-4"><span class="w-2 h-2 bg-indigo-500 rounded-full"></span> 300% increase in transaction speed</li>
+                  <li class="flex items-center gap-4"><span class="w-2 h-2 bg-indigo-500 rounded-full"></span> React / Node / AWS</li>
+                </ul>
+                <a href="#" class="inline-flex items-center gap-2 text-white hover:text-indigo-400 transition-colors uppercase tracking-widest text-sm border-b border-zinc-700 hover:border-indigo-400 pb-2 self-start">
+                  Read Case Study &rarr;
+                </a>
+              </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+              <div class="lg:col-span-5 flex flex-col justify-center lg:order-1 order-2">
+                <h3 class="text-4xl md:text-5xl font-display font-bold text-white mb-6">Synapse AI</h3>
+                <p class="text-xl text-zinc-400 mb-8 leading-relaxed">A high-density dashboard for an artificial intelligence training startup. Incorporating WebGL visualizations of neural pathways.</p>
+                <ul class="space-y-4 font-mono text-sm text-zinc-500 mb-10">
+                  <li class="flex items-center gap-4"><span class="w-2 h-2 bg-purple-500 rounded-full"></span> 60fps data visualizations</li>
+                  <li class="flex items-center gap-4"><span class="w-2 h-2 bg-purple-500 rounded-full"></span> Three.js / Astro / Python</li>
+                </ul>
+                <a href="#" class="inline-flex items-center gap-2 text-white hover:text-purple-400 transition-colors uppercase tracking-widest text-sm border-b border-zinc-700 hover:border-purple-400 pb-2 self-start">
+                  Read Case Study &rarr;
+                </a>
+              </div>
+              <div class="lg:col-span-7 lg:order-2 order-1">
+                <div class="aspect-[16/9] overflow-hidden rounded-2xl border border-zinc-800 relative group">
+                  <div class="absolute inset-0 bg-purple-500/20 mix-blend-overlay z-10"></div>
+                  <img src="https://picsum.photos/seed/dark2/1600/900" alt="Project 2" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Detailed Process -->
+      <section id="process" class="py-32 px-6 md:px-20 max-w-7xl mx-auto">
+        <div class="mb-20">
+          <span class="text-indigo-500 font-mono uppercase tracking-widest mb-4 block">03 / Methodology</span>
+          <h2 class="text-5xl md:text-7xl font-display font-bold text-white">How We Build.</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8 border-t border-zinc-800 pt-16">
+          <div>
+            <div class="text-4xl font-mono text-zinc-800 mb-6 font-bold">01</div>
+            <h4 class="text-2xl text-white mb-4 font-display">Discovery & Architecture</h4>
+            <p class="text-zinc-500 leading-relaxed">Deep analysis of your business logic. We draft comprehensive system architectures before writing a single line of code.</p>
+          </div>
+          <div>
+            <div class="text-4xl font-mono text-zinc-800 mb-6 font-bold">02</div>
+            <h4 class="text-2xl text-white mb-4 font-display">Design Engineering</h4>
+            <p class="text-zinc-500 leading-relaxed">Prototyping high-fidelity interfaces. We focus on conversion funnels, motion physics, and tactile UI components.</p>
+          </div>
+          <div>
+            <div class="text-4xl font-mono text-zinc-800 mb-6 font-bold">03</div>
+            <h4 class="text-2xl text-white mb-4 font-display">Sprint Execution</h4>
+            <p class="text-zinc-500 leading-relaxed">Agile development cycles with continuous integration. You get weekly deployments to staging for constant visibility.</p>
+          </div>
+          <div>
+            <div class="text-4xl font-mono text-zinc-800 mb-6 font-bold">04</div>
+            <h4 class="text-2xl text-white mb-4 font-display">Deployment & Scale</h4>
+            <p class="text-zinc-500 leading-relaxed">Rigorous load testing and QA. We deploy to edge networks ensuring global low latency and zero downtime.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final CTA & Footer -->
+      <footer id="contact" class="py-32 px-6 border-t border-zinc-900 bg-black/60 backdrop-blur-3xl relative overflow-hidden">
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+          <h2 class="text-5xl md:text-8xl font-display font-black text-white mb-8">Ready to Scale?</h2>
+          <p class="text-xl text-zinc-400 mb-12">Stop losing revenue to slow, generic websites. Let's engineer a solution that dominates your market.</p>
+          <a href="mailto:hello@nexora.mn" class="inline-block px-12 py-6 bg-indigo-600 hover:bg-indigo-500 text-white rounded-full font-bold text-lg transition-colors uppercase tracking-widest">
+            Initiate Contact
+          </a>
+        </div>
+        
+        <div class="max-w-7xl mx-auto mt-32 pt-8 border-t border-zinc-800 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-mono text-zinc-600 uppercase tracking-widest">
+          <div>&copy; 2026 Nexora Agency</div>
+          <div>Ulaanbaatar, MN &mdash; Global Reach</div>
+          <div>System Status: <span class="text-green-500">Operational</span></div>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+</Layout>
+
+<script>
+  import * as THREE from 'three';
+
+  const initThree = () => {
+    const container = document.getElementById('canvas-container');
+    if (!container) return;
+
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+    const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
+    
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    container.appendChild(renderer.domElement);
+
+    // Particle System
+    const particlesGeometry = new THREE.BufferGeometry();
+    const particlesCount = 2000;
+    
+    const posArray = new Float32Array(particlesCount * 3);
+    for(let i = 0; i < particlesCount * 3; i++) {
+        posArray[i] = (Math.random() - 0.5) * 10;
+    }
+    
+    particlesGeometry.setAttribute('position', new THREE.BufferAttribute(posArray, 3));
+    
+    const material = new THREE.PointsMaterial({
+        size: 0.015,
+        color: 0x6366f1, // Indigo 500
+        transparent: true,
+        opacity: 0.8,
+        blending: THREE.AdditiveBlending
+    });
+    
+    const particlesMesh = new THREE.Points(particlesGeometry, material);
+    scene.add(particlesMesh);
+
+    camera.position.z = 3;
+
+    // Mouse interaction
+    let mouseX = 0;
+    let mouseY = 0;
+    
+    document.addEventListener('mousemove', (event) => {
+        mouseX = event.clientX / window.innerWidth - 0.5;
+        mouseY = event.clientY / window.innerHeight - 0.5;
+    });
+
+    const clock = new THREE.Clock();
+
+    const animate = () => {
+        requestAnimationFrame(animate);
+        const elapsedTime = clock.getElapsedTime();
+
+        // Slow rotation
+        particlesMesh.rotation.y = elapsedTime * 0.05;
+        particlesMesh.rotation.x = elapsedTime * 0.02;
+
+        // Mouse parallax
+        particlesMesh.position.x += (mouseX * 0.5 - particlesMesh.position.x) * 0.05;
+        particlesMesh.position.y += (-mouseY * 0.5 - particlesMesh.position.y) * 0.05;
+
+        // Wave effect
+        const positions = particlesGeometry.attributes.position.array;
+        for(let i = 0; i < particlesCount; i++) {
+            const i3 = i * 3;
+            const x = positions[i3];
+            const y = positions[i3 + 1];
+            // Animate Z based on X and Y and time
+            positions[i3 + 2] = Math.sin(x + elapsedTime) * Math.cos(y + elapsedTime) * 0.5;
+        }
+        particlesGeometry.attributes.position.needsUpdate = true;
+
+        renderer.render(scene, camera);
+    };
+
+    animate();
+
+    window.addEventListener('resize', () => {
+        camera.aspect = window.innerWidth / window.innerHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+  };
+
+  // Run on client
+  initThree();
+</script>

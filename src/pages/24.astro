@@ -1,0 +1,126 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const dataPoints = [
+  { label: "SYS_UPTIME", val: "99.999%" },
+  { label: "LATENCY", val: "12ms" },
+  { label: "DEPLOYS_DAY", val: "42" },
+  { label: "COFFEE_INTAKE", val: "ERR_OVERFLOW" }
+];
+---
+
+<Layout title="Nexora | CLI Hacker Brutalism" theme="dark">
+  <main class="min-h-screen bg-black text-white font-mono selection:bg-[#CCFF00] selection:text-black p-4 md:p-8">
+    <div class="border-4 border-white min-h-[calc(100vh-4rem)] p-1 relative flex flex-col">
+      <!-- Inner Border -->
+      <div class="border-2 border-white flex-grow flex flex-col">
+        
+        <!-- Header -->
+        <header class="border-b-4 border-white p-4 md:p-6 flex flex-col md:flex-row justify-between items-start md:items-center gap-4 bg-black relative z-10">
+          <div class="flex items-center gap-4">
+            <div class="w-4 h-4 bg-[#CCFF00] animate-pulse"></div>
+            <h1 class="text-3xl md:text-5xl font-black tracking-widest uppercase">NEXORA_</h1>
+          </div>
+          <div class="text-[#CCFF00] text-sm md:text-base border-2 border-[#CCFF00] px-4 py-2 uppercase">
+            STATUS: ROOT_ACCESS_GRANTED
+          </div>
+        </header>
+
+        <!-- Main Content Split -->
+        <div class="flex-grow grid grid-cols-1 lg:grid-cols-12 divide-y-4 lg:divide-y-0 lg:divide-x-4 divide-white">
+          
+          <!-- Left Col: Code & Copy -->
+          <div class="lg:col-span-8 p-6 md:p-12 flex flex-col justify-center relative overflow-hidden bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-zinc-900 to-black">
+            <div class="absolute inset-0 opacity-10 pointer-events-none overflow-hidden">
+              <pre class="text-[#CCFF00] text-xs p-4">
+{`function initNexora() {
+  const power = MAX_INT;
+  while(true) {
+    buildSoftware();
+    shipFast();
+    generateRevenue();
+  }
+}
+// SYSTEM CORE LOADED...`}
+              </pre>
+            </div>
+            
+            <h2 class="text-[8vw] lg:text-[5vw] leading-none font-black uppercase mb-8 relative z-10">
+              Escape <br/>
+              <span class="text-black bg-[#CCFF00] px-2 mix-blend-screen">The Matrix</span><br/>
+              of bad code.
+            </h2>
+            <p class="text-xl md:text-2xl max-w-[40ch] mb-12 relative z-10">
+              We are a collective of elite engineers. We do not use templates. We write raw code that scales infinitely.
+            </p>
+            <div class="relative z-10 flex gap-4 flex-wrap">
+              <a href="#init" class="bg-white text-black font-black text-2xl uppercase px-8 py-4 hover:bg-[#CCFF00] transition-colors flex items-center gap-4">
+                <span>[ EXECUTE ]</span>
+                <span class="text-4xl leading-none">→</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Col: System Stats -->
+          <div class="lg:col-span-4 bg-black flex flex-col">
+            <div class="p-6 border-b-4 border-white bg-zinc-900">
+              <h3 class="text-2xl font-bold text-[#CCFF00]">> SYSTEM_METRICS</h3>
+            </div>
+            <div class="p-6 flex-grow flex flex-col gap-6">
+              {dataPoints.map(pt => (
+                <div class="flex flex-col gap-1">
+                  <div class="text-zinc-500 text-sm">[{pt.label}]</div>
+                  <div class="text-3xl font-black">{pt.val}</div>
+                  <div class="w-full h-1 bg-zinc-800 mt-2">
+                    <div class="h-full bg-white" style={`width: ${Math.random() * 50 + 50}%`}></div>
+                  </div>
+                </div>
+              ))}
+            </div>
+            <div class="p-6 border-t-4 border-white">
+              <div class="text-sm text-zinc-500 mb-4">LATEST_DEPLOYMENTS</div>
+              <ul class="space-y-4">
+                <li class="flex items-center gap-4 hover:text-[#CCFF00] cursor-pointer transition-colors">
+                  <span class="opacity-50">01</span>
+                  <span class="underline decoration-2 underline-offset-4">PROJECT_OMEGA</span>
+                </li>
+                <li class="flex items-center gap-4 hover:text-[#CCFF00] cursor-pointer transition-colors">
+                  <span class="opacity-50">02</span>
+                  <span class="underline decoration-2 underline-offset-4">NEXUS_FINANCE</span>
+                </li>
+                <li class="flex items-center gap-4 hover:text-[#CCFF00] cursor-pointer transition-colors">
+                  <span class="opacity-50">03</span>
+                  <span class="underline decoration-2 underline-offset-4">QUANTUM_API</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Footer Ticker -->
+        <footer class="border-t-4 border-white bg-[#CCFF00] text-black p-2 overflow-hidden flex font-black">
+          <div class="animate-[marquee_15s_linear_infinite] whitespace-nowrap flex gap-8 text-xl">
+            <span>PING 127.0.0.1 (127.0.0.1): 56 data bytes</span>
+            <span>64 bytes from 127.0.0.1: icmp_seq=0 ttl=64 time=0.042 ms</span>
+            <span>PING 127.0.0.1 (127.0.0.1): 56 data bytes</span>
+            <span>64 bytes from 127.0.0.1: icmp_seq=0 ttl=64 time=0.042 ms</span>
+          </div>
+        </footer>
+      </div>
+      
+      <!-- Corner Accents -->
+      <div class="absolute top-0 left-0 w-8 h-8 border-t-8 border-l-8 border-[#CCFF00]"></div>
+      <div class="absolute top-0 right-0 w-8 h-8 border-t-8 border-r-8 border-[#CCFF00]"></div>
+      <div class="absolute bottom-0 left-0 w-8 h-8 border-b-8 border-l-8 border-[#CCFF00]"></div>
+      <div class="absolute bottom-0 right-0 w-8 h-8 border-b-8 border-r-8 border-[#CCFF00]"></div>
+    </div>
+  </main>
+</Layout>
+
+<style>
+  @keyframes marquee {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-50%); }
+  }
+</style>

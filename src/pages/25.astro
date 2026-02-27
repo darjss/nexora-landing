@@ -1,0 +1,83 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Nexora | Pastel Collage" theme="light">
+  <main class="min-h-[100dvh] bg-[#FDF4FF] text-black font-sans selection:bg-[#FF3366] selection:text-white overflow-hidden relative">
+    
+    <!-- Abstract Background Shapes -->
+    <div class="absolute top-[-10%] left-[-10%] w-[50vw] h-[50vw] rounded-full bg-[#E0F2FE] blur-3xl opacity-60 pointer-events-none"></div>
+    <div class="absolute bottom-[-10%] right-[-10%] w-[60vw] h-[60vw] rounded-full bg-[#FEF08A] blur-3xl opacity-60 pointer-events-none"></div>
+
+    <div class="max-w-[1400px] mx-auto px-6 py-12 relative z-10 min-h-screen flex flex-col">
+      
+      <!-- Header -->
+      <header class="flex justify-between items-center z-50 relative">
+        <div class="text-4xl font-display font-black tracking-tighter">nxra.</div>
+        <button class="bg-black text-white rounded-full px-8 py-4 font-mono font-bold hover:scale-105 transition-transform">
+          WORK WITH US
+        </button>
+      </header>
+
+      <!-- Hero Collage -->
+      <section class="flex-grow flex items-center justify-center relative mt-12 md:mt-0">
+        
+        <!-- Center Text -->
+        <div class="text-center relative z-20 mix-blend-darken">
+          <h1 class="font-display text-[15vw] md:text-[10vw] leading-[0.8] font-black tracking-tighter text-[#FF3366]">
+            WE MAKE<br/>
+            <span class="text-black">INTERNET</span><br/>
+            ART.
+          </h1>
+          <p class="mt-8 font-mono text-xl max-w-[30ch] mx-auto font-bold bg-white/50 backdrop-blur-md p-4 rounded-3xl border-2 border-black/10">
+            A software agency for brands that want to stand out, not fit in.
+          </p>
+        </div>
+
+        <!-- Floating Elements -->
+        <div class="absolute top-[10%] left-[5%] md:left-[15%] w-48 h-64 bg-[#3B82F6] rounded-[3rem] rotate-[-12deg] border-4 border-black shadow-[8px_8px_0_0_#000] hover:rotate-0 hover:z-30 transition-all duration-500 overflow-hidden flex items-center justify-center">
+          <img src="https://picsum.photos/seed/neo1/400/600" class="w-full h-full object-cover mix-blend-overlay opacity-50" alt="App UI">
+          <span class="absolute font-display font-black text-4xl text-white mix-blend-difference">APP</span>
+        </div>
+
+        <div class="absolute bottom-[10%] right-[5%] md:right-[15%] w-56 h-56 bg-[#10B981] rounded-full rotate-[15deg] border-4 border-black shadow-[8px_8px_0_0_#000] hover:rotate-0 hover:scale-110 hover:z-30 transition-all duration-500 overflow-hidden flex items-center justify-center">
+          <img src="https://picsum.photos/seed/neo2/400/400" class="w-full h-full object-cover mix-blend-overlay opacity-50" alt="Web UI">
+          <span class="absolute font-display font-black text-4xl text-white mix-blend-difference">WEB</span>
+        </div>
+
+        <div class="absolute top-[40%] right-[5%] md:right-[10%] w-32 h-32 bg-[#F59E0B] rotate-[45deg] border-4 border-black shadow-[8px_8px_0_0_#000] flex items-center justify-center">
+          <span class="font-mono font-black text-2xl -rotate-45">100%</span>
+        </div>
+
+        <div class="absolute bottom-[20%] left-[10%] md:left-[20%] w-40 h-16 bg-white rounded-full border-4 border-black shadow-[4px_4px_0_0_#000] flex items-center justify-center -rotate-6">
+          <span class="font-mono font-bold text-lg">CRAZY FAST ⚡</span>
+        </div>
+        
+      </section>
+
+      <!-- Footer Grid -->
+      <footer class="mt-auto grid grid-cols-1 md:grid-cols-3 gap-6 pt-12">
+        <div class="bg-white rounded-[2rem] p-8 border-4 border-black shadow-[8px_8px_0_0_rgba(0,0,0,0.1)] hover:shadow-[8px_8px_0_0_#000] transition-shadow">
+          <h3 class="font-display font-black text-3xl mb-4">DESIGN</h3>
+          <ul class="font-mono font-bold space-y-2">
+            <li>→ UI/UX</li>
+            <li>→ BRANDING</li>
+            <li>→ 3D/WEBGL</li>
+          </ul>
+        </div>
+        <div class="bg-[#FF3366] text-white rounded-[2rem] p-8 border-4 border-black shadow-[8px_8px_0_0_rgba(0,0,0,0.1)] hover:shadow-[8px_8px_0_0_#000] transition-shadow">
+          <h3 class="font-display font-black text-3xl mb-4">CODE</h3>
+          <ul class="font-mono font-bold space-y-2">
+            <li>→ FRONTEND</li>
+            <li>→ BACKEND</li>
+            <li>→ MOBILE APPS</li>
+          </ul>
+        </div>
+        <div class="bg-black text-white rounded-[2rem] p-8 border-4 border-black flex flex-col justify-center items-center text-center shadow-[8px_8px_0_0_rgba(0,0,0,0.1)] hover:shadow-[8px_8px_0_0_#FF3366] transition-shadow">
+          <h3 class="font-display font-black text-4xl mb-2">TALK?</h3>
+          <a href="#" class="font-mono font-bold underline decoration-2 underline-offset-4 hover:text-[#FF3366] transition-colors">HELLO@NEXORA.COM</a>
+        </div>
+      </footer>
+    </div>
+  </main>
+</Layout>

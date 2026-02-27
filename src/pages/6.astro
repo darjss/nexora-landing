@@ -1,0 +1,116 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Nexora | High-End Engineering" theme="light">
+
+  <div class="bg-zinc-50 text-zinc-900 selection:bg-emerald-500/20 overflow-x-hidden scroll-smooth">
+    
+    <nav class="fixed top-0 left-0 right-0 z-50 mix-blend-difference pointer-events-none p-6 md:p-12 flex justify-between items-center">
+      <div class="text-2xl font-display font-bold text-white tracking-tighter pointer-events-auto">Nexora.</div>
+      <button class="pointer-events-auto bg-white text-black px-6 py-3 rounded-full font-medium tracking-tight hover:scale-95 active:scale-[0.98] transition-transform duration-300 ease-out">
+        Start Project
+      </button>
+    </nav>
+
+    <main class="min-h-[100dvh] w-full grid grid-cols-1 lg:grid-cols-2">
+      <!-- Left: Sticky Hero -->
+      <section class="h-[100dvh] sticky top-0 bg-zinc-950 text-white p-6 md:p-12 lg:p-24 flex flex-col justify-center">
+        <div class="animate-fade-in-up">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-zinc-800 bg-zinc-900/50 text-emerald-400 text-sm font-medium mb-8">
+            <span class="relative flex h-2 w-2">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+            </span>
+            Accepting new clients
+          </div>
+          <h1 class="text-6xl md:text-8xl font-display font-bold tracking-tighter leading-[0.9] mb-8">
+            We build<br/>
+            <span class="text-zinc-500">software that</span><br/>
+            outperforms.
+          </h1>
+          <p class="text-zinc-400 text-lg md:text-xl max-w-md leading-relaxed font-light mb-12">
+            Nexora is an elite engineering agency. We architect digital interfaces and systems overriding default expectations with rigorous, metric-based design.
+          </p>
+          
+          <div class="flex items-center gap-4">
+            <div class="flex -space-x-4">
+              <img src="https://picsum.photos/seed/nex1/100/100" alt="Avatar" class="w-12 h-12 rounded-full border-2 border-zinc-950 object-cover" />
+              <img src="https://picsum.photos/seed/nex2/100/100" alt="Avatar" class="w-12 h-12 rounded-full border-2 border-zinc-950 object-cover grayscale" />
+              <img src="https://picsum.photos/seed/nex3/100/100" alt="Avatar" class="w-12 h-12 rounded-full border-2 border-zinc-950 object-cover" />
+            </div>
+            <div class="text-sm text-zinc-500 leading-tight">
+              Trusted by <span class="text-zinc-300 font-medium">40+</span><br/>fast-scaling startups
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right: Scrollable Bento -->
+      <section class="p-4 md:p-8 lg:p-12 bg-zinc-50 flex flex-col justify-center min-h-[100dvh]">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 auto-rows-[240px] pt-24 lg:pt-0">
+          
+          <!-- Bento Item 1 -->
+          <div class="md:col-span-2 group relative bg-white rounded-[2rem] p-8 border border-zinc-200/60 shadow-[0_8px_30px_rgb(0,0,0,0.04)] overflow-hidden transition-all duration-500 hover:-translate-y-1 hover:shadow-[0_20px_40px_rgb(0,0,0,0.08)]">
+            <div class="absolute inset-0 bg-gradient-to-br from-emerald-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            <h3 class="text-2xl font-display font-bold tracking-tight mb-2 relative z-10">High-Velocity Shipping</h3>
+            <p class="text-zinc-500 relative z-10">From concept to production in weeks, not months. We leverage bleeding-edge stacks.</p>
+            
+            <!-- Abstract decorative element -->
+            <div class="absolute right-0 bottom-0 translate-x-1/4 translate-y-1/4 w-64 h-64 bg-zinc-100 rounded-full mix-blend-multiply filter blur-3xl group-hover:bg-emerald-100 transition-colors duration-700"></div>
+          </div>
+
+          <!-- Bento Item 2 -->
+          <div class="group relative bg-zinc-950 rounded-[2rem] p-8 overflow-hidden transition-all duration-500 hover:-translate-y-1 hover:shadow-xl">
+            <!-- Liquid glass inner border -->
+            <div class="absolute inset-0 rounded-[2rem] shadow-[inset_0_1px_0_rgba(255,255,255,0.1)] border border-white/5 pointer-events-none"></div>
+            
+            <h3 class="text-white text-xl font-display font-bold tracking-tight mb-2">Technical SEO</h3>
+            <p class="text-zinc-400 text-sm">Lighthouse scores 100/100 as the baseline.</p>
+            <div class="mt-8 flex items-end gap-2">
+              <span class="text-5xl font-display font-bold text-emerald-400">100</span>
+              <span class="text-zinc-500 pb-1">%</span>
+            </div>
+          </div>
+
+          <!-- Bento Item 3 -->
+          <div class="group relative bg-white rounded-[2rem] p-8 border border-zinc-200/60 shadow-[0_8px_30px_rgb(0,0,0,0.04)] overflow-hidden transition-all duration-500 hover:-translate-y-1 hover:shadow-xl">
+            <h3 class="text-zinc-900 text-xl font-display font-bold tracking-tight mb-2">Systems Architecture</h3>
+            <p class="text-zinc-500 text-sm">Resilient and highly available.</p>
+            
+            <div class="absolute bottom-6 right-6 w-16 h-16 border border-zinc-200 rounded-full flex items-center justify-center group-hover:rotate-45 transition-transform duration-500">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-zinc-900"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </div>
+          </div>
+
+          <!-- Bento Item 4 -->
+          <div class="md:col-span-2 group relative bg-zinc-200/50 rounded-[2rem] p-8 overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-emerald-400 to-emerald-600 scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-700 ease-out"></div>
+            <h3 class="text-2xl font-display font-bold tracking-tight mb-2">Conversion Engineered</h3>
+            <p class="text-zinc-600 max-w-sm">We don't just build pretty sites. We build sales engines optimized for acquisition.</p>
+          </div>
+
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+</Layout>
+
+<style>
+  .animate-fade-in-up {
+    animation: fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+  
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+</style>

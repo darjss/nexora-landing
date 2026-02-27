@@ -1,0 +1,120 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const projects = [
+  { name: 'KINETIC', client: 'FINTECH INC', desc: 'Realtime data visualization engine.', year: '2025' },
+  { name: 'VELOCITY', client: 'RETAIL CORP', desc: 'High-conversion e-commerce storefront.', year: '2024' },
+  { name: 'ZENITH', client: 'WEB3 LLC', desc: 'Blockchain infrastructure & wallet.', year: '2025' },
+  { name: 'APEX', client: 'STARTUP CO', desc: 'AI-powered marketing automation.', year: '2026' }
+];
+---
+
+<Layout title="Nexora | Industrial Brutalism" theme="light">
+  <main class="min-h-screen bg-[#FFF500] text-black font-sans selection:bg-black selection:text-[#FFF500] overflow-hidden">
+    <!-- Navbar -->
+    <nav class="flex justify-between items-center border-b-[6px] border-black p-6 md:p-8 bg-[#FFF500] sticky top-0 z-50">
+      <div class="font-display text-4xl font-black uppercase tracking-tighter">Nexora.</div>
+      <div class="hidden md:flex gap-8 font-mono text-lg font-bold">
+        <a href="#work" class="hover:underline decoration-[4px] underline-offset-4">Work</a>
+        <a href="#about" class="hover:underline decoration-[4px] underline-offset-4">About</a>
+        <a href="#contact" class="hover:underline decoration-[4px] underline-offset-4">Contact</a>
+      </div>
+      <a href="#contact" class="px-6 py-3 border-[4px] border-black bg-white font-mono font-bold text-lg shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:shadow-none hover:translate-x-[6px] hover:translate-y-[6px] transition-all">
+        HIRE US
+      </a>
+    </nav>
+
+    <!-- Hero -->
+    <header class="border-b-[6px] border-black relative">
+      <div class="grid grid-cols-1 md:grid-cols-12">
+        <div class="md:col-span-8 p-8 md:p-16 border-b-[6px] md:border-b-0 md:border-r-[6px] border-black flex flex-col justify-center">
+          <h1 class="font-display text-[15vw] md:text-[8vw] leading-[0.85] font-black uppercase tracking-tighter mb-8">
+            We Build <br/>
+            <span class="bg-black text-[#FFF500] px-4">Software.</span>
+          </h1>
+          <p class="font-mono text-xl md:text-3xl max-w-[30ch] font-bold leading-tight">
+            No fluff. No generic templates. Just raw, unadulterated performance that prints money.
+          </p>
+        </div>
+        <div class="md:col-span-4 bg-black text-white p-8 md:p-16 flex flex-col justify-between">
+          <div class="font-mono text-4xl font-bold mb-12">
+            <span class="text-[#FFF500]">*</span> STATUS: <br/> ACCEPTING NEW PROJECTS
+          </div>
+          <div>
+            <div class="text-sm font-mono opacity-70 mb-2">LOCATION</div>
+            <div class="font-display text-2xl font-bold">ULAANBAATAR, MONGOLIA</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Marquee -->
+    <div class="border-b-[6px] border-black bg-white overflow-hidden py-4 flex whitespace-nowrap">
+      <div class="animate-[marquee_10s_linear_infinite] font-display text-4xl font-black uppercase flex gap-8 items-center">
+        <span>DEVELOPMENT</span> <span>★</span>
+        <span>DESIGN</span> <span>★</span>
+        <span>ARCHITECTURE</span> <span>★</span>
+        <span>OPTIMIZATION</span> <span>★</span>
+        <span>DEVELOPMENT</span> <span>★</span>
+        <span>DESIGN</span> <span>★</span>
+        <span>ARCHITECTURE</span> <span>★</span>
+        <span>OPTIMIZATION</span> <span>★</span>
+      </div>
+    </div>
+
+    <!-- Work Section -->
+    <section id="work" class="p-8 md:p-16 border-b-[6px] border-black bg-[#F4F4F4]">
+      <div class="flex justify-between items-end mb-16 border-b-[6px] border-black pb-8">
+        <h2 class="font-display text-6xl md:text-8xl font-black uppercase">Selected Work</h2>
+        <span class="font-mono text-2xl font-bold hidden md:block">[04 PROJECTS]</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16">
+        {projects.map((project, i) => (
+          <div class="group cursor-pointer">
+            <div class="w-full aspect-[4/3] border-[6px] border-black bg-[#FFF500] mb-6 shadow-[12px_12px_0px_0px_rgba(0,0,0,1)] group-hover:shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] group-hover:translate-x-[8px] group-hover:translate-y-[8px] transition-all relative overflow-hidden flex items-center justify-center">
+              <span class="font-display text-6xl font-black opacity-20 absolute rotate-[-45deg] scale-150 mix-blend-overlay">{project.name}</span>
+              <img src={`https://picsum.photos/seed/${project.name}/800/600`} alt={project.name} class="w-full h-full object-cover mix-blend-luminosity opacity-80 group-hover:opacity-100 transition-opacity" />
+            </div>
+            <div class="flex justify-between items-start font-mono font-bold">
+              <div>
+                <div class="text-xl mb-1">{project.name} — {project.client}</div>
+                <div class="text-sm uppercase opacity-70">{project.desc}</div>
+              </div>
+              <div class="text-xl">{project.year}</div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-black text-[#FFF500] p-8 md:p-16">
+      <h2 class="font-display text-[10vw] leading-[0.8] font-black uppercase mb-12">
+        Let's <br/> F*cking <br/> Go.
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12 font-mono text-xl font-bold border-t-[6px] border-[#FFF500] pt-12">
+        <div>
+          <div class="mb-4 text-white">EMAIL</div>
+          <a href="#" class="hover:bg-[#FFF500] hover:text-black px-2 -ml-2 transition-colors">HELLO@NEXORA.DEV</a>
+        </div>
+        <div>
+          <div class="mb-4 text-white">SOCIAL</div>
+          <a href="#" class="block hover:bg-[#FFF500] hover:text-black px-2 -ml-2 transition-colors w-max">TWITTER / X</a>
+          <a href="#" class="block hover:bg-[#FFF500] hover:text-black px-2 -ml-2 transition-colors w-max mt-2">LINKEDIN</a>
+        </div>
+        <div class="text-right text-white">
+          © 2026 NEXORA.<br/>
+          ALL RIGHTS RESERVED.
+        </div>
+      </div>
+    </footer>
+  </main>
+</Layout>
+
+<style>
+  @keyframes marquee {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-50%); }
+  }
+</style>

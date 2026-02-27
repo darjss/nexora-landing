@@ -1,0 +1,147 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Nexora | System Console" theme="dark">
+  <div class="min-h-[100dvh] bg-[#050505] text-[#9ca3af] font-mono selection:bg-amber-500/30 selection:text-amber-300 relative overflow-hidden">
+    
+    <!-- CRT Overlay -->
+    <div class="fixed inset-0 pointer-events-none z-50 opacity-[0.03] mix-blend-overlay bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0IiBoZWlnaHQ9IjQiPjxyZWN0IHdpZHRoPSI0IiBoZWlnaHQ9IjQiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iMC4wNSIvPjwvc3ZnPg==')]"></div>
+
+    <!-- Top Status Bar -->
+    <header class="fixed top-0 left-0 right-0 z-40 bg-[#050505] border-b border-zinc-800/50 flex justify-between items-center px-4 py-2 text-xs">
+      <div class="flex gap-4 items-center">
+        <span class="text-amber-500 font-bold animate-pulse">● SYS.ONLINE</span>
+        <span class="hidden md:inline">NEXORA_CORE_v2.0.4</span>
+      </div>
+      <div class="flex gap-6 items-center">
+        <span class="hidden md:inline text-zinc-600">CPU: 12%</span>
+        <span class="hidden md:inline text-zinc-600">MEM: 4.2GB</span>
+        <span class="text-amber-500">106° 54' 19" E</span>
+      </div>
+    </header>
+
+    <main class="pt-20 pb-16 px-4 md:px-8 max-w-[1600px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-4">
+      
+      <!-- Left Column / Hero Console -->
+      <section class="lg:col-span-4 flex flex-col gap-4 h-full">
+        <!-- Terminal Boot Block -->
+        <div class="border border-zinc-800/50 bg-[#0a0a0a] p-6 relative group hover:border-amber-500/30 transition-colors">
+          <div class="absolute top-0 left-0 w-2 h-2 border-t border-l border-amber-500"></div>
+          <div class="absolute top-0 right-0 w-2 h-2 border-t border-r border-amber-500"></div>
+          <div class="absolute bottom-0 left-0 w-2 h-2 border-b border-l border-amber-500"></div>
+          <div class="absolute bottom-0 right-0 w-2 h-2 border-b border-r border-amber-500"></div>
+          
+          <h1 class="text-amber-500 text-3xl font-bold mb-4 tracking-tight uppercase">Nexora</h1>
+          <p class="text-sm leading-relaxed mb-6 text-zinc-400">
+            > INITIALIZING DEVELOPMENT PROTOCOLS...<br/>
+            > LOCATION: ULAANBAATAR, MONGOLIA<br/>
+            > MISSION: HIGH-CONVERSION SOFTWARE<br/>
+            > STATUS: <span class="text-green-500">READY_FOR_DEPLOYMENT</span>
+          </p>
+          <div class="flex gap-4 text-xs">
+            <button class="bg-amber-500/10 text-amber-500 border border-amber-500/50 px-4 py-2 hover:bg-amber-500 hover:text-black transition-colors uppercase font-bold tracking-widest">
+              [ Connect ]
+            </button>
+          </div>
+        </div>
+
+        <!-- System Logs / Stack -->
+        <div class="border border-zinc-800/50 bg-[#0a0a0a] p-6 flex-grow relative group hover:border-zinc-700 transition-colors flex flex-col">
+          <div class="text-xs text-zinc-600 mb-4 border-b border-zinc-800/50 pb-2 uppercase tracking-widest">Dependencies_Loaded</div>
+          <div class="flex-grow space-y-2 text-sm">
+             <div class="flex justify-between"><span>[pkg] react</span><span class="text-zinc-600">v18.3.1</span></div>
+             <div class="flex justify-between"><span>[pkg] next</span><span class="text-zinc-600">v14.2.0</span></div>
+             <div class="flex justify-between"><span>[pkg] tailwindcss</span><span class="text-amber-500">v4.0.0</span></div>
+             <div class="flex justify-between"><span>[pkg] postgres</span><span class="text-zinc-600">v15.0</span></div>
+             <div class="flex justify-between"><span>[pkg] redis</span><span class="text-zinc-600">v7.2</span></div>
+             <div class="mt-4 pt-4 border-t border-zinc-800/50 text-xs text-zinc-500">
+               ~> Executing build pipeline...<br/>
+               ~> Optimizing assets...<br/>
+               <span class="text-green-500">~> Build successful in 4.2s</span>
+             </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Column / Project Matrix -->
+      <section class="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-4">
+        
+        <!-- Module 1 -->
+        <a href="#" class="block border border-zinc-800/50 bg-[#0a0a0a] p-4 group relative hover:border-amber-500/50 transition-colors h-[300px] flex flex-col justify-between overflow-hidden">
+          <div class="absolute right-0 bottom-0 text-[10rem] font-bold text-zinc-900/30 leading-none -mb-8 -mr-4 pointer-events-none group-hover:text-amber-500/5 transition-colors">01</div>
+          <div>
+            <div class="flex justify-between items-center mb-4 text-xs">
+              <span class="bg-zinc-800/50 text-zinc-300 px-2 py-1">SYS.001</span>
+              <span class="text-amber-500 flex items-center gap-2">
+                <span class="w-1.5 h-1.5 bg-amber-500 rounded-full animate-ping"></span> Live
+              </span>
+            </div>
+            <h3 class="text-xl text-zinc-100 font-bold uppercase mb-2 group-hover:text-amber-500 transition-colors">Quantum Pay API</h3>
+            <p class="text-sm text-zinc-500">Financial routing infrastructure handling 10k+ TPS with multi-region failover.</p>
+          </div>
+          <div class="flex gap-2 text-xs">
+            <span class="border border-zinc-800 px-2 py-0.5">Go</span>
+            <span class="border border-zinc-800 px-2 py-0.5">Kafka</span>
+          </div>
+        </a>
+
+        <!-- Module 2 -->
+        <a href="#" class="block border border-zinc-800/50 bg-[#0a0a0a] p-4 group relative hover:border-amber-500/50 transition-colors h-[300px] flex flex-col justify-between overflow-hidden">
+          <div class="absolute right-0 bottom-0 text-[10rem] font-bold text-zinc-900/30 leading-none -mb-8 -mr-4 pointer-events-none group-hover:text-amber-500/5 transition-colors">02</div>
+          <div>
+            <div class="flex justify-between items-center mb-4 text-xs">
+              <span class="bg-zinc-800/50 text-zinc-300 px-2 py-1">SYS.002</span>
+              <span class="text-zinc-600">Archived</span>
+            </div>
+            <h3 class="text-xl text-zinc-100 font-bold uppercase mb-2 group-hover:text-amber-500 transition-colors">Atlas Logistics</h3>
+            <p class="text-sm text-zinc-500">Fleet tracking dashboard with real-time WebSocket telemetry and geospatial rendering.</p>
+          </div>
+          <div class="flex gap-2 text-xs">
+            <span class="border border-zinc-800 px-2 py-0.5">React</span>
+            <span class="border border-zinc-800 px-2 py-0.5">WebSockets</span>
+          </div>
+        </a>
+
+        <!-- Module 3 (Wide) -->
+        <div class="md:col-span-2 border border-zinc-800/50 bg-[#0a0a0a] p-6 relative group overflow-hidden">
+          <div class="absolute inset-0 bg-gradient-to-r from-amber-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+          <div class="flex flex-col md:flex-row justify-between items-start md:items-center relative z-10">
+            <div>
+              <div class="text-xs text-amber-500 mb-2">>> INCOMING_TRANSMISSION</div>
+              <h3 class="text-2xl text-zinc-100 font-bold uppercase mb-2">Looking for a technical partner?</h3>
+              <p class="text-sm text-zinc-500 max-w-lg">Bypass the standard agency fluff. We ship code that works, scales, and drives revenue. Initiate a handshake protocol below.</p>
+            </div>
+            <div class="mt-6 md:mt-0">
+               <a href="mailto:hello@nexora.mn" class="inline-flex items-center gap-2 border-b border-amber-500/30 text-amber-500 hover:text-amber-400 hover:border-amber-400 pb-1 transition-colors group-hover:pl-2">
+                 > Execute_Mailto() 
+                 <span class="animate-pulse">_</span>
+               </a>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+    </main>
+
+  </div>
+</Layout>
+
+<style>
+  /* Optional scanline effect */
+  main::after {
+    content: " ";
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+    z-index: 100;
+    background-size: 100% 2px, 3px 100%;
+    pointer-events: none;
+    opacity: 0.15;
+  }
+</style>

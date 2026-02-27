@@ -1,0 +1,706 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Nexora - Engineering Precision from 47.9N, 106.9E" description="Data-driven software development collective. Ulaanbaatar, Mongolia." theme="dark">
+
+  <!-- Mesh Gradient Background -->
+  <div class="fixed inset-0 z-0 pointer-events-none overflow-hidden" style="background: #0a0a0a;">
+    <div class="mesh-blob mesh-blob-1"></div>
+    <div class="mesh-blob mesh-blob-2"></div>
+    <div class="mesh-blob mesh-blob-3"></div>
+  </div>
+
+  <!-- Navigation - Liquid Glass -->
+  <nav class="fixed top-4 left-4 right-4 z-50">
+    <div class="max-w-[1400px] mx-auto">
+      <div class="flex items-center justify-between px-6 py-3.5 rounded-2xl glass-panel">
+        <div class="flex items-center gap-3">
+          <span class="font-mono text-sm tracking-[0.2em] text-zinc-100 uppercase">Nexora</span>
+        </div>
+        <div class="hidden md:flex items-center gap-8">
+          <a href="#metrics" class="text-xs font-mono text-zinc-500 hover:text-cyan-400 transition-colors uppercase tracking-wider">Systems</a>
+          <a href="#projects" class="text-xs font-mono text-zinc-500 hover:text-cyan-400 transition-colors uppercase tracking-wider">Deployed</a>
+          <a href="#arch" class="text-xs font-mono text-zinc-500 hover:text-cyan-400 transition-colors uppercase tracking-wider">Process</a>
+          <a href="#contact" class="text-xs font-mono text-zinc-500 hover:text-cyan-400 transition-colors uppercase tracking-wider">Init</a>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="status-dot"></span>
+          <span class="text-xs font-mono text-zinc-500 hidden sm:inline">Accepting projects</span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="relative min-h-[100dvh] flex items-center z-10">
+    <div class="max-w-[1400px] mx-auto px-6 py-28 md:py-40">
+      <div class="grid grid-cols-1 lg:grid-cols-[1.2fr_0.8fr] gap-12 lg:gap-20 items-center">
+        <div>
+          <div class="flex items-center gap-3 mb-8 anim-fade-up">
+            <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>
+            <span class="text-xs font-mono text-zinc-500 tracking-wider uppercase">System Online / UB Time 14:23</span>
+          </div>
+          <h1 class="font-display text-4xl md:text-6xl lg:text-7xl tracking-tight leading-[0.95] text-zinc-100 mb-6 anim-fade-up anim-delay-1">
+            Engineering precision.<br />
+            <span class="text-zinc-500">Delivered from</span><br />
+            <span class="text-cyan-400 font-mono text-3xl md:text-5xl lg:text-6xl">47.9N, 106.9E</span>
+          </h1>
+          <p class="text-zinc-400 text-lg leading-relaxed max-w-[55ch] mb-10 anim-fade-up anim-delay-2">
+            We are Nexora. A software development collective operating from Ulaanbaatar, 
+            Mongolia. We build systems that scale, APIs that endure, and infrastructure 
+            that runs without us watching.
+          </p>
+          <div class="flex flex-wrap gap-4 anim-fade-up anim-delay-3">
+            <a href="#contact" class="px-6 py-3 rounded-xl bg-cyan-400 text-zinc-950 text-sm font-medium transition-all duration-200 hover:bg-cyan-300 active:scale-[0.98]">
+              Initialize project
+            </a>
+            <a href="#projects" class="px-6 py-3 rounded-xl text-zinc-400 text-sm font-mono glass-panel hover:text-zinc-200 transition-colors">
+              View deployments
+            </a>
+          </div>
+        </div>
+
+        <!-- Terminal Output -->
+        <div class="glass-panel rounded-2xl p-6 anim-fade-up anim-delay-2">
+          <div class="flex items-center gap-2 mb-4">
+            <span class="w-3 h-3 rounded-full bg-zinc-700"></span>
+            <span class="w-3 h-3 rounded-full bg-zinc-700"></span>
+            <span class="w-3 h-3 rounded-full bg-zinc-700"></span>
+            <span class="ml-auto text-xs font-mono text-zinc-600">nexora@ub-deploy-01</span>
+          </div>
+          <div class="font-mono text-xs leading-6 terminal-text">
+            <p class="text-zinc-600">$ nexora deploy --prod</p>
+            <p class="text-zinc-500">[14:23:01] Compiling application...</p>
+            <p class="text-zinc-500">[14:23:04] Running 847 tests...</p>
+            <p class="text-emerald-500">[14:23:11] All tests passed (847/847)</p>
+            <p class="text-zinc-500">[14:23:12] Building Docker image...</p>
+            <p class="text-zinc-500">[14:23:18] Pushing to registry...</p>
+            <p class="text-zinc-500">[14:23:24] Rolling deployment to k8s...</p>
+            <p class="text-zinc-500">[14:23:26] Health checks passing (3/3)</p>
+            <p class="text-cyan-400">[14:23:27] Deployment complete.</p>
+            <p class="text-zinc-500">[14:23:27] p95 latency: 47ms</p>
+            <p class="text-zinc-500">[14:23:27] Memory: 234MB / 512MB</p>
+            <p class="text-emerald-500">[14:23:28] All systems operational.</p>
+            <p class="text-zinc-600 typing-cursor">$</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Metrics Dashboard -->
+  <section id="metrics" class="relative z-10 py-24 md:py-32">
+    <div class="max-w-[1400px] mx-auto px-6">
+      <div class="mb-12">
+        <span class="text-xs font-mono text-cyan-400 tracking-wider uppercase">System Telemetry</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <!-- System Overview - Large -->
+        <div class="md:col-span-2 glass-panel rounded-2xl p-8">
+          <div class="flex items-center justify-between mb-8">
+            <h3 class="font-mono text-sm text-zinc-400 uppercase tracking-wider">System Overview</h3>
+            <div class="flex items-center gap-2">
+              <span class="status-dot"></span>
+              <span class="text-xs font-mono text-zinc-600">Live</span>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div>
+              <p class="font-mono text-3xl md:text-4xl text-cyan-400 font-semibold">47</p>
+              <p class="text-zinc-500 text-sm mt-1">projects deployed</p>
+            </div>
+            <div>
+              <p class="font-mono text-3xl md:text-4xl text-cyan-400 font-semibold">99.7%</p>
+              <p class="text-zinc-500 text-sm mt-1">avg uptime</p>
+            </div>
+            <div>
+              <p class="font-mono text-3xl md:text-4xl text-cyan-400 font-semibold">2.3M</p>
+              <p class="text-zinc-500 text-sm mt-1">API calls / day</p>
+            </div>
+            <div>
+              <p class="font-mono text-3xl md:text-4xl text-cyan-400 font-semibold">&lt;120ms</p>
+              <p class="text-zinc-500 text-sm mt-1">p95 latency</p>
+            </div>
+          </div>
+
+          <!-- Mini chart (CSS bars) -->
+          <div class="mt-8 pt-8 border-t border-white/[0.04]">
+            <p class="text-xs font-mono text-zinc-600 mb-3">Request volume / 24h</p>
+            <div class="flex items-end gap-1 h-16">
+              {[35, 42, 38, 55, 62, 48, 72, 85, 78, 92, 88, 95, 90, 82, 75, 68, 58, 65, 78, 85, 92, 88, 72, 60].map((h) => (
+                <div class="flex-1 rounded-sm bg-cyan-400/20 transition-all duration-300 hover:bg-cyan-400/40" style={`height: ${h}%`}></div>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        <!-- Active Stack -->
+        <div class="glass-panel rounded-2xl p-8">
+          <h3 class="font-mono text-sm text-zinc-400 uppercase tracking-wider mb-8">Active Stack</h3>
+          <div class="space-y-5">
+            {[
+              { name: 'TypeScript', pct: 92 },
+              { name: 'Rust', pct: 78 },
+              { name: 'Go', pct: 85 },
+              { name: 'React', pct: 94 },
+              { name: 'PostgreSQL', pct: 88 },
+              { name: 'Kubernetes', pct: 72 },
+            ].map((tech) => (
+              <div>
+                <div class="flex justify-between items-center mb-1.5">
+                  <span class="text-sm text-zinc-300">{tech.name}</span>
+                  <span class="text-xs font-mono text-cyan-400">{tech.pct}%</span>
+                </div>
+                <div class="h-1 rounded-full bg-white/[0.04]">
+                  <div class="h-full rounded-full bg-cyan-400/50 transition-all duration-1000" style={`width: ${tech.pct}%`}></div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <!-- Second row -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+        <!-- Global Reach -->
+        <div class="glass-panel rounded-2xl p-8">
+          <h3 class="font-mono text-sm text-zinc-400 uppercase tracking-wider mb-6">Global Reach</h3>
+          <div class="space-y-4">
+            {[
+              { region: 'Asia-Pacific', projects: 18, bar: 'w-[72%]' },
+              { region: 'Europe', projects: 14, bar: 'w-[56%]' },
+              { region: 'Americas', projects: 11, bar: 'w-[44%]' },
+              { region: 'MENA', projects: 4, bar: 'w-[16%]' },
+            ].map((r) => (
+              <div class="flex items-center gap-4">
+                <span class="text-sm text-zinc-300 w-28 shrink-0">{r.region}</span>
+                <div class="flex-1 h-1 rounded-full bg-white/[0.04]">
+                  <div class={`h-full rounded-full bg-cyan-400/40 ${r.bar}`}></div>
+                </div>
+                <span class="text-xs font-mono text-cyan-400 w-6 text-right">{r.projects}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <!-- Uptime Status -->
+        <div class="glass-panel rounded-2xl p-8">
+          <div class="flex items-center justify-between mb-6">
+            <h3 class="font-mono text-sm text-zinc-400 uppercase tracking-wider">Service Health</h3>
+            <span class="text-xs font-mono text-emerald-400">All operational</span>
+          </div>
+          <div class="space-y-3">
+            {[
+              { name: 'API Gateway', status: 'operational', latency: '23ms' },
+              { name: 'Database Cluster', status: 'operational', latency: '8ms' },
+              { name: 'CDN Edge', status: 'operational', latency: '12ms' },
+              { name: 'Auth Service', status: 'operational', latency: '31ms' },
+              { name: 'Queue Workers', status: 'operational', latency: '45ms' },
+            ].map((svc) => (
+              <div class="flex items-center justify-between py-2 border-b border-white/[0.03] last:border-0">
+                <div class="flex items-center gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+                  <span class="text-sm text-zinc-300">{svc.name}</span>
+                </div>
+                <span class="text-xs font-mono text-zinc-500">{svc.latency}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects / Deployed Systems -->
+  <section id="projects" class="relative z-10 py-24 md:py-32">
+    <div class="max-w-[1400px] mx-auto px-6">
+      <div class="mb-12">
+        <span class="text-xs font-mono text-cyan-400 tracking-wider uppercase">Deployed Systems</span>
+        <h2 class="font-display text-3xl md:text-4xl tracking-tight text-zinc-100 mt-2">Production workloads</h2>
+      </div>
+
+      <div class="space-y-4">
+        <!-- Project 1 -->
+        <div class="glass-panel rounded-2xl p-6 md:p-8 project-row group">
+          <div class="grid grid-cols-1 md:grid-cols-[auto_1fr_auto] gap-6 items-center">
+            <div class="flex items-center gap-3">
+              <span class="status-dot"></span>
+              <span class="font-mono text-xs text-zinc-600 tracking-wider">NMD-ANLYTCS</span>
+            </div>
+            <div>
+              <h3 class="font-display text-xl text-zinc-100 mb-1 group-hover:text-cyan-400 transition-colors">Nomad Analytics</h3>
+              <p class="text-zinc-500 text-sm leading-relaxed max-w-[55ch]">
+                Real-time pastoral IoT platform. Satellite-connected sensors monitoring herd 
+                health, grazing patterns, and weather across the Mongolian steppe.
+              </p>
+              <div class="flex flex-wrap gap-2 mt-3">
+                <span class="px-2.5 py-0.5 text-xs font-mono rounded-md bg-white/[0.04] text-zinc-500 border border-white/[0.06]">React</span>
+                <span class="px-2.5 py-0.5 text-xs font-mono rounded-md bg-white/[0.04] text-zinc-500 border border-white/[0.06]">Go</span>
+                <span class="px-2.5 py-0.5 text-xs font-mono rounded-md bg-white/[0.04] text-zinc-500 border border-white/[0.06]">InfluxDB</span>
+                <span class="px-2.5 py-0.5 text-xs font-mono rounded-md bg-white/[0.04] text-zinc-500 border border-white/[0.06]">MQTT</span>
+              </div>
+            </div>
+            <div class="text-right">
+              <p class="font-mono text-2xl text-cyan-400 font-semibold">340,847</p>
+              <p class="text-zinc-600 text-xs font-mono">animals tracked</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="glass-panel rounded-2xl p-6 md:p-8 project-row group">
+          <div class="grid grid-cols-1 md:grid-cols-[auto_1fr_auto] gap-6 items-center">
+            <div class="flex items-center gap-3">
+              <span class="status-dot"></span>
+              <span class="font-mono text-xs text-zinc-600 tracking-wider">TNGR-CLD</span>
+            </div>
+            <div>
+              <h3 class="font-display text-xl text-zinc-100 mb-1 group-hover:text-cyan-400 transition-colors">Tengri Cloud</h3>
+              <p class="text-zinc-500 text-sm leading-relaxed max-w-[55ch]">
+                Multi-tenant SaaS infrastructure for Central Asian markets. 
+                Edge nodes from Ulaanbaatar to Almaty with sub-50ms intra-region latency.
+              </p>
+              <div class="flex flex-wrap gap-2 mt-3">
+                <span class="px-2.5 py-0.5 text-xs font-mono rounded-md bg-white/[0.04] text-zinc-500 border border-white/[0.06]">Kubernetes</span>
+                <span class="px-2.5 py-0.5 text-xs font-mono rounded-md bg-white/[0.04] text-zinc-500 border border-white/[0.06]">Terraform</span>
+                <span class="px-2.5 py-0.5 text-xs font-mono rounded-md bg-white/[0.04] text-zinc-500 border border-white/[0.06]">PostgreSQL</span>
+              </div>
+            </div>
+            <div class="text-right">
+              <p class="font-mono text-2xl text-cyan-400 font-semibold">2,847</p>
+              <p class="text-zinc-600 text-xs font-mono">tenants active</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="glass-panel rounded-2xl p-6 md:p-8 project-row group">
+          <div class="grid grid-cols-1 md:grid-cols-[auto_1fr_auto] gap-6 items-center">
+            <div class="flex items-center gap-3">
+              <span class="status-dot"></span>
+              <span class="font-mono text-xs text-zinc-600 tracking-wider">STP-PRTCL</span>
+            </div>
+            <div>
+              <h3 class="font-display text-xl text-zinc-100 mb-1 group-hover:text-cyan-400 transition-colors">Steppe Protocol</h3>
+              <p class="text-zinc-500 text-sm leading-relaxed max-w-[55ch]">
+                Blockchain-verified provenance for Mongolian cashmere exports. 
+                Every fiber traced from pastoral source to luxury retail endpoint.
+              </p>
+              <div class="flex flex-wrap gap-2 mt-3">
+                <span class="px-2.5 py-0.5 text-xs font-mono rounded-md bg-white/[0.04] text-zinc-500 border border-white/[0.06]">Rust</span>
+                <span class="px-2.5 py-0.5 text-xs font-mono rounded-md bg-white/[0.04] text-zinc-500 border border-white/[0.06]">Solana</span>
+                <span class="px-2.5 py-0.5 text-xs font-mono rounded-md bg-white/[0.04] text-zinc-500 border border-white/[0.06]">GraphQL</span>
+              </div>
+            </div>
+            <div class="text-right">
+              <p class="font-mono text-2xl text-cyan-400 font-semibold">$18.2M</p>
+              <p class="text-zinc-600 text-xs font-mono">verified exports</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="glass-panel rounded-2xl p-6 md:p-8 project-row group">
+          <div class="grid grid-cols-1 md:grid-cols-[auto_1fr_auto] gap-6 items-center">
+            <div class="flex items-center gap-3">
+              <span class="status-dot"></span>
+              <span class="font-mono text-xs text-zinc-600 tracking-wider">KHN-CMRC</span>
+            </div>
+            <div>
+              <h3 class="font-display text-xl text-zinc-100 mb-1 group-hover:text-cyan-400 transition-colors">Khaan Commerce</h3>
+              <p class="text-zinc-500 text-sm leading-relaxed max-w-[55ch]">
+                Cross-border B2B marketplace. Mongolian manufacturers -- cashmere, copper, 
+                rare earth minerals -- matched with vetted international buyers.
+              </p>
+              <div class="flex flex-wrap gap-2 mt-3">
+                <span class="px-2.5 py-0.5 text-xs font-mono rounded-md bg-white/[0.04] text-zinc-500 border border-white/[0.06]">Vue</span>
+                <span class="px-2.5 py-0.5 text-xs font-mono rounded-md bg-white/[0.04] text-zinc-500 border border-white/[0.06]">Node.js</span>
+                <span class="px-2.5 py-0.5 text-xs font-mono rounded-md bg-white/[0.04] text-zinc-500 border border-white/[0.06]">Elasticsearch</span>
+              </div>
+            </div>
+            <div class="text-right">
+              <p class="font-mono text-2xl text-cyan-400 font-semibold">12,400</p>
+              <p class="text-zinc-600 text-xs font-mono">monthly txns</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="glass-panel rounded-2xl p-6 md:p-8 project-row group">
+          <div class="grid grid-cols-1 md:grid-cols-[auto_1fr_auto] gap-6 items-center">
+            <div class="flex items-center gap-3">
+              <span class="status-dot"></span>
+              <span class="font-mono text-xs text-zinc-600 tracking-wider">GER-OS</span>
+            </div>
+            <div>
+              <h3 class="font-display text-xl text-zinc-100 mb-1 group-hover:text-cyan-400 transition-colors">Ger OS</h3>
+              <p class="text-zinc-500 text-sm leading-relaxed max-w-[55ch]">
+                Smart home platform designed for nomadic ger dwellings. Solar power management, 
+                climate control, and connectivity in locations with no fixed infrastructure.
+              </p>
+              <div class="flex flex-wrap gap-2 mt-3">
+                <span class="px-2.5 py-0.5 text-xs font-mono rounded-md bg-white/[0.04] text-zinc-500 border border-white/[0.06]">Flutter</span>
+                <span class="px-2.5 py-0.5 text-xs font-mono rounded-md bg-white/[0.04] text-zinc-500 border border-white/[0.06]">MQTT</span>
+                <span class="px-2.5 py-0.5 text-xs font-mono rounded-md bg-white/[0.04] text-zinc-500 border border-white/[0.06]">Edge Computing</span>
+              </div>
+            </div>
+            <div class="text-right">
+              <p class="font-mono text-2xl text-cyan-400 font-semibold">1,247</p>
+              <p class="text-zinc-600 text-xs font-mono">deployments</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Architecture / Process -->
+  <section id="arch" class="relative z-10 py-24 md:py-32">
+    <div class="max-w-[1400px] mx-auto px-6">
+      <div class="mb-16">
+        <span class="text-xs font-mono text-cyan-400 tracking-wider uppercase">Architecture</span>
+        <h2 class="font-display text-3xl md:text-4xl tracking-tight text-zinc-100 mt-2">How we think</h2>
+      </div>
+
+      <!-- Flow diagram -->
+      <div class="flex flex-col md:flex-row items-stretch gap-0 overflow-x-auto pb-4">
+        {['Discovery', 'Architecture', 'Iterative Build', 'Deploy', 'Monitor'].map((step, i) => (
+          <div class="flex items-center">
+            <div class="glass-panel rounded-2xl px-6 py-5 text-center min-w-[160px]">
+              <span class="font-mono text-xs text-zinc-600 block mb-1">0{i + 1}</span>
+              <span class="text-zinc-200 text-sm font-medium">{step}</span>
+            </div>
+            {i < 4 && (
+              <div class="hidden md:flex items-center px-2">
+                <div class="w-8 border-t border-dashed border-zinc-700"></div>
+                <svg class="w-3 h-3 text-zinc-600 -ml-1" viewBox="0 0 12 12" fill="currentColor">
+                  <path d="M4 2l4 4-4 4" stroke="currentColor" fill="none" stroke-width="1.5" />
+                </svg>
+              </div>
+            )}
+          </div>
+        ))}
+      </div>
+
+      <!-- Process details -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-12">
+        <div class="glass-panel rounded-2xl p-8">
+          <h3 class="font-display text-lg text-zinc-100 mb-3">Designed for failure</h3>
+          <p class="text-zinc-500 text-sm leading-relaxed">
+            Every system we build assumes components will fail. Circuit breakers, retry logic, 
+            graceful degradation, and automatic failover are not afterthoughts -- they're 
+            architectural primitives baked into every service from day one.
+          </p>
+        </div>
+        <div class="glass-panel rounded-2xl p-8">
+          <h3 class="font-display text-lg text-zinc-100 mb-3">Observable by default</h3>
+          <p class="text-zinc-500 text-sm leading-relaxed">
+            Structured logging, distributed tracing, and custom metrics are mandatory. 
+            You won't debug our systems with print statements. Every request is traceable 
+            end-to-end, every anomaly is surfaced before your users notice.
+          </p>
+        </div>
+        <div class="glass-panel rounded-2xl p-8">
+          <h3 class="font-display text-lg text-zinc-100 mb-3">Infrastructure as code</h3>
+          <p class="text-zinc-500 text-sm leading-relaxed">
+            No clicking around in cloud consoles. Every piece of infrastructure is version 
+            controlled, reviewable, and reproducible. Terraform, Pulumi, or CDK -- 
+            pick your poison, we've shipped with all three.
+          </p>
+        </div>
+        <div class="glass-panel rounded-2xl p-8">
+          <h3 class="font-display text-lg text-zinc-100 mb-3">Ship daily, break nothing</h3>
+          <p class="text-zinc-500 text-sm leading-relaxed">
+            Feature flags, canary deployments, and automated rollbacks. We deploy to production 
+            multiple times per day without ceremony. The pipeline catches what humans miss.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials - Horizontal scroll -->
+  <section class="relative z-10 py-24 md:py-32">
+    <div class="max-w-[1400px] mx-auto px-6">
+      <div class="mb-12">
+        <span class="text-xs font-mono text-cyan-400 tracking-wider uppercase">Transmissions Received</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="glass-panel rounded-2xl p-8">
+          <p class="text-zinc-400 text-sm leading-relaxed mb-6">
+            "Their systems thinking is rare. Most agencies build features -- Nexora builds 
+            architectures. Our platform hasn't had a single unplanned outage in 14 months, 
+            and we're processing 3x the traffic we launched with."
+          </p>
+          <div class="pt-4 border-t border-white/[0.04]">
+            <p class="text-zinc-200 text-sm font-medium">Batbold Enkhtur</p>
+            <p class="text-zinc-600 text-xs font-mono">CTO / Mongol Fintech</p>
+          </div>
+        </div>
+        <div class="glass-panel rounded-2xl p-8">
+          <p class="text-zinc-400 text-sm leading-relaxed mb-6">
+            "We hired three agencies before Nexora. They were the first team that actually 
+            understood supply chain complexity. The Steppe Protocol has fundamentally changed 
+            how our buyers trust Mongolian cashmere."
+          </p>
+          <div class="pt-4 border-t border-white/[0.04]">
+            <p class="text-zinc-200 text-sm font-medium">Sarangerel Dorj</p>
+            <p class="text-zinc-600 text-xs font-mono">Founder / Gobi Textiles</p>
+          </div>
+        </div>
+        <div class="glass-panel rounded-2xl p-8">
+          <p class="text-zinc-400 text-sm leading-relaxed mb-6">
+            "The timezone thing sounded like a risk. It turned out to be a feature. 
+            Our Stockholm engineers push code at 6 PM, Nexora reviews and ships fixes 
+            overnight. We wake up to pull requests, not problems."
+          </p>
+          <div class="pt-4 border-t border-white/[0.04]">
+            <p class="text-zinc-200 text-sm font-medium">Marcus Webb</p>
+            <p class="text-zinc-600 text-xs font-mono">VP Eng / Nordic SaaS Co</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Contact - Initialize Project -->
+  <section id="contact" class="relative z-10 py-24 md:py-32">
+    <div class="max-w-[1400px] mx-auto px-6">
+      <div class="glass-panel rounded-2xl p-8 md:p-12">
+        <div class="grid grid-cols-1 md:grid-cols-[1fr_1.2fr] gap-12 md:gap-16">
+          <div>
+            <span class="text-xs font-mono text-cyan-400 tracking-wider uppercase block mb-4">Initialize</span>
+            <h2 class="font-display text-3xl md:text-4xl tracking-tight text-zinc-100 mb-4">
+              Start a new<br />project.
+            </h2>
+            <p class="text-zinc-500 leading-relaxed max-w-[45ch] mb-8">
+              Describe what you're building. We'll respond within 4 hours with a technical 
+              assessment and a rough scope. No sales decks, no fluff.
+            </p>
+            <div class="space-y-3 text-zinc-600 text-xs font-mono">
+              <p>// Typical response time: &lt; 4 hours</p>
+              <p>// Initial assessment: free</p>
+              <p>// Timezone: UTC+8 (Ulaanbaatar)</p>
+            </div>
+          </div>
+          <form class="space-y-5" onsubmit="event.preventDefault();">
+            <div>
+              <label class="block text-xs font-mono text-zinc-500 mb-2 uppercase tracking-wider">Codename</label>
+              <input type="text" placeholder="Your name" class="w-full px-4 py-3 rounded-xl bg-white/[0.03] border border-white/[0.06] text-zinc-200 text-sm placeholder:text-zinc-600 focus:outline-none focus:border-cyan-400/30 focus:ring-1 focus:ring-cyan-400/20 transition-all font-mono" />
+            </div>
+            <div>
+              <label class="block text-xs font-mono text-zinc-500 mb-2 uppercase tracking-wider">Relay Address</label>
+              <input type="email" placeholder="you@company.com" class="w-full px-4 py-3 rounded-xl bg-white/[0.03] border border-white/[0.06] text-zinc-200 text-sm placeholder:text-zinc-600 focus:outline-none focus:border-cyan-400/30 focus:ring-1 focus:ring-cyan-400/20 transition-all font-mono" />
+            </div>
+            <div>
+              <label class="block text-xs font-mono text-zinc-500 mb-2 uppercase tracking-wider">Transmission</label>
+              <textarea rows="4" placeholder="What are you building? What's the timeline?" class="w-full px-4 py-3 rounded-xl bg-white/[0.03] border border-white/[0.06] text-zinc-200 text-sm placeholder:text-zinc-600 focus:outline-none focus:border-cyan-400/30 focus:ring-1 focus:ring-cyan-400/20 transition-all resize-none font-mono"></textarea>
+            </div>
+            <button type="submit" class="w-full px-6 py-3.5 rounded-xl bg-cyan-400 text-zinc-950 text-sm font-medium transition-all duration-200 hover:bg-cyan-300 active:scale-[0.98]">
+              Transmit
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="relative z-10 py-12 border-t border-white/[0.04]">
+    <div class="max-w-[1400px] mx-auto px-6">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+        <div class="flex items-center gap-6">
+          <span class="font-mono text-xs text-zinc-600 tracking-wider">NEXORA</span>
+          <span class="text-zinc-800">|</span>
+          <span class="font-mono text-xs text-zinc-600">47.9214 N, 106.9055 E</span>
+          <span class="text-zinc-800">|</span>
+          <span class="font-mono text-xs text-zinc-600">UTC+8</span>
+        </div>
+        <div class="flex items-center gap-3">
+          <span class="status-dot"></span>
+          <span class="text-xs font-mono text-zinc-600">All systems operational</span>
+        </div>
+      </div>
+      <div class="flex flex-wrap gap-6 mt-6">
+        <a href="#" class="text-xs font-mono text-zinc-600 hover:text-cyan-400 transition-colors">GitHub</a>
+        <a href="#" class="text-xs font-mono text-zinc-600 hover:text-cyan-400 transition-colors">LinkedIn</a>
+        <a href="#" class="text-xs font-mono text-zinc-600 hover:text-cyan-400 transition-colors">Twitter</a>
+        <a href="mailto:hello@nexora.mn" class="text-xs font-mono text-zinc-600 hover:text-cyan-400 transition-colors">hello@nexora.mn</a>
+      </div>
+    </div>
+  </footer>
+
+</Layout>
+
+<style>
+  /* Liquid Glass Panel */
+  .glass-panel {
+    background: rgba(255, 255, 255, 0.02);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  }
+
+  /* Mesh gradient blobs */
+  .mesh-blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(120px);
+  }
+
+  .mesh-blob-1 {
+    width: 600px;
+    height: 600px;
+    background: rgba(34, 211, 238, 0.04);
+    top: 10%;
+    left: 20%;
+    animation: blobDrift1 60s ease-in-out infinite;
+  }
+
+  .mesh-blob-2 {
+    width: 500px;
+    height: 500px;
+    background: rgba(63, 63, 70, 0.15);
+    top: 50%;
+    right: 10%;
+    animation: blobDrift2 45s ease-in-out infinite;
+  }
+
+  .mesh-blob-3 {
+    width: 400px;
+    height: 400px;
+    background: rgba(34, 211, 238, 0.025);
+    bottom: 20%;
+    left: 40%;
+    animation: blobDrift3 55s ease-in-out infinite;
+  }
+
+  @keyframes blobDrift1 {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    25% { transform: translate(100px, -50px) scale(1.1); }
+    50% { transform: translate(-50px, 100px) scale(0.95); }
+    75% { transform: translate(80px, 60px) scale(1.05); }
+  }
+
+  @keyframes blobDrift2 {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    33% { transform: translate(-80px, 40px) scale(1.08); }
+    66% { transform: translate(60px, -80px) scale(0.92); }
+  }
+
+  @keyframes blobDrift3 {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    30% { transform: translate(70px, -60px) scale(1.15); }
+    60% { transform: translate(-90px, 30px) scale(0.9); }
+  }
+
+  /* Status dot with pulse */
+  .status-dot {
+    position: relative;
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #10b981;
+  }
+
+  .status-dot::after {
+    content: '';
+    position: absolute;
+    inset: -3px;
+    border-radius: 50%;
+    border: 1px solid rgba(16, 185, 129, 0.4);
+    animation: statusPulse 2s ease-in-out infinite;
+  }
+
+  @keyframes statusPulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0; transform: scale(1.8); }
+  }
+
+  /* Terminal typing cursor */
+  .typing-cursor::after {
+    content: '_';
+    animation: blink 1s step-end infinite;
+  }
+
+  @keyframes blink {
+    50% { opacity: 0; }
+  }
+
+  /* Terminal text stagger */
+  .terminal-text p {
+    opacity: 0;
+    animation: terminalLine 0.3s ease forwards;
+  }
+
+  .terminal-text p:nth-child(1) { animation-delay: 0.2s; }
+  .terminal-text p:nth-child(2) { animation-delay: 0.6s; }
+  .terminal-text p:nth-child(3) { animation-delay: 1s; }
+  .terminal-text p:nth-child(4) { animation-delay: 1.8s; }
+  .terminal-text p:nth-child(5) { animation-delay: 2.4s; }
+  .terminal-text p:nth-child(6) { animation-delay: 3s; }
+  .terminal-text p:nth-child(7) { animation-delay: 3.6s; }
+  .terminal-text p:nth-child(8) { animation-delay: 4s; }
+  .terminal-text p:nth-child(9) { animation-delay: 4.4s; }
+  .terminal-text p:nth-child(10) { animation-delay: 4.8s; }
+  .terminal-text p:nth-child(11) { animation-delay: 5.2s; }
+  .terminal-text p:nth-child(12) { animation-delay: 5.6s; }
+  .terminal-text p:nth-child(13) { animation-delay: 6s; }
+
+  @keyframes terminalLine {
+    to { opacity: 1; }
+  }
+
+  /* Fade-in-up animation */
+  .anim-fade-up {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .anim-delay-1 { animation-delay: 0.15s; }
+  .anim-delay-2 { animation-delay: 0.3s; }
+  .anim-delay-3 { animation-delay: 0.45s; }
+
+  @keyframes fadeInUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Project row hover */
+  .project-row {
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .project-row:hover {
+    background: rgba(255, 255, 255, 0.04);
+    border-color: rgba(34, 211, 238, 0.1);
+  }
+
+  /* Scroll-driven animations */
+  @supports (animation-timeline: view()) {
+    .glass-panel {
+      animation: scrollReveal 0.6s ease forwards;
+      animation-timeline: view();
+      animation-range: entry 0% entry 30%;
+    }
+
+    @keyframes scrollReveal {
+      from {
+        opacity: 0.5;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  }
+</style>

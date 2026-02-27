@@ -1,0 +1,1207 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const projects = [
+  {
+    num: '01',
+    name: 'NOMAD ANALYTICS',
+    desc: 'Real-time livestock monitoring across the Mongolian steppe.',
+    tags: ['React', 'Go', 'IoT', 'InfluxDB'],
+  },
+  {
+    num: '02',
+    name: 'TENGRI CLOUD',
+    desc: 'Multi-tenant infrastructure for emerging Central Asian markets.',
+    tags: ['Kubernetes', 'Terraform', 'PostgreSQL'],
+  },
+  {
+    num: '03',
+    name: 'STEPPE PROTOCOL',
+    desc: 'Blockchain verification for premium cashmere supply chains.',
+    tags: ['Rust', 'Solana', 'GraphQL'],
+  },
+  {
+    num: '04',
+    name: 'KHAAN COMMERCE',
+    desc: 'Cross-border B2B marketplace. 450+ manufacturers connected.',
+    tags: ['Vue', 'Node.js', 'Elasticsearch'],
+  },
+  {
+    num: '05',
+    name: 'GER OS',
+    desc: 'Smart home platform adapted for nomadic living structures.',
+    tags: ['Flutter', 'MQTT', 'Edge Computing'],
+  },
+];
+
+const services = [
+  { name: 'Custom Software', desc: 'End-to-end product engineering from architecture to deployment.' },
+  { name: 'API Architecture', desc: 'Scalable, documented, versioned interfaces that last.' },
+  { name: 'Cloud + DevOps', desc: 'Infrastructure as code. CI/CD. Zero-downtime deployments.' },
+  { name: 'Mobile Development', desc: 'Native and cross-platform apps that ship on time.' },
+  { name: 'Data Engineering', desc: 'Pipelines, warehouses, real-time analytics at scale.' },
+];
+
+const stats = [
+  { value: '47', label: 'Projects Delivered' },
+  { value: '12', label: 'Countries Served' },
+  { value: '99.7%', label: 'Uptime Guaranteed' },
+  { value: '$4.2M', label: 'Client Revenue' },
+];
+---
+
+<Layout title="NEXORA // Software Development" description="Brutalist software agency based in Ulaanbaatar, Mongolia. Custom software, APIs, cloud, mobile, data." theme="light">
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="nav-bar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">NEXORA</a>
+      <div class="nav-links">
+        <a href="#work" class="nav-link">WORK</a>
+        <a href="#services" class="nav-link">SERVICES</a>
+        <a href="#contact" class="nav-link">CONTACT</a>
+      </div>
+      <button class="nav-mobile-toggle" aria-label="Menu" id="menuToggle">
+        <span class="block w-6 h-0.5 bg-zinc-950"></span>
+        <span class="block w-6 h-0.5 bg-zinc-950 mt-1.5"></span>
+        <span class="block w-4 h-0.5 bg-zinc-950 mt-1.5"></span>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div class="nav-mobile-menu hidden" id="mobileMenu">
+      <a href="#work" class="nav-mobile-link">WORK</a>
+      <a href="#services" class="nav-mobile-link">SERVICES</a>
+      <a href="#contact" class="nav-mobile-link">CONTACT</a>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero-section">
+    <div class="hero-container">
+      <h1 class="hero-solid">SOFTWARE</h1>
+      <h1 class="hero-outline">DEVELOPMENT</h1>
+      <div class="hero-meta">
+        <span>Ulaanbaatar, Mongolia</span>
+        <span class="hero-meta-sep">//</span>
+        <span>Est. 2019</span>
+        <span class="hero-meta-sep">//</span>
+        <span>Worldwide delivery</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DIVIDER ========== -->
+  <div class="divider-band">
+    <div class="divider-inner">
+      <hr class="divider-line" />
+      <span class="divider-marker">*</span>
+      <hr class="divider-line" />
+    </div>
+  </div>
+
+  <!-- ========== STATS ========== -->
+  <section class="stats-section">
+    <div class="stats-grid">
+      {stats.map((stat, i) => (
+        <div class={`stat-cell ${i < stats.length - 1 ? 'stat-cell-bordered' : ''}`}>
+          <span class="stat-value">{stat.value}</span>
+          <span class="stat-label">{stat.label}</span>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section id="work" class="projects-section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-label">// SELECTED WORK</span>
+        <h2 class="section-title">PROJECTS</h2>
+      </div>
+    </div>
+    <div class="projects-list">
+      {projects.map((project) => (
+        <a href="#" class="project-row">
+          <span class="project-num">{project.num}</span>
+          <div class="project-info">
+            <h3 class="project-name">{project.name}</h3>
+            <p class="project-desc">{project.desc}</p>
+          </div>
+          <div class="project-tags">
+            {project.tags.map((tag) => (
+              <span class="project-tag">{tag}</span>
+            ))}
+          </div>
+          <span class="project-arrow">&rarr;</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section id="services" class="services-section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-label">// WHAT WE DO</span>
+        <h2 class="section-title">SERVICES</h2>
+      </div>
+      <div class="services-list">
+        {services.map((service, i) => (
+          <div class="service-block">
+            <div class="service-index font-mono text-zinc-400">{String(i + 1).padStart(2, '0')}</div>
+            <h3 class="service-name">{service.name}</h3>
+            <p class="service-desc">{service.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MARQUEE ========== -->
+  <div class="marquee-band">
+    <div class="marquee-track">
+      <span class="marquee-text">NEXORA</span>
+      <span class="marquee-dot">&bull;</span>
+      <span class="marquee-text">NEXORA</span>
+      <span class="marquee-dot">&bull;</span>
+      <span class="marquee-text">NEXORA</span>
+      <span class="marquee-dot">&bull;</span>
+      <span class="marquee-text">NEXORA</span>
+      <span class="marquee-dot">&bull;</span>
+      <span class="marquee-text">NEXORA</span>
+      <span class="marquee-dot">&bull;</span>
+      <span class="marquee-text">NEXORA</span>
+      <span class="marquee-dot">&bull;</span>
+      <span class="marquee-text">NEXORA</span>
+      <span class="marquee-dot">&bull;</span>
+      <span class="marquee-text">NEXORA</span>
+      <span class="marquee-dot">&bull;</span>
+      <!-- Duplicate for seamless loop -->
+      <span class="marquee-text">NEXORA</span>
+      <span class="marquee-dot">&bull;</span>
+      <span class="marquee-text">NEXORA</span>
+      <span class="marquee-dot">&bull;</span>
+      <span class="marquee-text">NEXORA</span>
+      <span class="marquee-dot">&bull;</span>
+      <span class="marquee-text">NEXORA</span>
+      <span class="marquee-dot">&bull;</span>
+      <span class="marquee-text">NEXORA</span>
+      <span class="marquee-dot">&bull;</span>
+      <span class="marquee-text">NEXORA</span>
+      <span class="marquee-dot">&bull;</span>
+      <span class="marquee-text">NEXORA</span>
+      <span class="marquee-dot">&bull;</span>
+      <span class="marquee-text">NEXORA</span>
+      <span class="marquee-dot">&bull;</span>
+    </div>
+  </div>
+
+  <!-- ========== CTA / CONTACT ========== -->
+  <section id="contact" class="cta-section">
+    <div class="section-container">
+      <div class="cta-content">
+        <span class="section-label">// START A PROJECT</span>
+        <h2 class="cta-headline">LET'S<br />WORK</h2>
+        <p class="cta-sub">Tell us about your project. We respond within 24 hours.</p>
+        <form class="cta-form" action="#" method="POST">
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="name" class="form-label">NAME</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="Your name" required />
+            </div>
+            <div class="form-field">
+              <label for="email" class="form-label">EMAIL</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="you@company.com" required />
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="company" class="form-label">COMPANY</label>
+            <input type="text" id="company" name="company" class="form-input" placeholder="Company name" />
+          </div>
+          <div class="form-field">
+            <label for="budget" class="form-label">BUDGET RANGE</label>
+            <select id="budget" name="budget" class="form-input form-select">
+              <option value="" disabled selected>Select budget range</option>
+              <option value="10k-25k">$10K - $25K</option>
+              <option value="25k-50k">$25K - $50K</option>
+              <option value="50k-100k">$50K - $100K</option>
+              <option value="100k+">$100K+</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="message" class="form-label">PROJECT DETAILS</label>
+            <textarea id="message" name="message" rows="5" class="form-input form-textarea" placeholder="Describe your project, timeline, and goals..." required></textarea>
+          </div>
+          <button type="submit" class="form-submit">
+            SEND INQUIRY
+            <span class="ml-3">&rarr;</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <!-- Col 1: Brand -->
+        <div class="footer-col">
+          <span class="footer-brand">NEXORA</span>
+          <p class="footer-tagline">Software development<br />from Ulaanbaatar to<br />the world.</p>
+        </div>
+        <!-- Col 2: Services -->
+        <div class="footer-col">
+          <span class="footer-col-title">SERVICES</span>
+          <a href="#services" class="footer-link">CUSTOM SOFTWARE</a>
+          <a href="#services" class="footer-link">API ARCHITECTURE</a>
+          <a href="#services" class="footer-link">CLOUD + DEVOPS</a>
+          <a href="#services" class="footer-link">MOBILE DEV</a>
+          <a href="#services" class="footer-link">DATA ENGINEERING</a>
+        </div>
+        <!-- Col 3: Contact -->
+        <div class="footer-col">
+          <span class="footer-col-title">CONTACT</span>
+          <a href="mailto:hello@nexora.dev" class="footer-link">HELLO@NEXORA.DEV</a>
+          <a href="tel:+97699001234" class="footer-link">+976 9900 1234</a>
+          <span class="footer-link-static">ULAANBAATAR, MONGOLIA</span>
+        </div>
+        <!-- Col 4: Legal -->
+        <div class="footer-col">
+          <span class="footer-col-title">LEGAL</span>
+          <a href="#" class="footer-link">PRIVACY POLICY</a>
+          <a href="#" class="footer-link">TERMS OF SERVICE</a>
+          <a href="#" class="footer-link">COOKIE POLICY</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2019&ndash;2026 NEXORA LLC. ALL RIGHTS RESERVED.</span>
+        <span>DESIGNED + ENGINEERED IN MONGOLIA</span>
+      </div>
+    </div>
+  </footer>
+
+</Layout>
+
+<style>
+  /* ========================================
+     BRUTALIST / HIGH-CONTRAST BASE
+     ======================================== */
+
+  :global(body) {
+    background-color: #fefefe;
+    color: #09090b;
+  }
+
+  ::selection {
+    background-color: #2563eb;
+    color: #fefefe;
+  }
+
+  /* ========================================
+     NAVIGATION
+     ======================================== */
+
+  .nav-bar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #fefefe;
+    border-bottom: 2px solid #09090b;
+  }
+
+  .nav-inner {
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 4rem;
+  }
+
+  .nav-logo {
+    font-family: var(--font-mono);
+    font-size: 1.5rem;
+    font-weight: 900;
+    letter-spacing: -0.025em;
+    text-decoration: none;
+    color: #09090b;
+    text-transform: uppercase;
+  }
+
+  .nav-links {
+    display: none;
+    gap: 2rem;
+  }
+
+  @media (min-width: 768px) {
+    .nav-links {
+      display: flex;
+    }
+    .nav-mobile-toggle {
+      display: none;
+    }
+  }
+
+  .nav-link {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-decoration: none;
+    color: #09090b;
+    text-transform: uppercase;
+    padding: 0.25rem 0;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.15s ease;
+  }
+
+  .nav-link:hover {
+    border-bottom-color: #2563eb;
+    color: #2563eb;
+  }
+
+  .nav-mobile-toggle {
+    display: flex;
+    flex-direction: column;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+  }
+
+  @media (min-width: 768px) {
+    .nav-mobile-toggle {
+      display: none;
+    }
+  }
+
+  .nav-mobile-menu {
+    border-top: 1px solid #e4e4e7;
+    padding: 1rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .nav-mobile-menu.hidden {
+    display: none;
+  }
+
+  .nav-mobile-link {
+    font-family: var(--font-mono);
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-decoration: none;
+    color: #09090b;
+    text-transform: uppercase;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #e4e4e7;
+  }
+
+  /* ========================================
+     HERO
+     ======================================== */
+
+  .hero-section {
+    padding: 5rem 0 3rem;
+    overflow: hidden;
+  }
+
+  @media (min-width: 768px) {
+    .hero-section {
+      padding: 7rem 0 4rem;
+    }
+  }
+
+  .hero-container {
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 1.5rem;
+  }
+
+  .hero-solid {
+    font-family: var(--font-display);
+    font-size: 15vw;
+    font-weight: 900;
+    line-height: 0.85;
+    letter-spacing: -0.04em;
+    text-transform: uppercase;
+    color: #09090b;
+    margin: 0;
+    margin-left: -0.04em;
+  }
+
+  @media (min-width: 768px) {
+    .hero-solid {
+      font-size: 15vw;
+    }
+  }
+
+  .hero-outline {
+    font-family: var(--font-display);
+    font-size: 12vw;
+    font-weight: 900;
+    line-height: 0.85;
+    letter-spacing: -0.04em;
+    text-transform: uppercase;
+    color: transparent;
+    -webkit-text-stroke: 2px #09090b;
+    margin: 0;
+    margin-left: -0.04em;
+    margin-top: 0.1em;
+  }
+
+  @media (min-width: 768px) {
+    .hero-outline {
+      font-size: 13vw;
+      -webkit-text-stroke: 3px #09090b;
+    }
+  }
+
+  .hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 2.5rem;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #71717a;
+  }
+
+  .hero-meta-sep {
+    color: #2563eb;
+  }
+
+  /* ========================================
+     DIVIDER
+     ======================================== */
+
+  .divider-band {
+    padding: 2rem 0;
+  }
+
+  .divider-inner {
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .divider-line {
+    flex: 1;
+    border: none;
+    border-top: 2px solid #09090b;
+  }
+
+  .divider-marker {
+    font-size: 2rem;
+    font-weight: 900;
+    color: #2563eb;
+    animation: spin-marker 4s linear infinite;
+    display: inline-block;
+    line-height: 1;
+  }
+
+  @keyframes spin-marker {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  /* ========================================
+     STATS
+     ======================================== */
+
+  .stats-section {
+    border-top: 2px solid #09090b;
+    border-bottom: 2px solid #09090b;
+  }
+
+  .stats-grid {
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  @media (min-width: 768px) {
+    .stats-grid {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+
+  .stat-cell {
+    padding: 2rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    border-bottom: 2px solid #09090b;
+  }
+
+  @media (min-width: 768px) {
+    .stat-cell {
+      padding: 2.5rem 2rem;
+      border-bottom: none;
+    }
+  }
+
+  .stat-cell-bordered {
+    border-right: 2px solid #09090b;
+  }
+
+  /* On mobile the 2-col grid means 2nd and 4th cells don't get right border */
+  @media (max-width: 767px) {
+    .stat-cell:nth-child(2) {
+      border-right: none;
+    }
+    .stat-cell:nth-child(4) {
+      border-right: none;
+    }
+    .stat-cell:nth-child(3),
+    .stat-cell:nth-child(4) {
+      border-bottom: none;
+    }
+  }
+
+  .stat-value {
+    font-family: var(--font-mono);
+    font-size: 3rem;
+    font-weight: 900;
+    line-height: 1;
+    color: #09090b;
+    letter-spacing: -0.02em;
+  }
+
+  @media (min-width: 768px) {
+    .stat-value {
+      font-size: 4.5rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .stat-value {
+      font-size: 6rem;
+    }
+  }
+
+  .stat-label {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #71717a;
+    margin-top: 0.75rem;
+  }
+
+  /* ========================================
+     SECTION SHARED
+     ======================================== */
+
+  .section-container {
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  .section-header {
+    margin-bottom: 3rem;
+  }
+
+  .section-label {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #2563eb;
+    display: block;
+    margin-bottom: 0.75rem;
+  }
+
+  .section-title {
+    font-family: var(--font-display);
+    font-size: 3rem;
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    text-transform: uppercase;
+    color: #09090b;
+    margin: 0;
+  }
+
+  @media (min-width: 768px) {
+    .section-title {
+      font-size: 5rem;
+    }
+  }
+
+  /* ========================================
+     PROJECTS
+     ======================================== */
+
+  .projects-section {
+    padding: 5rem 0;
+  }
+
+  @media (min-width: 768px) {
+    .projects-section {
+      padding: 7rem 0;
+    }
+  }
+
+  .projects-list {
+    border-top: 2px solid #09090b;
+  }
+
+  .project-row {
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 1.5rem;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 1.5rem;
+    align-items: center;
+    border-bottom: 2px solid #09090b;
+    text-decoration: none;
+    color: #09090b;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    cursor: pointer;
+  }
+
+  @media (min-width: 768px) {
+    .project-row {
+      grid-template-columns: 6rem 1fr auto 3rem;
+      padding: 2rem 1.5rem;
+      gap: 2rem;
+    }
+  }
+
+  .project-row:hover {
+    background-color: #09090b;
+    color: #fefefe;
+  }
+
+  .project-row:hover .project-desc {
+    color: #a1a1aa;
+  }
+
+  .project-row:hover .project-tag {
+    border-color: #3f3f46;
+    color: #a1a1aa;
+  }
+
+  .project-row:hover .project-num {
+    color: #2563eb;
+  }
+
+  .project-num {
+    font-family: var(--font-mono);
+    font-size: 2rem;
+    font-weight: 900;
+    line-height: 1;
+    color: #d4d4d8;
+    transition: color 0.2s ease;
+  }
+
+  @media (min-width: 768px) {
+    .project-num {
+      font-size: 3rem;
+    }
+  }
+
+  .project-info {
+    min-width: 0;
+  }
+
+  .project-name {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+    margin: 0;
+  }
+
+  @media (min-width: 768px) {
+    .project-name {
+      font-size: 1.5rem;
+    }
+  }
+
+  .project-desc {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: #71717a;
+    margin-top: 0.375rem;
+    transition: color 0.2s ease;
+    line-height: 1.5;
+  }
+
+  .project-tags {
+    display: none;
+    flex-wrap: wrap;
+    gap: 0.375rem;
+  }
+
+  @media (min-width: 768px) {
+    .project-tags {
+      display: flex;
+    }
+  }
+
+  .project-tag {
+    font-family: var(--font-mono);
+    font-size: 0.625rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 0.25rem 0.625rem;
+    border: 1px solid #d4d4d8;
+    transition: border-color 0.2s ease, color 0.2s ease;
+    white-space: nowrap;
+  }
+
+  .project-arrow {
+    font-size: 1.25rem;
+    display: none;
+  }
+
+  @media (min-width: 768px) {
+    .project-arrow {
+      display: block;
+    }
+  }
+
+  /* ========================================
+     SERVICES
+     ======================================== */
+
+  .services-section {
+    padding: 5rem 0;
+    border-top: 2px solid #09090b;
+  }
+
+  @media (min-width: 768px) {
+    .services-section {
+      padding: 7rem 0;
+    }
+  }
+
+  .services-list {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .service-block {
+    padding: 2rem 0;
+    border-bottom: 2px solid #09090b;
+    display: grid;
+    grid-template-columns: 3rem 1fr;
+    grid-template-rows: auto auto;
+    gap: 0 1.5rem;
+  }
+
+  @media (min-width: 768px) {
+    .service-block {
+      grid-template-columns: 4rem 1fr;
+      padding: 2.5rem 0;
+    }
+  }
+
+  .service-index {
+    grid-row: 1 / 3;
+    font-size: 0.75rem;
+    padding-top: 0.375rem;
+  }
+
+  .service-name {
+    font-family: var(--font-display);
+    font-size: 1.75rem;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+    color: #09090b;
+    margin: 0;
+    line-height: 1.1;
+  }
+
+  @media (min-width: 768px) {
+    .service-name {
+      font-size: 3rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .service-name {
+      font-size: 3.75rem;
+    }
+  }
+
+  .service-desc {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: #71717a;
+    margin-top: 0.5rem;
+    line-height: 1.6;
+    max-width: 40ch;
+  }
+
+  /* ========================================
+     MARQUEE
+     ======================================== */
+
+  .marquee-band {
+    border-top: 2px solid #09090b;
+    border-bottom: 2px solid #09090b;
+    overflow: hidden;
+    padding: 1.5rem 0;
+    background-color: #09090b;
+  }
+
+  .marquee-track {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    white-space: nowrap;
+    animation: marquee-scroll 12s linear infinite;
+    width: max-content;
+  }
+
+  .marquee-text {
+    font-family: var(--font-display);
+    font-size: 4rem;
+    font-weight: 900;
+    letter-spacing: -0.04em;
+    text-transform: uppercase;
+    color: transparent;
+    -webkit-text-stroke: 1.5px #fefefe;
+    padding: 0 1rem;
+    flex-shrink: 0;
+    user-select: none;
+  }
+
+  @media (min-width: 768px) {
+    .marquee-text {
+      font-size: 6rem;
+      -webkit-text-stroke: 2px #fefefe;
+      padding: 0 1.5rem;
+    }
+  }
+
+  .marquee-dot {
+    color: #2563eb;
+    font-size: 2rem;
+    flex-shrink: 0;
+    padding: 0 0.5rem;
+  }
+
+  @media (min-width: 768px) {
+    .marquee-dot {
+      font-size: 3rem;
+    }
+    .marquee-band {
+      padding: 2rem 0;
+    }
+  }
+
+  @keyframes marquee-scroll {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  /* ========================================
+     CTA / CONTACT
+     ======================================== */
+
+  .cta-section {
+    padding: 5rem 0;
+  }
+
+  @media (min-width: 768px) {
+    .cta-section {
+      padding: 7rem 0;
+    }
+  }
+
+  .cta-content {
+    max-width: 640px;
+  }
+
+  .cta-headline {
+    font-family: var(--font-display);
+    font-size: 5rem;
+    font-weight: 900;
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+    text-transform: uppercase;
+    color: #09090b;
+    margin: 0;
+  }
+
+  @media (min-width: 768px) {
+    .cta-headline {
+      font-size: 8rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .cta-headline {
+      font-size: 10rem;
+    }
+  }
+
+  .cta-sub {
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    color: #71717a;
+    margin-top: 1.5rem;
+    line-height: 1.6;
+  }
+
+  .cta-form {
+    margin-top: 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  @media (min-width: 640px) {
+    .form-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .form-field {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .form-label {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #09090b;
+    margin-bottom: 0.5rem;
+  }
+
+  .form-input {
+    font-family: var(--font-mono);
+    font-size: 0.875rem;
+    color: #09090b;
+    background-color: #fefefe;
+    border: 2px solid #09090b;
+    padding: 0.75rem 1rem;
+    outline: none;
+    transition: border-color 0.15s ease;
+    border-radius: 0;
+    -webkit-appearance: none;
+    appearance: none;
+  }
+
+  .form-input::placeholder {
+    color: #a1a1aa;
+  }
+
+  .form-input:focus {
+    border-color: #2563eb;
+  }
+
+  .form-select {
+    cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%2309090b' viewBox='0 0 16 16'%3E%3Cpath d='M8 11.5l-5-5h10l-5 5z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    padding-right: 2.5rem;
+  }
+
+  .form-textarea {
+    resize: vertical;
+    min-height: 7rem;
+  }
+
+  .form-submit {
+    font-family: var(--font-mono);
+    font-size: 0.875rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #fefefe;
+    background-color: #09090b;
+    border: 2px solid #09090b;
+    padding: 1rem 2rem;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+    border-radius: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    align-self: flex-start;
+    -webkit-appearance: none;
+    appearance: none;
+  }
+
+  .form-submit:hover {
+    background-color: #2563eb;
+    border-color: #2563eb;
+  }
+
+  .form-submit:active {
+    transform: scale(0.98);
+  }
+
+  /* ========================================
+     FOOTER
+     ======================================== */
+
+  .site-footer {
+    border-top: 2px solid #09090b;
+    background-color: #09090b;
+    color: #fefefe;
+  }
+
+  .footer-inner {
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 3rem 1.5rem;
+  }
+
+  @media (min-width: 768px) {
+    .footer-inner {
+      padding: 4rem 1.5rem;
+    }
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+  }
+
+  @media (min-width: 768px) {
+    .footer-grid {
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 3rem;
+    }
+  }
+
+  .footer-col {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .footer-brand {
+    font-family: var(--font-mono);
+    font-size: 1.25rem;
+    font-weight: 900;
+    letter-spacing: -0.025em;
+    text-transform: uppercase;
+  }
+
+  .footer-tagline {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: #71717a;
+    line-height: 1.6;
+    margin-top: 0.25rem;
+  }
+
+  .footer-col-title {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #71717a;
+    margin-bottom: 0.5rem;
+  }
+
+  .footer-link {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #a1a1aa;
+    text-decoration: none;
+    transition: color 0.15s ease;
+  }
+
+  .footer-link:hover {
+    color: #2563eb;
+  }
+
+  .footer-link-static {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #a1a1aa;
+  }
+
+  .footer-bottom {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #27272a;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-family: var(--font-mono);
+    font-size: 0.625rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #52525b;
+  }
+
+  @media (min-width: 768px) {
+    .footer-bottom {
+      flex-direction: row;
+      justify-content: space-between;
+    }
+  }
+</style>
+
+<script>
+  const toggle = document.getElementById('menuToggle');
+  const menu = document.getElementById('mobileMenu');
+  if (toggle && menu) {
+    toggle.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+    menu.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        menu.classList.add('hidden');
+      });
+    });
+  }
+</script>

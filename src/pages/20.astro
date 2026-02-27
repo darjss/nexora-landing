@@ -1,0 +1,244 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Nexora | Geometric Prisms" theme="light">
+  <div class="bg-zinc-50 text-zinc-900 font-sans min-h-screen relative overflow-x-hidden selection:bg-emerald-500/30 selection:text-emerald-900">
+    
+    <!-- ThreeJS Glass Prisms -->
+    <div id="three-prisms" class="fixed inset-0 z-0 pointer-events-none"></div>
+
+    <header class="relative z-50 px-8 md:px-16 py-10 flex justify-between items-center mix-blend-multiply">
+      <div class="font-display text-3xl font-medium tracking-tight">NEXORA.</div>
+      <a href="mailto:hello@nexora.mn" class="font-mono text-sm uppercase tracking-widest text-emerald-700 hover:text-emerald-900 transition-colors border-b border-emerald-200 hover:border-emerald-700 pb-1">
+        Request Proposal
+      </a>
+    </header>
+
+    <main class="relative z-10 max-w-[1400px] mx-auto px-8 md:px-16">
+      
+      <!-- Huge Hero Area -->
+      <section class="min-h-[85vh] flex flex-col justify-center max-w-4xl">
+        <h1 class="text-[5rem] md:text-[8rem] font-display leading-[0.85] tracking-tighter text-zinc-900 mb-10 mix-blend-multiply">
+          Precision.<br/>Scale.<br/>Clarity.
+        </h1>
+        <p class="text-xl md:text-3xl text-zinc-600 font-light leading-relaxed max-w-2xl mb-16 mix-blend-multiply">
+          Nexora is an elite software engineering consultancy based in Ulaanbaatar. We build exceptionally clear, high-performance digital products.
+        </p>
+        <div class="flex items-center gap-6">
+          <div class="w-16 h-[1px] bg-zinc-400"></div>
+          <span class="font-mono text-xs uppercase tracking-widest text-zinc-500">Scroll to explore</span>
+        </div>
+      </section>
+
+      <!-- Services Grid (Asymmetric) -->
+      <section class="py-32 mb-20 border-t border-zinc-200 relative z-20 bg-zinc-50/50 backdrop-blur-md">
+        <h2 class="text-3xl font-display mb-16 font-medium">Areas of Practice</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-12">
+          <div class="md:col-span-5 md:col-start-2">
+            <h3 class="text-2xl font-bold mb-4 flex items-center gap-3">
+              <span class="text-emerald-600 font-mono text-sm">01.</span> Web Applications
+            </h3>
+            <p class="text-zinc-600 leading-relaxed mb-12">
+              We engineer complex SPAs and server-rendered platforms. From robust SaaS dashboards to high-conversion e-commerce storefronts, we ensure pixel-perfect rendering and instant interactivity.
+            </p>
+            
+            <h3 class="text-2xl font-bold mb-4 flex items-center gap-3">
+              <span class="text-emerald-600 font-mono text-sm">02.</span> Backend Systems
+            </h3>
+            <p class="text-zinc-600 leading-relaxed mb-12">
+              Scalability is not an afterthought. We construct resilient APIs, microservices, and databases designed to handle sudden traffic spikes and massive data processing without breaking a sweat.
+            </p>
+          </div>
+
+          <div class="md:col-span-5 md:col-start-8 md:mt-32">
+            <h3 class="text-2xl font-bold mb-4 flex items-center gap-3">
+              <span class="text-emerald-600 font-mono text-sm">03.</span> 3D & Creative Engineering
+            </h3>
+            <p class="text-zinc-600 leading-relaxed mb-12">
+              Standing out requires more than standard DOM manipulation. We leverage WebGL, Three.js, and advanced physics-based animations to create memorable, award-winning digital experiences.
+            </p>
+            
+            <h3 class="text-2xl font-bold mb-4 flex items-center gap-3">
+              <span class="text-emerald-600 font-mono text-sm">04.</span> Cloud Architecture
+            </h3>
+            <p class="text-zinc-600 leading-relaxed">
+              We deploy on AWS, Vercel, and Cloudflare. Our DevOps processes guarantee zero-downtime deployments, global edge-caching, and military-grade security for your data.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ / Detailed Text -->
+      <section class="py-32 mb-20">
+        <div class="max-w-3xl">
+          <h2 class="text-4xl md:text-6xl font-display font-medium mb-16">Frequently Asked Questions</h2>
+          
+          <div class="space-y-12">
+            <div class="border-b border-zinc-200 pb-12">
+              <h4 class="text-2xl font-bold mb-4">Why Ulaanbaatar?</h4>
+              <p class="text-lg text-zinc-600 leading-relaxed">
+                Mongolia is home to a rapidly growing, highly educated tech sector. Operating from Ulaanbaatar allows us to provide world-class engineering talent to global clients without the massive overhead associated with Silicon Valley or London agencies.
+              </p>
+            </div>
+            <div class="border-b border-zinc-200 pb-12">
+              <h4 class="text-2xl font-bold mb-4">What is your typical engagement size?</h4>
+              <p class="text-lg text-zinc-600 leading-relaxed">
+                We typically work with funded startups and enterprise clients. Our minimum engagement for a complete web application build starts at $15,000 USD. We also offer dedicated engineering pods on a monthly retainer basis.
+              </p>
+            </div>
+            <div class="border-b border-zinc-200 pb-12">
+              <h4 class="text-2xl font-bold mb-4">Do you handle design as well?</h4>
+              <p class="text-lg text-zinc-600 leading-relaxed">
+                Yes. We are a full-service firm. Our design engineers bridge the gap between UI/UX and code, ensuring that the final product looks exactly like the high-fidelity Figma files, with all micro-interactions intact.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Huge CTA Footer -->
+      <footer class="py-32 border-t-2 border-zinc-900 flex flex-col md:flex-row justify-between items-end gap-16 relative z-20 bg-zinc-50">
+        <div class="max-w-2xl">
+          <h2 class="text-5xl md:text-8xl font-display font-black tracking-tighter mb-8 leading-[0.9]">Start a<br/>Conversation.</h2>
+          <p class="text-xl text-zinc-600 mb-8">Whether you need a complete architectural rewrite or a dedicated team to accelerate your roadmap, Nexora is ready.</p>
+          <a href="mailto:hello@nexora.mn" class="inline-block px-10 py-5 bg-emerald-700 text-white font-medium text-lg hover:bg-emerald-800 transition-colors">
+            Email Us Directly
+          </a>
+        </div>
+        
+        <div class="text-right font-mono text-sm text-zinc-500 uppercase tracking-widest leading-loose">
+          <p class="text-zinc-900 font-bold mb-4">Nexora Agency</p>
+          <p>Ulaanbaatar, MN</p>
+          <p>UTC+8</p>
+          <p class="mt-8">© 2026 All Rights Reserved</p>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+</Layout>
+
+<script>
+  import * as THREE from 'three';
+
+  const initPrisms = () => {
+    const container = document.getElementById('three-prisms');
+    if (!container) return;
+
+    const scene = new THREE.Scene();
+    
+    // Add soft ambient lighting
+    const ambientLight = new THREE.AmbientLight(0xffffff, 1.5);
+    scene.add(ambientLight);
+
+    // Directional light for shadows/highlights
+    const dirLight = new THREE.DirectionalLight(0xffffff, 2);
+    dirLight.position.set(5, 5, 5);
+    scene.add(dirLight);
+
+    const camera = new THREE.PerspectiveCamera(45, window.innerWidth / window.innerHeight, 0.1, 100);
+    camera.position.z = 15;
+
+    const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    container.appendChild(renderer.domElement);
+
+    // Glass material
+    const glassMaterial = new THREE.MeshPhysicalMaterial({
+        color: 0xffffff,
+        metalness: 0.1,
+        roughness: 0.1,
+        transmission: 0.9, // glass-like
+        thickness: 1.5,
+        envMapIntensity: 1.0,
+        clearcoat: 1.0,
+        clearcoatRoughness: 0.1
+    });
+
+    const group = new THREE.Group();
+    scene.add(group);
+
+    // Create several geometric shapes
+    const geometries = [
+        new THREE.OctahedronGeometry(1.5, 0),
+        new THREE.IcosahedronGeometry(1.2, 0),
+        new THREE.TetrahedronGeometry(1.8, 0),
+        new THREE.BoxGeometry(2, 2, 2)
+    ];
+
+    const meshes = [];
+
+    geometries.forEach((geo, i) => {
+        const mesh = new THREE.Mesh(geo, glassMaterial);
+        
+        // Random positions
+        mesh.position.x = (Math.random() - 0.5) * 15;
+        mesh.position.y = (Math.random() - 0.5) * 10;
+        mesh.position.z = (Math.random() - 0.5) * 5;
+        
+        // Random rotation
+        mesh.rotation.x = Math.random() * Math.PI;
+        mesh.rotation.y = Math.random() * Math.PI;
+
+        // Custom properties for animation
+        mesh.userData = {
+            rotSpeedX: (Math.random() - 0.5) * 0.01,
+            rotSpeedY: (Math.random() - 0.5) * 0.01,
+            floatSpeed: Math.random() * 0.02,
+            initialY: mesh.position.y
+        };
+
+        group.add(mesh);
+        meshes.push(mesh);
+    });
+
+    // Mouse parallax
+    let mouseX = 0;
+    let mouseY = 0;
+    document.addEventListener('mousemove', (e) => {
+        mouseX = (e.clientX / window.innerWidth) * 2 - 1;
+        mouseY = -(e.clientY / window.innerHeight) * 2 + 1;
+    });
+
+    let scrollY = 0;
+    window.addEventListener('scroll', () => {
+        scrollY = window.scrollY;
+    });
+
+    const clock = new THREE.Clock();
+
+    const animate = () => {
+        requestAnimationFrame(animate);
+        const t = clock.getElapsedTime();
+
+        // Animate individual meshes
+        meshes.forEach((mesh) => {
+            mesh.rotation.x += mesh.userData.rotSpeedX;
+            mesh.rotation.y += mesh.userData.rotSpeedY;
+            
+            // Float up and down
+            mesh.position.y = mesh.userData.initialY + Math.sin(t + mesh.userData.floatSpeed * 100) * 0.5;
+        });
+
+        // Group Parallax
+        group.position.x += (mouseX * 1 - group.position.x) * 0.05;
+        group.position.y += (mouseY * 1 - group.position.y) * 0.05;
+        group.position.y += scrollY * 0.005; // Move up when scrolling down
+
+        renderer.render(scene, camera);
+    };
+
+    animate();
+
+    window.addEventListener('resize', () => {
+        camera.aspect = window.innerWidth / window.innerHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+  };
+
+  initPrisms();
+</script>

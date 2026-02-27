@@ -1,0 +1,850 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Nexora — Software Development from Mongolia" description="Nexora builds production-grade software for ambitious companies. Based in Ulaanbaatar, shipping worldwide." theme="dark">
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!-- NAVIGATION                                      -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <nav class="fixed top-0 left-0 right-0 z-50 border-b border-zinc-800/60 bg-zinc-950/80 backdrop-blur-xl">
+    <div class="max-w-[1400px] mx-auto px-6 h-16 grid grid-cols-2 items-center">
+      <a href="/" class="font-display text-lg font-bold tracking-[0.3em] text-white uppercase">Nexora</a>
+      <div class="flex items-center justify-end gap-8">
+        <a href="#work" class="text-sm text-zinc-400 hover:text-emerald-400 transition-colors duration-300">Work</a>
+        <a href="#services" class="text-sm text-zinc-400 hover:text-emerald-400 transition-colors duration-300">Services</a>
+        <a href="#proof" class="text-sm text-zinc-400 hover:text-emerald-400 transition-colors duration-300">Results</a>
+        <a href="#contact" class="text-sm text-zinc-400 hover:text-emerald-400 transition-colors duration-300 hidden md:block">Contact</a>
+        <a href="#contact" class="px-4 py-2 bg-emerald-500 text-zinc-950 text-sm font-semibold rounded hover:bg-emerald-400 transition-colors duration-200 active:scale-[0.98]">Start a project</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!-- HERO — Split Screen                             -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <section class="min-h-[100dvh] bg-zinc-950 pt-16 relative overflow-hidden">
+    <div class="max-w-[1400px] mx-auto px-6 min-h-[calc(100dvh-4rem)] grid grid-cols-1 lg:grid-cols-[1fr_0.8fr] items-center gap-12 lg:gap-0">
+
+      <!-- Left: Typography -->
+      <div class="relative z-10 py-24 md:py-32 lg:py-0">
+        <div class="hero-stagger">
+          <p class="hero-reveal text-sm font-mono text-emerald-400 tracking-widest uppercase mb-6" style="--delay: 0">
+            Software development agency — Ulaanbaatar, Mongolia
+          </p>
+          <h1 class="hero-reveal font-display tracking-tighter text-white" style="--delay: 1">
+            <span class="block text-5xl sm:text-6xl md:text-7xl lg:text-[5.5rem] xl:text-[6.5rem] leading-[0.9] font-bold">We build</span>
+          </h1>
+          <h1 class="hero-reveal font-display tracking-tighter text-white" style="--delay: 2">
+            <span class="block text-5xl sm:text-6xl md:text-7xl lg:text-[5.5rem] xl:text-[6.5rem] leading-[0.9] font-bold">software that</span>
+          </h1>
+          <h1 class="hero-reveal font-display tracking-tighter" style="--delay: 3">
+            <span class="block text-5xl sm:text-6xl md:text-7xl lg:text-[5.5rem] xl:text-[6.5rem] leading-[0.9] font-bold text-emerald-400">compounds.</span>
+          </h1>
+          <p class="hero-reveal text-zinc-400 leading-relaxed max-w-[50ch] text-lg mt-8" style="--delay: 4">
+            We are a focused team of engineers based in Ulaanbaatar, shipping production-grade software to clients across 12 countries. No fluff. No bloat. Just systems that scale and revenue that grows.
+          </p>
+          <div class="hero-reveal flex items-center gap-4 mt-10" style="--delay: 5">
+            <a href="#contact" class="px-8 py-4 bg-emerald-500 text-zinc-950 font-semibold rounded hover:bg-emerald-400 transition-colors duration-200 active:scale-[0.98] text-sm tracking-wide">
+              Start a project
+            </a>
+            <a href="#work" class="px-8 py-4 border border-zinc-700 text-zinc-300 rounded hover:border-emerald-500/50 hover:text-white transition-all duration-300 active:scale-[0.98] text-sm tracking-wide">
+              View our work
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Geometric Grid -->
+      <div class="hidden lg:block relative h-full">
+        <div class="geo-grid absolute inset-0">
+          <!-- Grid cells generated via CSS -->
+          <div class="geo-grid-inner">
+            {Array.from({ length: 64 }).map((_, i) => (
+              <div
+                class="geo-cell"
+                style={`--cell-delay: ${Math.random() * 4}s; --cell-duration: ${2 + Math.random() * 3}s`}
+              />
+            ))}
+          </div>
+        </div>
+        <!-- Emerald glow overlay -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-emerald-500/[0.04] rounded-full blur-[120px] pointer-events-none"></div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-zinc-600">
+      <span class="text-xs font-mono tracking-widest uppercase">Scroll</span>
+      <div class="w-px h-8 bg-gradient-to-b from-zinc-600 to-transparent scroll-pulse"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!-- MARQUEE BAND #1                                 -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <div class="border-y border-zinc-800 bg-zinc-950 overflow-hidden py-4">
+    <div class="marquee-track">
+      <div class="marquee-content">
+        {Array.from({ length: 2 }).map(() => (
+          <Fragment>
+            <span class="font-display text-sm tracking-[0.2em] text-zinc-600 uppercase whitespace-nowrap">Custom Software</span>
+            <span class="text-emerald-500 mx-6">/</span>
+            <span class="font-display text-sm tracking-[0.2em] text-zinc-600 uppercase whitespace-nowrap">API Architecture</span>
+            <span class="text-emerald-500 mx-6">/</span>
+            <span class="font-display text-sm tracking-[0.2em] text-zinc-600 uppercase whitespace-nowrap">Cloud Infrastructure</span>
+            <span class="text-emerald-500 mx-6">/</span>
+            <span class="font-display text-sm tracking-[0.2em] text-zinc-600 uppercase whitespace-nowrap">Mobile Development</span>
+            <span class="text-emerald-500 mx-6">/</span>
+            <span class="font-display text-sm tracking-[0.2em] text-zinc-600 uppercase whitespace-nowrap">IoT Systems</span>
+            <span class="text-emerald-500 mx-6">/</span>
+            <span class="font-display text-sm tracking-[0.2em] text-zinc-600 uppercase whitespace-nowrap">Blockchain</span>
+            <span class="text-emerald-500 mx-6">/</span>
+            <span class="font-display text-sm tracking-[0.2em] text-zinc-600 uppercase whitespace-nowrap">DevOps</span>
+            <span class="text-emerald-500 mx-6">/</span>
+          </Fragment>
+        ))}
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!-- PROJECTS — Horizontal Scroll Showcase           -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <section id="work" class="bg-zinc-950 py-24 md:py-32">
+    <div class="max-w-[1400px] mx-auto px-6 mb-16">
+      <div class="grid grid-cols-1 md:grid-cols-[1fr_1fr] gap-8 items-end">
+        <div>
+          <p class="text-sm font-mono text-emerald-400 tracking-widest uppercase mb-4">Selected work</p>
+          <h2 class="font-display tracking-tighter text-4xl md:text-5xl lg:text-6xl text-white font-bold">
+            Projects that<br />moved the needle.
+          </h2>
+        </div>
+        <p class="text-zinc-400 leading-relaxed max-w-[65ch] md:text-right">
+          Every engagement starts with a problem worth solving. Here is a selection of systems we have built that continue to generate value long after deployment.
+        </p>
+      </div>
+    </div>
+
+    <!-- Horizontal scroll container -->
+    <div class="project-scroll overflow-x-auto pb-6 scrollbar-hide">
+      <div class="flex gap-6 px-6 md:px-[max(1.5rem,calc((100vw-1400px)/2+1.5rem))]" style="width: max-content;">
+
+        <!-- Project 1: Nomad Analytics -->
+        <article class="project-card group relative w-[380px] md:w-[420px] flex-shrink-0 bg-zinc-900/50 border border-zinc-800 rounded-lg p-8 overflow-hidden transition-all duration-500 hover:border-zinc-700">
+          <div class="project-card-spotlight absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          <div class="relative z-10">
+            <div class="flex items-center justify-between mb-6">
+              <span class="text-xs font-mono text-emerald-400 tracking-widest uppercase">01</span>
+              <span class="text-xs font-mono text-zinc-600">2025</span>
+            </div>
+            <h3 class="font-display text-2xl text-white font-bold tracking-tight mb-3">Nomad Analytics</h3>
+            <p class="text-zinc-400 leading-relaxed text-sm mb-6">Real-time livestock tracking platform for Mongolian herders. IoT sensor network feeding a centralized dashboard with predictive movement analytics.</p>
+            <div class="flex flex-wrap gap-2 mb-8">
+              <span class="px-2.5 py-1 text-xs font-mono text-zinc-500 border border-zinc-800 rounded">React</span>
+              <span class="px-2.5 py-1 text-xs font-mono text-zinc-500 border border-zinc-800 rounded">Go</span>
+              <span class="px-2.5 py-1 text-xs font-mono text-zinc-500 border border-zinc-800 rounded">TimescaleDB</span>
+              <span class="px-2.5 py-1 text-xs font-mono text-zinc-500 border border-zinc-800 rounded">MQTT</span>
+            </div>
+            <div class="border-t border-zinc-800 pt-6">
+              <p class="text-3xl font-display font-bold text-white tracking-tight">2.3M</p>
+              <p class="text-xs text-zinc-500 font-mono mt-1">data points processed daily</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Tengri Cloud -->
+        <article class="project-card group relative w-[380px] md:w-[420px] flex-shrink-0 bg-zinc-900/50 border border-zinc-800 rounded-lg p-8 overflow-hidden transition-all duration-500 hover:border-zinc-700">
+          <div class="project-card-spotlight absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          <div class="relative z-10">
+            <div class="flex items-center justify-between mb-6">
+              <span class="text-xs font-mono text-emerald-400 tracking-widest uppercase">02</span>
+              <span class="text-xs font-mono text-zinc-600">2024</span>
+            </div>
+            <h3 class="font-display text-2xl text-white font-bold tracking-tight mb-3">Tengri Cloud</h3>
+            <p class="text-zinc-400 leading-relaxed text-sm mb-6">Multi-tenant SaaS platform for Central Asian SMBs. Invoicing, inventory, payroll, and reporting in a single pane with localized compliance modules.</p>
+            <div class="flex flex-wrap gap-2 mb-8">
+              <span class="px-2.5 py-1 text-xs font-mono text-zinc-500 border border-zinc-800 rounded">Next.js</span>
+              <span class="px-2.5 py-1 text-xs font-mono text-zinc-500 border border-zinc-800 rounded">Node.js</span>
+              <span class="px-2.5 py-1 text-xs font-mono text-zinc-500 border border-zinc-800 rounded">PostgreSQL</span>
+              <span class="px-2.5 py-1 text-xs font-mono text-zinc-500 border border-zinc-800 rounded">AWS</span>
+            </div>
+            <div class="border-t border-zinc-800 pt-6">
+              <p class="text-3xl font-display font-bold text-white tracking-tight">840+</p>
+              <p class="text-xs text-zinc-500 font-mono mt-1">businesses onboarded in 8 months</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: Steppe Protocol -->
+        <article class="project-card group relative w-[380px] md:w-[420px] flex-shrink-0 bg-zinc-900/50 border border-zinc-800 rounded-lg p-8 overflow-hidden transition-all duration-500 hover:border-zinc-700">
+          <div class="project-card-spotlight absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          <div class="relative z-10">
+            <div class="flex items-center justify-between mb-6">
+              <span class="text-xs font-mono text-emerald-400 tracking-widest uppercase">03</span>
+              <span class="text-xs font-mono text-zinc-600">2024</span>
+            </div>
+            <h3 class="font-display text-2xl text-white font-bold tracking-tight mb-3">Steppe Protocol</h3>
+            <p class="text-zinc-400 leading-relaxed text-sm mb-6">Decentralized supply chain verification for Mongolian cashmere exports. End-to-end traceability from herder to luxury retailer with immutable audit trails.</p>
+            <div class="flex flex-wrap gap-2 mb-8">
+              <span class="px-2.5 py-1 text-xs font-mono text-zinc-500 border border-zinc-800 rounded">Solidity</span>
+              <span class="px-2.5 py-1 text-xs font-mono text-zinc-500 border border-zinc-800 rounded">Rust</span>
+              <span class="px-2.5 py-1 text-xs font-mono text-zinc-500 border border-zinc-800 rounded">React</span>
+              <span class="px-2.5 py-1 text-xs font-mono text-zinc-500 border border-zinc-800 rounded">IPFS</span>
+            </div>
+            <div class="border-t border-zinc-800 pt-6">
+              <p class="text-3xl font-display font-bold text-white tracking-tight">$18M</p>
+              <p class="text-xs text-zinc-500 font-mono mt-1">in verified cashmere exports tracked</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4: Khaan Commerce -->
+        <article class="project-card group relative w-[380px] md:w-[420px] flex-shrink-0 bg-zinc-900/50 border border-zinc-800 rounded-lg p-8 overflow-hidden transition-all duration-500 hover:border-zinc-700">
+          <div class="project-card-spotlight absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          <div class="relative z-10">
+            <div class="flex items-center justify-between mb-6">
+              <span class="text-xs font-mono text-emerald-400 tracking-widest uppercase">04</span>
+              <span class="text-xs font-mono text-zinc-600">2023</span>
+            </div>
+            <h3 class="font-display text-2xl text-white font-bold tracking-tight mb-3">Khaan Commerce</h3>
+            <p class="text-zinc-400 leading-relaxed text-sm mb-6">B2B marketplace connecting Mongolian manufacturers to global buyers. RFQ system, logistics integration, and real-time pricing in 4 currencies.</p>
+            <div class="flex flex-wrap gap-2 mb-8">
+              <span class="px-2.5 py-1 text-xs font-mono text-zinc-500 border border-zinc-800 rounded">TypeScript</span>
+              <span class="px-2.5 py-1 text-xs font-mono text-zinc-500 border border-zinc-800 rounded">Python</span>
+              <span class="px-2.5 py-1 text-xs font-mono text-zinc-500 border border-zinc-800 rounded">Redis</span>
+              <span class="px-2.5 py-1 text-xs font-mono text-zinc-500 border border-zinc-800 rounded">GCP</span>
+            </div>
+            <div class="border-t border-zinc-800 pt-6">
+              <p class="text-3xl font-display font-bold text-white tracking-tight">$4.2M</p>
+              <p class="text-xs text-zinc-500 font-mono mt-1">GMV in first year</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5: Ger OS -->
+        <article class="project-card group relative w-[380px] md:w-[420px] flex-shrink-0 bg-zinc-900/50 border border-zinc-800 rounded-lg p-8 overflow-hidden transition-all duration-500 hover:border-zinc-700">
+          <div class="project-card-spotlight absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          <div class="relative z-10">
+            <div class="flex items-center justify-between mb-6">
+              <span class="text-xs font-mono text-emerald-400 tracking-widest uppercase">05</span>
+              <span class="text-xs font-mono text-zinc-600">2023</span>
+            </div>
+            <h3 class="font-display text-2xl text-white font-bold tracking-tight mb-3">Ger OS</h3>
+            <p class="text-zinc-400 leading-relaxed text-sm mb-6">Smart home automation designed for modern Mongolian ger dwellings. Solar power management, climate control, and security via a single mobile interface.</p>
+            <div class="flex flex-wrap gap-2 mb-8">
+              <span class="px-2.5 py-1 text-xs font-mono text-zinc-500 border border-zinc-800 rounded">Flutter</span>
+              <span class="px-2.5 py-1 text-xs font-mono text-zinc-500 border border-zinc-800 rounded">C++</span>
+              <span class="px-2.5 py-1 text-xs font-mono text-zinc-500 border border-zinc-800 rounded">Firebase</span>
+              <span class="px-2.5 py-1 text-xs font-mono text-zinc-500 border border-zinc-800 rounded">BLE</span>
+            </div>
+            <div class="border-t border-zinc-800 pt-6">
+              <p class="text-3xl font-display font-bold text-white tracking-tight">1,200</p>
+              <p class="text-xs text-zinc-500 font-mono mt-1">ger units automated across 3 provinces</p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!-- MARQUEE BAND #2                                 -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <div class="border-y border-zinc-800 bg-zinc-950 overflow-hidden py-4">
+    <div class="marquee-track marquee-reverse">
+      <div class="marquee-content">
+        {Array.from({ length: 2 }).map(() => (
+          <Fragment>
+            <span class="font-display text-sm tracking-[0.2em] text-zinc-600 uppercase whitespace-nowrap">React</span>
+            <span class="text-emerald-500/40 mx-6">--</span>
+            <span class="font-display text-sm tracking-[0.2em] text-zinc-600 uppercase whitespace-nowrap">Go</span>
+            <span class="text-emerald-500/40 mx-6">--</span>
+            <span class="font-display text-sm tracking-[0.2em] text-zinc-600 uppercase whitespace-nowrap">Rust</span>
+            <span class="text-emerald-500/40 mx-6">--</span>
+            <span class="font-display text-sm tracking-[0.2em] text-zinc-600 uppercase whitespace-nowrap">TypeScript</span>
+            <span class="text-emerald-500/40 mx-6">--</span>
+            <span class="font-display text-sm tracking-[0.2em] text-zinc-600 uppercase whitespace-nowrap">Python</span>
+            <span class="text-emerald-500/40 mx-6">--</span>
+            <span class="font-display text-sm tracking-[0.2em] text-zinc-600 uppercase whitespace-nowrap">PostgreSQL</span>
+            <span class="text-emerald-500/40 mx-6">--</span>
+            <span class="font-display text-sm tracking-[0.2em] text-zinc-600 uppercase whitespace-nowrap">Kubernetes</span>
+            <span class="text-emerald-500/40 mx-6">--</span>
+            <span class="font-display text-sm tracking-[0.2em] text-zinc-600 uppercase whitespace-nowrap">Terraform</span>
+            <span class="text-emerald-500/40 mx-6">--</span>
+            <span class="font-display text-sm tracking-[0.2em] text-zinc-600 uppercase whitespace-nowrap">AWS</span>
+            <span class="text-emerald-500/40 mx-6">--</span>
+            <span class="font-display text-sm tracking-[0.2em] text-zinc-600 uppercase whitespace-nowrap">Flutter</span>
+            <span class="text-emerald-500/40 mx-6">--</span>
+          </Fragment>
+        ))}
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!-- SERVICES — Asymmetric 2-Column Grid             -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <section id="services" class="bg-zinc-950 py-24 md:py-32">
+    <div class="max-w-[1400px] mx-auto px-6">
+      <div class="mb-20">
+        <p class="text-sm font-mono text-emerald-400 tracking-widest uppercase mb-4">What we do</p>
+        <h2 class="font-display tracking-tighter text-4xl md:text-5xl lg:text-6xl text-white font-bold max-w-[20ch]">
+          Engineering, not just development.
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-[1.2fr_0.8fr] gap-px bg-zinc-800">
+
+        <!-- Custom Software — Large cell -->
+        <div class="bg-zinc-950 p-10 md:p-14 lg:row-span-2 group relative overflow-hidden">
+          <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-emerald-500/50 to-transparent scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-700"></div>
+          <span class="text-xs font-mono text-emerald-400 tracking-widest uppercase">01</span>
+          <h3 class="font-display text-3xl md:text-4xl text-white font-bold tracking-tight mt-4 mb-6">Custom Software Development</h3>
+          <p class="text-zinc-400 leading-relaxed max-w-[65ch] mb-8">
+            From zero to production. We architect and build complete software systems tailored to your business model. Not templates. Not boilerplate. Bespoke systems designed around how your business actually operates, built to scale from day one.
+          </p>
+          <ul class="space-y-3 text-sm text-zinc-500">
+            <li class="flex items-center gap-3">
+              <span class="w-1 h-1 bg-emerald-500 rounded-full flex-shrink-0"></span>
+              Full-stack web applications
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="w-1 h-1 bg-emerald-500 rounded-full flex-shrink-0"></span>
+              Internal tools and admin panels
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="w-1 h-1 bg-emerald-500 rounded-full flex-shrink-0"></span>
+              Data pipelines and analytics platforms
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="w-1 h-1 bg-emerald-500 rounded-full flex-shrink-0"></span>
+              Real-time collaborative systems
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="w-1 h-1 bg-emerald-500 rounded-full flex-shrink-0"></span>
+              Legacy system modernization
+            </li>
+          </ul>
+        </div>
+
+        <!-- API Architecture -->
+        <div class="bg-zinc-950 p-10 md:p-14 group relative overflow-hidden">
+          <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-emerald-500/50 to-transparent scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-700"></div>
+          <span class="text-xs font-mono text-emerald-400 tracking-widest uppercase">02</span>
+          <h3 class="font-display text-2xl text-white font-bold tracking-tight mt-4 mb-4">API Architecture</h3>
+          <p class="text-zinc-400 leading-relaxed text-sm">
+            REST, GraphQL, gRPC. We design APIs that your team and your partners actually want to integrate with. Versioned, documented, and built for the long haul.
+          </p>
+        </div>
+
+        <!-- Cloud Infrastructure -->
+        <div class="bg-zinc-950 p-10 md:p-14 group relative overflow-hidden">
+          <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-emerald-500/50 to-transparent scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-700"></div>
+          <span class="text-xs font-mono text-emerald-400 tracking-widest uppercase">03</span>
+          <h3 class="font-display text-2xl text-white font-bold tracking-tight mt-4 mb-4">Cloud Infrastructure</h3>
+          <p class="text-zinc-400 leading-relaxed text-sm">
+            AWS, GCP, Azure. Infrastructure as code from the start. CI/CD pipelines, autoscaling, monitoring, and cost optimization. We keep your uptime at 99.7% and your cloud bill under control.
+          </p>
+        </div>
+
+        <!-- Mobile Development — Spans full width -->
+        <div class="bg-zinc-950 p-10 md:p-14 lg:col-span-2 group relative overflow-hidden">
+          <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-emerald-500/50 to-transparent scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-700"></div>
+          <div class="grid grid-cols-1 md:grid-cols-[1fr_1fr] gap-10 items-center">
+            <div>
+              <span class="text-xs font-mono text-emerald-400 tracking-widest uppercase">04</span>
+              <h3 class="font-display text-2xl md:text-3xl text-white font-bold tracking-tight mt-4 mb-4">Mobile Development</h3>
+              <p class="text-zinc-400 leading-relaxed max-w-[65ch]">
+                Cross-platform and native. We build mobile applications that perform like native code because they are native code. Flutter for speed to market, Swift and Kotlin when the platform demands it.
+              </p>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+              <div class="border border-zinc-800 rounded p-4">
+                <p class="text-2xl font-display font-bold text-white">iOS</p>
+                <p class="text-xs text-zinc-500 font-mono mt-1">Swift / SwiftUI</p>
+              </div>
+              <div class="border border-zinc-800 rounded p-4">
+                <p class="text-2xl font-display font-bold text-white">Android</p>
+                <p class="text-xs text-zinc-500 font-mono mt-1">Kotlin / Compose</p>
+              </div>
+              <div class="border border-zinc-800 rounded p-4">
+                <p class="text-2xl font-display font-bold text-white">Cross</p>
+                <p class="text-xs text-zinc-500 font-mono mt-1">Flutter / React Native</p>
+              </div>
+              <div class="border border-zinc-800 rounded p-4">
+                <p class="text-2xl font-display font-bold text-white">PWA</p>
+                <p class="text-xs text-zinc-500 font-mono mt-1">Offline-first web apps</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!-- SOCIAL PROOF / STATS                            -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <section id="proof" class="bg-zinc-950 py-24 md:py-32 border-t border-zinc-800">
+    <div class="max-w-[1400px] mx-auto px-6">
+      <div class="mb-20">
+        <p class="text-sm font-mono text-emerald-400 tracking-widest uppercase mb-4">Track record</p>
+        <h2 class="font-display tracking-tighter text-4xl md:text-5xl lg:text-6xl text-white font-bold max-w-[25ch]">
+          Numbers we stand behind.
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-zinc-800 border border-zinc-800 rounded-lg overflow-hidden">
+        <div class="bg-zinc-950 p-8 md:p-10 stat-reveal" style="--delay: 0">
+          <p class="text-5xl md:text-6xl font-display font-bold text-white tracking-tighter">47</p>
+          <p class="text-zinc-400 text-sm mt-2 leading-relaxed">Projects shipped to production</p>
+          <div class="w-12 h-px bg-emerald-500 mt-4"></div>
+        </div>
+        <div class="bg-zinc-950 p-8 md:p-10 stat-reveal" style="--delay: 1">
+          <p class="text-5xl md:text-6xl font-display font-bold text-white tracking-tighter">12</p>
+          <p class="text-zinc-400 text-sm mt-2 leading-relaxed">Countries served across 4 continents</p>
+          <div class="w-12 h-px bg-emerald-500 mt-4"></div>
+        </div>
+        <div class="bg-zinc-950 p-8 md:p-10 stat-reveal" style="--delay: 2">
+          <p class="text-5xl md:text-6xl font-display font-bold text-white tracking-tighter">99.7<span class="text-3xl">%</span></p>
+          <p class="text-zinc-400 text-sm mt-2 leading-relaxed">Uptime across all client deployments</p>
+          <div class="w-12 h-px bg-emerald-500 mt-4"></div>
+        </div>
+        <div class="bg-zinc-950 p-8 md:p-10 stat-reveal" style="--delay: 3">
+          <p class="text-5xl md:text-6xl font-display font-bold text-emerald-400 tracking-tighter">$4.2<span class="text-3xl">M</span></p>
+          <p class="text-zinc-400 text-sm mt-2 leading-relaxed">Revenue generated for our clients</p>
+          <div class="w-12 h-px bg-emerald-500 mt-4"></div>
+        </div>
+      </div>
+
+      <!-- Client Testimonials -->
+      <div class="mt-20 grid grid-cols-1 md:grid-cols-2 gap-px bg-zinc-800">
+        <blockquote class="bg-zinc-950 p-10 md:p-14">
+          <p class="text-zinc-300 leading-relaxed text-lg italic">
+            "Nexora rebuilt our entire logistics backend in 14 weeks. Our order fulfillment time dropped by 40%. They communicate like a team that has done this a hundred times."
+          </p>
+          <footer class="mt-6">
+            <p class="text-white font-semibold">Batbayar Dorj</p>
+            <p class="text-zinc-500 text-sm">CTO, Khaan Commerce Group -- Ulaanbaatar</p>
+          </footer>
+        </blockquote>
+        <blockquote class="bg-zinc-950 p-10 md:p-14">
+          <p class="text-zinc-300 leading-relaxed text-lg italic">
+            "We evaluated agencies in Singapore, Berlin, and Kyiv before choosing Nexora. Best cost-to-quality ratio we have encountered. The code they ship is genuinely production-grade."
+          </p>
+          <footer class="mt-6">
+            <p class="text-white font-semibold">Rahul Mehta</p>
+            <p class="text-zinc-500 text-sm">VP Engineering, Caspian Fintech -- Dubai</p>
+          </footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!-- PROCESS — How We Work                           -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <section class="bg-zinc-950 py-24 md:py-32 border-t border-zinc-800">
+    <div class="max-w-[1400px] mx-auto px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-[0.4fr_1fr] gap-16 lg:gap-24">
+        <div>
+          <p class="text-sm font-mono text-emerald-400 tracking-widest uppercase mb-4">Process</p>
+          <h2 class="font-display tracking-tighter text-4xl md:text-5xl text-white font-bold">
+            How we work.
+          </h2>
+        </div>
+        <div class="divide-y divide-zinc-800">
+          <div class="pb-10 group">
+            <div class="flex items-baseline gap-6">
+              <span class="text-xs font-mono text-emerald-400 tracking-widest">01</span>
+              <div>
+                <h3 class="font-display text-xl text-white font-bold tracking-tight mb-2 group-hover:text-emerald-400 transition-colors duration-300">Discovery and Scoping</h3>
+                <p class="text-zinc-400 leading-relaxed max-w-[65ch] text-sm">
+                  We start with your business problem, not a feature list. Two-week discovery phase to define scope, architecture, and milestones. You get a fixed-scope proposal with no ambiguity.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="py-10 group">
+            <div class="flex items-baseline gap-6">
+              <span class="text-xs font-mono text-emerald-400 tracking-widest">02</span>
+              <div>
+                <h3 class="font-display text-xl text-white font-bold tracking-tight mb-2 group-hover:text-emerald-400 transition-colors duration-300">Build in Sprints</h3>
+                <p class="text-zinc-400 leading-relaxed max-w-[65ch] text-sm">
+                  Two-week sprints with a working demo at the end of each one. You see progress in real time. We deploy to staging continuously so you can test as we build.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="py-10 group">
+            <div class="flex items-baseline gap-6">
+              <span class="text-xs font-mono text-emerald-400 tracking-widest">03</span>
+              <div>
+                <h3 class="font-display text-xl text-white font-bold tracking-tight mb-2 group-hover:text-emerald-400 transition-colors duration-300">Ship and Stabilize</h3>
+                <p class="text-zinc-400 leading-relaxed max-w-[65ch] text-sm">
+                  Launch is not the finish line. We handle production deployment, performance monitoring, and a 30-day stabilization period. Your system goes live with zero surprises.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="pt-10 group">
+            <div class="flex items-baseline gap-6">
+              <span class="text-xs font-mono text-emerald-400 tracking-widest">04</span>
+              <div>
+                <h3 class="font-display text-xl text-white font-bold tracking-tight mb-2 group-hover:text-emerald-400 transition-colors duration-300">Maintain and Scale</h3>
+                <p class="text-zinc-400 leading-relaxed max-w-[65ch] text-sm">
+                  Optional retainer for ongoing development, infrastructure management, and feature iteration. Most of our clients stay for years because the code we write is worth maintaining.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!-- MARQUEE BAND #3                                 -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <div class="border-y border-zinc-800 bg-zinc-950 overflow-hidden py-5">
+    <div class="marquee-track marquee-slow">
+      <div class="marquee-content">
+        {Array.from({ length: 3 }).map(() => (
+          <Fragment>
+            <span class="font-display text-4xl md:text-5xl tracking-tighter font-bold text-zinc-800 whitespace-nowrap uppercase">Let's build something</span>
+            <span class="text-emerald-500 mx-8 text-4xl md:text-5xl font-display font-bold">/</span>
+          </Fragment>
+        ))}
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!-- CTA / CONTACT                                   -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <section id="contact" class="bg-zinc-950 py-24 md:py-32">
+    <div class="max-w-[1400px] mx-auto px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-[1.2fr_0.8fr] gap-16 lg:gap-24">
+        <div>
+          <p class="text-sm font-mono text-emerald-400 tracking-widest uppercase mb-4">Get in touch</p>
+          <h2 class="font-display tracking-tighter text-5xl md:text-6xl lg:text-7xl text-white font-bold mb-6">
+            Let's build<br />something.
+          </h2>
+          <p class="text-zinc-400 leading-relaxed max-w-[65ch] text-lg mb-8">
+            Tell us about your project. We will get back to you within 24 hours with an initial assessment and proposed next steps. No sales decks. No pressure. Just a conversation between engineers.
+          </p>
+          <div class="space-y-3 text-sm text-zinc-500">
+            <p class="flex items-center gap-3">
+              <span class="w-1 h-1 bg-emerald-500 rounded-full flex-shrink-0"></span>
+              Typical response time: under 6 hours
+            </p>
+            <p class="flex items-center gap-3">
+              <span class="w-1 h-1 bg-emerald-500 rounded-full flex-shrink-0"></span>
+              Free technical consultation for qualifying projects
+            </p>
+            <p class="flex items-center gap-3">
+              <span class="w-1 h-1 bg-emerald-500 rounded-full flex-shrink-0"></span>
+              NDA available upon request
+            </p>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="lg:pt-8">
+          <form class="space-y-6" action="#" method="POST">
+            <div>
+              <label for="name" class="block text-sm text-zinc-400 mb-2">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                required
+                class="w-full bg-transparent border-b border-zinc-700 text-white py-3 px-0 text-base focus:border-emerald-500 focus:outline-none transition-colors duration-300 placeholder:text-zinc-700"
+                placeholder="Your name"
+              />
+            </div>
+            <div>
+              <label for="email" class="block text-sm text-zinc-400 mb-2">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                class="w-full bg-transparent border-b border-zinc-700 text-white py-3 px-0 text-base focus:border-emerald-500 focus:outline-none transition-colors duration-300 placeholder:text-zinc-700"
+                placeholder="you@company.com"
+              />
+            </div>
+            <div>
+              <label for="budget" class="block text-sm text-zinc-400 mb-2">Budget range</label>
+              <select
+                id="budget"
+                name="budget"
+                class="w-full bg-transparent border-b border-zinc-700 text-zinc-400 py-3 px-0 text-base focus:border-emerald-500 focus:outline-none transition-colors duration-300 appearance-none cursor-pointer"
+              >
+                <option value="" class="bg-zinc-900">Select a range</option>
+                <option value="25-50k" class="bg-zinc-900">$25,000 -- $50,000</option>
+                <option value="50-100k" class="bg-zinc-900">$50,000 -- $100,000</option>
+                <option value="100-250k" class="bg-zinc-900">$100,000 -- $250,000</option>
+                <option value="250k+" class="bg-zinc-900">$250,000+</option>
+              </select>
+            </div>
+            <div>
+              <label for="message" class="block text-sm text-zinc-400 mb-2">Tell us about your project</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                required
+                class="w-full bg-transparent border-b border-zinc-700 text-white py-3 px-0 text-base focus:border-emerald-500 focus:outline-none transition-colors duration-300 placeholder:text-zinc-700 resize-none"
+                placeholder="What are you building? What problem are you solving?"
+              ></textarea>
+            </div>
+            <button
+              type="submit"
+              class="w-full py-4 bg-emerald-500 text-zinc-950 font-semibold text-sm tracking-wide rounded hover:bg-emerald-400 transition-colors duration-200 active:scale-[0.98] mt-4"
+            >
+              Send project brief
+            </button>
+            <p class="text-xs text-zinc-600 text-center">
+              We will respond within 24 hours. No spam, no newsletters.
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!-- FOOTER                                          -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <footer class="bg-zinc-950 border-t border-zinc-800">
+    <div class="max-w-[1400px] mx-auto px-6 py-16">
+      <div class="grid grid-cols-1 md:grid-cols-[1fr_1fr_1fr] gap-12">
+        <div>
+          <p class="font-display text-lg font-bold tracking-[0.3em] text-white uppercase mb-4">Nexora</p>
+          <p class="text-zinc-500 text-sm leading-relaxed max-w-[35ch]">
+            Software development agency based in Ulaanbaatar, Mongolia. Building production-grade systems for ambitious companies worldwide.
+          </p>
+        </div>
+        <div>
+          <p class="text-xs font-mono text-zinc-600 tracking-widest uppercase mb-4">Contact</p>
+          <div class="space-y-2 text-sm text-zinc-400">
+            <p>hello@nexora.dev</p>
+            <p>+976 7000 1234</p>
+            <p class="text-zinc-600">Sukhbaatar District, Ulaanbaatar</p>
+          </div>
+        </div>
+        <div>
+          <p class="text-xs font-mono text-zinc-600 tracking-widest uppercase mb-4">Hours</p>
+          <div class="space-y-2 text-sm text-zinc-400">
+            <p>Monday -- Friday</p>
+            <p>09:00 -- 18:00 UTC+8</p>
+            <p class="text-zinc-600">Ulaanbaatar Standard Time</p>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-zinc-800 mt-12 pt-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+        <p class="text-xs text-zinc-700 font-mono">2024 Nexora. All rights reserved.</p>
+        <div class="flex items-center gap-6">
+          <a href="#" class="text-xs text-zinc-600 hover:text-zinc-400 transition-colors duration-300">GitHub</a>
+          <a href="#" class="text-xs text-zinc-600 hover:text-zinc-400 transition-colors duration-300">LinkedIn</a>
+          <a href="#" class="text-xs text-zinc-600 hover:text-zinc-400 transition-colors duration-300">Twitter</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</Layout>
+
+<style>
+  /* ═══════════════════════════════════════════════ */
+  /* HERO STAGGER ANIMATIONS                         */
+  /* ═══════════════════════════════════════════════ */
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(32px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .hero-reveal {
+    opacity: 0;
+    animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    animation-delay: calc(var(--delay, 0) * 0.15s + 0.3s);
+  }
+
+  /* ═══════════════════════════════════════════════ */
+  /* STAT REVEALS                                    */
+  /* ═══════════════════════════════════════════════ */
+  @keyframes fadeInScale {
+    from {
+      opacity: 0;
+      transform: translateY(20px) scale(0.97);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+
+  .stat-reveal {
+    opacity: 0;
+    animation: fadeInScale 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    animation-delay: calc(var(--delay, 0) * 0.12s + 0.2s);
+  }
+
+  /* ═══════════════════════════════════════════════ */
+  /* GEOMETRIC GRID (Hero right side)                */
+  /* ═══════════════════════════════════════════════ */
+  .geo-grid {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .geo-grid-inner {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: repeat(8, 1fr);
+    gap: 3px;
+    width: 420px;
+    height: 420px;
+    transform: rotate(3deg);
+  }
+
+  @keyframes cellPulse {
+    0%, 100% {
+      opacity: 0.03;
+      border-color: rgba(161, 161, 170, 0.08);
+    }
+    50% {
+      opacity: 0.15;
+      border-color: rgba(16, 185, 129, 0.2);
+    }
+  }
+
+  .geo-cell {
+    border: 1px solid rgba(161, 161, 170, 0.08);
+    border-radius: 2px;
+    opacity: 0.03;
+    animation: cellPulse var(--cell-duration, 3s) ease-in-out var(--cell-delay, 0s) infinite;
+    background: transparent;
+    transition: opacity 0.3s;
+  }
+
+  .geo-cell:hover {
+    opacity: 0.3 !important;
+    border-color: rgba(16, 185, 129, 0.4) !important;
+    background: rgba(16, 185, 129, 0.05);
+  }
+
+  /* ═══════════════════════════════════════════════ */
+  /* SCROLL PULSE INDICATOR                          */
+  /* ═══════════════════════════════════════════════ */
+  @keyframes scrollPulse {
+    0%, 100% {
+      opacity: 1;
+      transform: scaleY(1);
+    }
+    50% {
+      opacity: 0.3;
+      transform: scaleY(0.6);
+    }
+  }
+
+  .scroll-pulse {
+    animation: scrollPulse 2s ease-in-out infinite;
+    transform-origin: top;
+  }
+
+  /* ═══════════════════════════════════════════════ */
+  /* MARQUEE BANDS                                   */
+  /* ═══════════════════════════════════════════════ */
+  @keyframes marqueeScroll {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+  .marquee-track {
+    display: flex;
+    overflow: hidden;
+    user-select: none;
+  }
+
+  .marquee-content {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    animation: marqueeScroll 30s linear infinite;
+    will-change: transform;
+  }
+
+  .marquee-reverse .marquee-content {
+    animation-direction: reverse;
+  }
+
+  .marquee-slow .marquee-content {
+    animation-duration: 20s;
+  }
+
+  /* ═══════════════════════════════════════════════ */
+  /* PROJECT CARD SPOTLIGHT EFFECT                   */
+  /* ═══════════════════════════════════════════════ */
+  .project-card {
+    --mouse-x: 50%;
+    --mouse-y: 50%;
+  }
+
+  .project-card-spotlight {
+    background: radial-gradient(
+      600px circle at var(--mouse-x) var(--mouse-y),
+      rgba(16, 185, 129, 0.06),
+      transparent 40%
+    );
+    border-radius: inherit;
+  }
+
+  /* ═══════════════════════════════════════════════ */
+  /* SCROLLBAR HIDE                                  */
+  /* ═══════════════════════════════════════════════ */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* ═══════════════════════════════════════════════ */
+  /* FORM FOCUS STYLES                               */
+  /* ═══════════════════════════════════════════════ */
+  select option {
+    background-color: #18181b;
+    color: #a1a1aa;
+  }
+</style>
+
+<script>
+  // Project card spotlight tracking
+  document.querySelectorAll('.project-card').forEach((card) => {
+    card.addEventListener('mousemove', (e: Event) => {
+      const me = e as MouseEvent;
+      const el = card as HTMLElement;
+      const rect = el.getBoundingClientRect();
+      const x = me.clientX - rect.left;
+      const y = me.clientY - rect.top;
+      el.style.setProperty('--mouse-x', `${x}px`);
+      el.style.setProperty('--mouse-y', `${y}px`);
+    });
+  });
+</script>

@@ -1,0 +1,44 @@
+---
+import Layout from '../layouts/Layout.astro';
+import GlassScene from '../components/GlassScene.jsx';
+---
+
+<Layout title="Nexora | Clarity" theme="light">
+  <div class="bg-[#d4d4d8] text-zinc-900 min-h-[100dvh] relative font-sans selection:bg-indigo-500/20 selection:text-indigo-900 overflow-hidden">
+    
+    <GlassScene client:load />
+
+    <!-- UI Overlay -->
+    <div class="relative z-10 min-h-[100dvh] flex flex-col justify-between p-8 md:p-16 pointer-events-none mix-blend-multiply">
+      
+      <header class="grid grid-cols-3 items-start w-full font-mono text-sm uppercase tracking-widest text-zinc-600 pointer-events-auto">
+        <div>
+          <div class="text-zinc-900 font-bold mb-2">Nexora</div>
+          Software Dev
+        </div>
+        <div class="text-center">
+          <div class="text-zinc-900 font-bold mb-2">Location</div>
+          Ulaanbaatar
+        </div>
+        <div class="text-right">
+          <button class="hover:text-indigo-600 transition-colors">Menu +</button>
+        </div>
+      </header>
+
+      <main class="grid grid-cols-1 md:grid-cols-12 gap-8 w-full items-end pointer-events-auto">
+        <div class="md:col-span-4">
+          <h2 class="text-3xl font-display font-bold mb-4 text-zinc-900">Absolute Clarity.</h2>
+          <p class="text-zinc-600 leading-relaxed">
+            We build software architectures that are fully transparent, highly performant, and beautifully refractive. We strip away the unnecessary until only pure function remains.
+          </p>
+        </div>
+        <div class="md:col-span-4 md:col-start-9 text-right">
+          <a href="#" class="inline-flex items-center justify-center w-32 h-32 rounded-full border border-zinc-900 text-zinc-900 hover:bg-zinc-900 hover:text-white transition-colors uppercase tracking-widest text-xs font-bold">
+            Explore
+          </a>
+        </div>
+      </main>
+
+    </div>
+  </div>
+</Layout>

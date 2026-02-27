@@ -1,0 +1,761 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Nexora — Software, Crafted at the Edge of the Steppe" description="Nexora is a freelance software development agency in Ulaanbaatar, Mongolia. We build production-grade software for ambitious companies worldwide." theme="light">
+
+  <!-- Navigation -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-[#fafaf9]/80 backdrop-blur-xl border-b border-stone-200/60">
+    <div class="max-w-[1400px] mx-auto px-6 h-14 flex items-center justify-between">
+      <a href="#" class="font-display font-bold text-xl tracking-tight text-stone-900">NEXORA</a>
+      <div class="hidden md:flex items-center gap-8">
+        <a href="#work" class="text-sm text-stone-500 hover:text-stone-900 transition-colors">Work</a>
+        <a href="#process" class="text-sm text-stone-500 hover:text-stone-900 transition-colors">Process</a>
+        <a href="#contact" class="text-sm text-stone-500 hover:text-stone-900 transition-colors">Contact</a>
+      </div>
+      <a href="#contact" class="bg-rose-600 hover:bg-rose-700 text-white text-sm font-medium px-5 py-2 rounded-full transition-colors">
+        Get in Touch
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="min-h-[100dvh] pt-14 bg-[#fafaf9] flex items-center">
+    <div class="max-w-[1400px] mx-auto px-6 w-full">
+      <div class="grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-12 lg:gap-8 items-center">
+        <div class="fade-in-up pt-12 lg:pt-0">
+          <p class="font-mono text-xs tracking-widest uppercase text-rose-600 mb-6">Ulaanbaatar, Mongolia</p>
+          <h1 class="font-display text-5xl sm:text-6xl md:text-7xl lg:text-[5.5rem] tracking-tighter leading-none text-stone-900 mb-8">
+            Software,<br/>crafted at the<br/>edge of the steppe.
+          </h1>
+          <p class="text-stone-500 leading-relaxed max-w-[65ch] text-lg mb-10">
+            We are a small, focused agency that builds production-grade applications for ambitious companies. 
+            From real-time systems to data platforms — we ship software that works at scale.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a href="#work" class="inline-flex items-center gap-2 bg-stone-900 text-white text-sm font-medium px-7 py-3.5 rounded-full hover:bg-stone-800 transition-colors">
+              See our work
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+            <a href="#contact" class="inline-flex items-center gap-2 border border-stone-300 text-stone-700 text-sm font-medium px-7 py-3.5 rounded-full hover:border-stone-400 hover:bg-stone-50 transition-colors">
+              Start a project
+            </a>
+          </div>
+        </div>
+        <div class="fade-in-up animation-delay-200 relative">
+          <div class="hero-image-wrapper relative">
+            <img
+              src="https://picsum.photos/seed/nexora-editorial/600/900"
+              alt="Ulaanbaatar cityscape"
+              class="w-full h-[420px] sm:h-[520px] lg:h-[640px] object-cover rounded-[2rem] shadow-[0_30px_60px_-15px_rgba(225,29,72,0.15)]"
+              loading="eager"
+            />
+            <div class="absolute -bottom-4 -left-4 bg-white rounded-2xl px-5 py-3.5 shadow-[0_20px_40px_-15px_rgba(0,0,0,0.06)] border border-stone-100">
+              <p class="font-mono text-xs text-stone-400 mb-1">Status</p>
+              <div class="flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                <span class="text-sm font-medium text-stone-700">Accepting new projects</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bento Grid Section -->
+  <section class="py-28 md:py-36 bg-[#fafaf9]" id="services">
+    <div class="max-w-[1400px] mx-auto px-6">
+      <div class="mb-16 fade-in-up">
+        <p class="font-mono text-xs tracking-widest uppercase text-rose-600 mb-4">Capabilities</p>
+        <h2 class="font-display text-4xl md:text-5xl lg:text-6xl tracking-tighter leading-none text-stone-900">What we build</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 bento-grid">
+        <!-- Row 1: Wide card + Narrow card -->
+        <div class="bento-card md:col-span-2 bg-white rounded-[2rem] p-8 md:p-10 shadow-[0_20px_40px_-15px_rgba(0,0,0,0.06)] border border-stone-100 fade-in-up group hover:shadow-[0_30px_60px_-15px_rgba(0,0,0,0.1)] transition-shadow duration-500">
+          <div class="flex flex-col h-full justify-between min-h-[280px]">
+            <div>
+              <span class="inline-block font-mono text-xs tracking-wider uppercase text-rose-600 bg-rose-50 px-3 py-1 rounded-full mb-6">01</span>
+              <h3 class="font-display text-2xl md:text-3xl tracking-tight text-stone-900 mb-3">Full-Stack Applications</h3>
+              <p class="text-stone-500 leading-relaxed max-w-[65ch]">End-to-end web platforms with robust backends, elegant frontends, and infrastructure that scales when you need it.</p>
+            </div>
+            <div class="mt-6 bg-stone-950 rounded-xl p-5 font-mono text-sm overflow-hidden">
+              <div class="flex items-center gap-2 mb-3">
+                <span class="w-3 h-3 rounded-full bg-rose-500/80"></span>
+                <span class="w-3 h-3 rounded-full bg-amber-400/80"></span>
+                <span class="w-3 h-3 rounded-full bg-emerald-500/80"></span>
+              </div>
+              <code class="text-stone-400 leading-relaxed">
+                <span class="text-rose-400">const</span> <span class="text-stone-200">app</span> = <span class="text-rose-400">await</span> <span class="text-amber-300">createServer</span>({"{"}<br/>
+                &nbsp;&nbsp;routes: <span class="text-stone-200">api</span>.<span class="text-amber-300">register</span>(),<br/>
+                &nbsp;&nbsp;database: <span class="text-stone-200">db</span>.<span class="text-amber-300">connect</span>(),<br/>
+                &nbsp;&nbsp;cache: <span class="text-emerald-400">redis</span>.<span class="text-amber-300">init</span>()<br/>
+                {"}"});
+              </code>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento-card bg-white rounded-[2rem] p-8 md:p-10 shadow-[0_20px_40px_-15px_rgba(0,0,0,0.06)] border border-stone-100 fade-in-up animation-delay-100 group hover:shadow-[0_30px_60px_-15px_rgba(0,0,0,0.1)] transition-shadow duration-500">
+          <div class="flex flex-col h-full justify-between min-h-[280px]">
+            <div>
+              <span class="inline-block font-mono text-xs tracking-wider uppercase text-rose-600 bg-rose-50 px-3 py-1 rounded-full mb-6">02</span>
+              <h3 class="font-display text-2xl tracking-tight text-stone-900 mb-3">Real-Time Systems</h3>
+              <p class="text-stone-500 leading-relaxed">WebSockets, event-driven architecture, live dashboards.</p>
+            </div>
+            <div class="mt-6 flex flex-col gap-3">
+              <div class="flex items-center gap-3">
+                <span class="pulse-dot w-3 h-3 rounded-full bg-emerald-500 relative"></span>
+                <span class="text-sm text-stone-600 font-mono">ws://stream.live</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="pulse-dot pulse-delay-1 w-3 h-3 rounded-full bg-amber-500 relative"></span>
+                <span class="text-sm text-stone-600 font-mono">events: 4.2K/s</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="pulse-dot pulse-delay-2 w-3 h-3 rounded-full bg-rose-500 relative"></span>
+                <span class="text-sm text-stone-600 font-mono">latency: 12ms</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="pulse-dot pulse-delay-3 w-3 h-3 rounded-full bg-blue-500 relative"></span>
+                <span class="text-sm text-stone-600 font-mono">uptime: 99.97%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 2: Narrow card + Wide card -->
+        <div class="bento-card bg-white rounded-[2rem] p-8 md:p-10 shadow-[0_20px_40px_-15px_rgba(0,0,0,0.06)] border border-stone-100 fade-in-up animation-delay-200 group hover:shadow-[0_30px_60px_-15px_rgba(0,0,0,0.1)] transition-shadow duration-500">
+          <div class="flex flex-col h-full justify-between min-h-[280px]">
+            <div>
+              <span class="inline-block font-mono text-xs tracking-wider uppercase text-rose-600 bg-rose-50 px-3 py-1 rounded-full mb-6">03</span>
+              <h3 class="font-display text-2xl tracking-tight text-stone-900 mb-3">Data Pipelines</h3>
+              <p class="text-stone-500 leading-relaxed">ETL workflows, analytics engines, real-time ingestion.</p>
+            </div>
+            <div class="mt-6 flex items-end gap-2 h-24">
+              <div class="chart-bar w-full bg-rose-100 rounded-t-lg" style="height:40%">
+                <div class="w-full h-full bg-rose-400 rounded-t-lg opacity-80"></div>
+              </div>
+              <div class="chart-bar w-full bg-rose-100 rounded-t-lg" style="height:65%">
+                <div class="w-full h-full bg-rose-500 rounded-t-lg opacity-80"></div>
+              </div>
+              <div class="chart-bar w-full bg-rose-100 rounded-t-lg" style="height:45%">
+                <div class="w-full h-full bg-rose-400 rounded-t-lg opacity-80"></div>
+              </div>
+              <div class="chart-bar w-full bg-rose-100 rounded-t-lg" style="height:85%">
+                <div class="w-full h-full bg-rose-600 rounded-t-lg opacity-80"></div>
+              </div>
+              <div class="chart-bar w-full bg-rose-100 rounded-t-lg" style="height:60%">
+                <div class="w-full h-full bg-rose-500 rounded-t-lg opacity-80"></div>
+              </div>
+              <div class="chart-bar w-full bg-rose-100 rounded-t-lg" style="height:95%">
+                <div class="w-full h-full bg-rose-600 rounded-t-lg opacity-80"></div>
+              </div>
+              <div class="chart-bar w-full bg-rose-100 rounded-t-lg" style="height:70%">
+                <div class="w-full h-full bg-rose-500 rounded-t-lg opacity-80"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento-card md:col-span-2 bg-white rounded-[2rem] p-8 md:p-10 shadow-[0_20px_40px_-15px_rgba(0,0,0,0.06)] border border-stone-100 fade-in-up animation-delay-300 group hover:shadow-[0_30px_60px_-15px_rgba(0,0,0,0.1)] transition-shadow duration-500">
+          <div class="flex flex-col h-full justify-between min-h-[280px]">
+            <div>
+              <span class="inline-block font-mono text-xs tracking-wider uppercase text-rose-600 bg-rose-50 px-3 py-1 rounded-full mb-6">04</span>
+              <h3 class="font-display text-2xl md:text-3xl tracking-tight text-stone-900 mb-3">Mobile Experiences</h3>
+              <p class="text-stone-500 leading-relaxed max-w-[65ch]">Cross-platform apps built with React Native and Flutter. Beautiful, performant, and offline-capable.</p>
+            </div>
+            <div class="mt-6 flex justify-center">
+              <div class="phone-frame relative w-[180px] h-[320px] rounded-[2rem] border-[3px] border-stone-800 bg-stone-950 p-2 shadow-[0_20px_40px_-15px_rgba(0,0,0,0.15)]">
+                <div class="absolute top-3 left-1/2 -translate-x-1/2 w-16 h-4 bg-stone-800 rounded-full"></div>
+                <div class="w-full h-full bg-gradient-to-b from-rose-50 to-white rounded-[1.4rem] flex flex-col items-center justify-center gap-3 overflow-hidden">
+                  <div class="w-10 h-10 rounded-xl bg-rose-100 flex items-center justify-center">
+                    <svg class="w-5 h-5 text-rose-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                  </div>
+                  <div class="w-20 h-2 bg-stone-200 rounded-full"></div>
+                  <div class="w-16 h-2 bg-stone-100 rounded-full"></div>
+                  <div class="mt-2 space-y-1.5 w-full px-4">
+                    <div class="w-full h-6 bg-rose-50 rounded-lg"></div>
+                    <div class="w-full h-6 bg-stone-50 rounded-lg"></div>
+                    <div class="w-full h-6 bg-stone-50 rounded-lg"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects -->
+  <section class="py-28 md:py-36 bg-[#fafaf9]" id="work">
+    <div class="max-w-[1400px] mx-auto px-6">
+      <div class="mb-20 fade-in-up">
+        <p class="font-mono text-xs tracking-widest uppercase text-rose-600 mb-4">Selected Work</p>
+        <h2 class="font-display text-4xl md:text-5xl lg:text-6xl tracking-tighter leading-none text-stone-900">Projects that shipped</h2>
+      </div>
+
+      <!-- Project Accordion Slider -->
+      <div class="project-accordion flex gap-3 h-[400px] md:h-[500px] mb-28 fade-in-up">
+        <div class="accordion-item relative flex-[1] hover:flex-[4] rounded-[1.5rem] overflow-hidden cursor-pointer transition-all duration-700 ease-[cubic-bezier(0.4,0,0.2,1)] group">
+          <img src="https://picsum.photos/seed/nomad-dash/800/600" alt="Nomad Analytics Dashboard" class="absolute inset-0 w-full h-full object-cover" loading="lazy"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-950/30 to-transparent"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-6 md:p-8">
+            <p class="font-mono text-xs text-rose-400 mb-2">01</p>
+            <h3 class="font-display text-xl md:text-2xl text-white tracking-tight">Nomad Analytics</h3>
+            <p class="text-stone-300 text-sm mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-200 max-w-[40ch]">IoT dashboard for livestock tracking across Mongolia</p>
+          </div>
+        </div>
+        <div class="accordion-item relative flex-[1] hover:flex-[4] rounded-[1.5rem] overflow-hidden cursor-pointer transition-all duration-700 ease-[cubic-bezier(0.4,0,0.2,1)] group">
+          <img src="https://picsum.photos/seed/tengri-cloud/800/600" alt="Tengri Cloud Platform" class="absolute inset-0 w-full h-full object-cover" loading="lazy"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-950/30 to-transparent"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-6 md:p-8">
+            <p class="font-mono text-xs text-rose-400 mb-2">02</p>
+            <h3 class="font-display text-xl md:text-2xl text-white tracking-tight">Tengri Cloud</h3>
+            <p class="text-stone-300 text-sm mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-200 max-w-[40ch]">SaaS platform serving thousands of businesses</p>
+          </div>
+        </div>
+        <div class="accordion-item relative flex-[1] hover:flex-[4] rounded-[1.5rem] overflow-hidden cursor-pointer transition-all duration-700 ease-[cubic-bezier(0.4,0,0.2,1)] group">
+          <img src="https://picsum.photos/seed/steppe-protocol/800/600" alt="Steppe Protocol" class="absolute inset-0 w-full h-full object-cover" loading="lazy"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-950/30 to-transparent"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-6 md:p-8">
+            <p class="font-mono text-xs text-rose-400 mb-2">03</p>
+            <h3 class="font-display text-xl md:text-2xl text-white tracking-tight">Steppe Protocol</h3>
+            <p class="text-stone-300 text-sm mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-200 max-w-[40ch]">Blockchain cashmere verification system</p>
+          </div>
+        </div>
+        <div class="accordion-item relative flex-[1] hover:flex-[4] rounded-[1.5rem] overflow-hidden cursor-pointer transition-all duration-700 ease-[cubic-bezier(0.4,0,0.2,1)] group">
+          <img src="https://picsum.photos/seed/khaan-commerce/800/600" alt="Khaan Commerce" class="absolute inset-0 w-full h-full object-cover" loading="lazy"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-950/30 to-transparent"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-6 md:p-8">
+            <p class="font-mono text-xs text-rose-400 mb-2">04</p>
+            <h3 class="font-display text-xl md:text-2xl text-white tracking-tight">Khaan Commerce</h3>
+            <p class="text-stone-300 text-sm mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-200 max-w-[40ch]">B2B marketplace connecting manufacturers</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Zig-zag Project Details -->
+      <!-- Project 1: Image left, text right -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center mb-28 md:mb-36 fade-in-up">
+        <div class="order-2 lg:order-1">
+          <img src="https://picsum.photos/seed/nomad-dash-detail/700/500" alt="Nomad Analytics Dashboard" class="w-full h-[320px] md:h-[420px] object-cover rounded-[2rem] shadow-[0_20px_40px_-15px_rgba(0,0,0,0.06)]" loading="lazy"/>
+        </div>
+        <div class="order-1 lg:order-2">
+          <span class="font-mono text-xs tracking-widest uppercase text-rose-600">01 / Nomad Analytics</span>
+          <h3 class="font-display text-3xl md:text-4xl tracking-tighter leading-none text-stone-900 mt-4 mb-4">IoT dashboard for livestock monitoring</h3>
+          <p class="text-stone-500 leading-relaxed max-w-[65ch] mb-6">Built an end-to-end IoT platform that collects sensor data from GPS-tagged livestock across Mongolia's vast grasslands, providing herders and agricultural agencies with real-time location, health, and migration pattern analytics.</p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="font-mono text-xs bg-stone-100 text-stone-600 px-3 py-1 rounded-full">React</span>
+            <span class="font-mono text-xs bg-stone-100 text-stone-600 px-3 py-1 rounded-full">Go</span>
+            <span class="font-mono text-xs bg-stone-100 text-stone-600 px-3 py-1 rounded-full">InfluxDB</span>
+          </div>
+          <div class="flex items-baseline gap-2">
+            <span class="font-display text-3xl tracking-tight text-rose-600 font-bold">340K+</span>
+            <span class="text-stone-500 text-sm">animals tracked across 12 provinces</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2: Text left, image right -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center mb-28 md:mb-36 fade-in-up">
+        <div>
+          <span class="font-mono text-xs tracking-widest uppercase text-rose-600">02 / Tengri Cloud</span>
+          <h3 class="font-display text-3xl md:text-4xl tracking-tighter leading-none text-stone-900 mt-4 mb-4">Multi-tenant SaaS platform</h3>
+          <p class="text-stone-500 leading-relaxed max-w-[65ch] mb-6">Designed and built a cloud-native SaaS platform from zero to launch, featuring role-based multi-tenancy, automated billing, real-time collaboration, and a developer-friendly API layer used by hundreds of integrators.</p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="font-mono text-xs bg-stone-100 text-stone-600 px-3 py-1 rounded-full">Next.js</span>
+            <span class="font-mono text-xs bg-stone-100 text-stone-600 px-3 py-1 rounded-full">PostgreSQL</span>
+            <span class="font-mono text-xs bg-stone-100 text-stone-600 px-3 py-1 rounded-full">Redis</span>
+          </div>
+          <div class="flex items-baseline gap-2">
+            <span class="font-display text-3xl tracking-tight text-rose-600 font-bold">2,800+</span>
+            <span class="text-stone-500 text-sm">businesses served daily</span>
+          </div>
+        </div>
+        <div>
+          <img src="https://picsum.photos/seed/tengri-detail/700/500" alt="Tengri Cloud Platform" class="w-full h-[320px] md:h-[420px] object-cover rounded-[2rem] shadow-[0_20px_40px_-15px_rgba(0,0,0,0.06)]" loading="lazy"/>
+        </div>
+      </div>
+
+      <!-- Project 3: Image left, text right -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center mb-28 md:mb-36 fade-in-up">
+        <div class="order-2 lg:order-1">
+          <img src="https://picsum.photos/seed/steppe-detail/700/500" alt="Steppe Protocol" class="w-full h-[320px] md:h-[420px] object-cover rounded-[2rem] shadow-[0_20px_40px_-15px_rgba(0,0,0,0.06)]" loading="lazy"/>
+        </div>
+        <div class="order-1 lg:order-2">
+          <span class="font-mono text-xs tracking-widest uppercase text-rose-600">03 / Steppe Protocol</span>
+          <h3 class="font-display text-3xl md:text-4xl tracking-tighter leading-none text-stone-900 mt-4 mb-4">Blockchain cashmere verification</h3>
+          <p class="text-stone-500 leading-relaxed max-w-[65ch] mb-6">Developed a Solana-based supply chain verification protocol that traces Mongolian cashmere from herder to global buyer, ensuring authenticity, fair pricing, and transparent provenance for premium textile exports.</p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="font-mono text-xs bg-stone-100 text-stone-600 px-3 py-1 rounded-full">Rust</span>
+            <span class="font-mono text-xs bg-stone-100 text-stone-600 px-3 py-1 rounded-full">Solana</span>
+            <span class="font-mono text-xs bg-stone-100 text-stone-600 px-3 py-1 rounded-full">GraphQL</span>
+          </div>
+          <div class="flex items-baseline gap-2">
+            <span class="font-display text-3xl tracking-tight text-rose-600 font-bold">$18M</span>
+            <span class="text-stone-500 text-sm">in verified cashmere exports</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 4: Text left, image right -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center fade-in-up">
+        <div>
+          <span class="font-mono text-xs tracking-widest uppercase text-rose-600">04 / Khaan Commerce</span>
+          <h3 class="font-display text-3xl md:text-4xl tracking-tighter leading-none text-stone-900 mt-4 mb-4">B2B marketplace platform</h3>
+          <p class="text-stone-500 leading-relaxed max-w-[65ch] mb-6">Created a B2B marketplace connecting Mongolian manufacturers with international buyers, featuring real-time inventory sync, multi-currency payments, automated logistics coordination, and powerful search powered by Elasticsearch.</p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="font-mono text-xs bg-stone-100 text-stone-600 px-3 py-1 rounded-full">Vue</span>
+            <span class="font-mono text-xs bg-stone-100 text-stone-600 px-3 py-1 rounded-full">Node</span>
+            <span class="font-mono text-xs bg-stone-100 text-stone-600 px-3 py-1 rounded-full">Elasticsearch</span>
+          </div>
+          <div class="flex items-baseline gap-2">
+            <span class="font-display text-3xl tracking-tight text-rose-600 font-bold">450+</span>
+            <span class="text-stone-500 text-sm">manufacturers connected globally</span>
+          </div>
+        </div>
+        <div>
+          <img src="https://picsum.photos/seed/khaan-detail/700/500" alt="Khaan Commerce Marketplace" class="w-full h-[320px] md:h-[420px] object-cover rounded-[2rem] shadow-[0_20px_40px_-15px_rgba(0,0,0,0.06)]" loading="lazy"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section class="py-28 md:py-36 bg-white" id="process">
+    <div class="max-w-[1400px] mx-auto px-6">
+      <div class="mb-20 fade-in-up">
+        <p class="font-mono text-xs tracking-widest uppercase text-rose-600 mb-4">How We Work</p>
+        <h2 class="font-display text-4xl md:text-5xl lg:text-6xl tracking-tighter leading-none text-stone-900">Our process</h2>
+      </div>
+
+      <div class="process-steps relative fade-in-up">
+        <!-- Connecting line -->
+        <div class="hidden md:block absolute top-1/2 left-0 right-0 h-px bg-stone-200 -translate-y-1/2 z-0"></div>
+
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-8 md:gap-4 relative z-10">
+          <div class="process-step flex flex-col items-center text-center">
+            <div class="w-14 h-14 rounded-full bg-[#fafaf9] border-2 border-rose-200 flex items-center justify-center mb-5 shadow-[0_8px_24px_-8px_rgba(225,29,72,0.15)] transition-all duration-300 hover:border-rose-400 hover:shadow-[0_12px_32px_-8px_rgba(225,29,72,0.25)]">
+              <span class="font-mono text-sm font-bold text-rose-600">01</span>
+            </div>
+            <h4 class="font-display text-lg tracking-tight text-stone-900 mb-2">Discovery</h4>
+            <p class="text-stone-400 text-sm leading-relaxed max-w-[18ch]">Understanding your goals and constraints</p>
+          </div>
+
+          <div class="process-step flex flex-col items-center text-center">
+            <div class="w-14 h-14 rounded-full bg-[#fafaf9] border-2 border-rose-200 flex items-center justify-center mb-5 shadow-[0_8px_24px_-8px_rgba(225,29,72,0.15)] transition-all duration-300 hover:border-rose-400 hover:shadow-[0_12px_32px_-8px_rgba(225,29,72,0.25)]">
+              <span class="font-mono text-sm font-bold text-rose-600">02</span>
+            </div>
+            <h4 class="font-display text-lg tracking-tight text-stone-900 mb-2">Architecture</h4>
+            <p class="text-stone-400 text-sm leading-relaxed max-w-[18ch]">Designing systems that scale</p>
+          </div>
+
+          <div class="process-step flex flex-col items-center text-center">
+            <div class="w-14 h-14 rounded-full bg-[#fafaf9] border-2 border-rose-200 flex items-center justify-center mb-5 shadow-[0_8px_24px_-8px_rgba(225,29,72,0.15)] transition-all duration-300 hover:border-rose-400 hover:shadow-[0_12px_32px_-8px_rgba(225,29,72,0.25)]">
+              <span class="font-mono text-sm font-bold text-rose-600">03</span>
+            </div>
+            <h4 class="font-display text-lg tracking-tight text-stone-900 mb-2">Build</h4>
+            <p class="text-stone-400 text-sm leading-relaxed max-w-[18ch]">Iterative sprints with weekly demos</p>
+          </div>
+
+          <div class="process-step flex flex-col items-center text-center">
+            <div class="w-14 h-14 rounded-full bg-[#fafaf9] border-2 border-rose-200 flex items-center justify-center mb-5 shadow-[0_8px_24px_-8px_rgba(225,29,72,0.15)] transition-all duration-300 hover:border-rose-400 hover:shadow-[0_12px_32px_-8px_rgba(225,29,72,0.25)]">
+              <span class="font-mono text-sm font-bold text-rose-600">04</span>
+            </div>
+            <h4 class="font-display text-lg tracking-tight text-stone-900 mb-2">Ship</h4>
+            <p class="text-stone-400 text-sm leading-relaxed max-w-[18ch]">Deploy, monitor, and validate</p>
+          </div>
+
+          <div class="process-step flex flex-col items-center text-center">
+            <div class="w-14 h-14 rounded-full bg-[#fafaf9] border-2 border-rose-200 flex items-center justify-center mb-5 shadow-[0_8px_24px_-8px_rgba(225,29,72,0.15)] transition-all duration-300 hover:border-rose-400 hover:shadow-[0_12px_32px_-8px_rgba(225,29,72,0.25)]">
+              <span class="font-mono text-sm font-bold text-rose-600">05</span>
+            </div>
+            <h4 class="font-display text-lg tracking-tight text-stone-900 mb-2">Iterate</h4>
+            <p class="text-stone-400 text-sm leading-relaxed max-w-[18ch]">Refine based on real usage data</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonial -->
+  <section class="py-28 md:py-36 bg-[#fafaf9]">
+    <div class="max-w-[1400px] mx-auto px-6">
+      <div class="max-w-4xl mx-auto text-center fade-in-up">
+        <svg class="w-12 h-12 text-rose-200 mx-auto mb-10" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+        <blockquote class="font-display text-2xl md:text-3xl lg:text-4xl tracking-tight leading-snug text-stone-800 mb-10">
+          Nexora delivered our entire fintech platform in four months. Their engineering quality matches any top-tier Silicon Valley team, at a pace that continually surprised us. They don't just write code — they understand the business problem.
+        </blockquote>
+        <div class="flex flex-col items-center">
+          <div class="w-14 h-14 rounded-full bg-stone-200 mb-4 overflow-hidden">
+            <img src="https://picsum.photos/seed/batbold/100/100" alt="Batbold Enkhtur" class="w-full h-full object-cover"/>
+          </div>
+          <p class="font-display text-lg text-stone-900 tracking-tight">Batbold Enkhtur</p>
+          <p class="text-stone-400 text-sm mt-1">CTO at Mongol Fintech</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Contact Form -->
+  <section class="py-28 md:py-36 bg-stone-100" id="contact">
+    <div class="max-w-[1400px] mx-auto px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24">
+        <div class="fade-in-up">
+          <p class="font-mono text-xs tracking-widest uppercase text-rose-600 mb-4">Start a Conversation</p>
+          <h2 class="font-display text-4xl md:text-5xl lg:text-6xl tracking-tighter leading-none text-stone-900 mb-6">Ready to build?</h2>
+          <p class="text-stone-500 leading-relaxed max-w-[65ch] text-lg mb-10">
+            Tell us about your project. We typically respond within 24 hours and can start most engagements within two weeks.
+          </p>
+          <div class="space-y-6 text-stone-400 text-sm">
+            <div class="flex items-center gap-3">
+              <svg class="w-5 h-5 text-rose-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
+              <span>hello@nexora.dev</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <svg class="w-5 h-5 text-rose-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 0115 0z"/></svg>
+              <span>Ulaanbaatar, Mongolia</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="space-y-6 fade-in-up animation-delay-200" onsubmit="return false;">
+          <div>
+            <label for="name" class="block text-sm font-medium text-stone-700 mb-2">Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Your name"
+              class="w-full bg-white border border-stone-200 rounded-xl px-5 py-3.5 text-stone-900 placeholder-stone-300 focus:outline-none focus:ring-2 focus:ring-rose-500/20 focus:border-rose-300 transition-all"
+            />
+          </div>
+          <div>
+            <label for="email" class="block text-sm font-medium text-stone-700 mb-2">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="you@company.com"
+              class="w-full bg-white border border-stone-200 rounded-xl px-5 py-3.5 text-stone-900 placeholder-stone-300 focus:outline-none focus:ring-2 focus:ring-rose-500/20 focus:border-rose-300 transition-all"
+            />
+          </div>
+          <div>
+            <label for="brief" class="block text-sm font-medium text-stone-700 mb-2">Project Brief</label>
+            <textarea
+              id="brief"
+              name="brief"
+              rows="5"
+              placeholder="Tell us about your project — goals, timeline, tech preferences..."
+              class="w-full bg-white border border-stone-200 rounded-xl px-5 py-3.5 text-stone-900 placeholder-stone-300 focus:outline-none focus:ring-2 focus:ring-rose-500/20 focus:border-rose-300 transition-all resize-none"
+            ></textarea>
+          </div>
+          <button type="submit" class="w-full bg-rose-600 hover:bg-rose-700 text-white font-medium py-4 rounded-full transition-colors text-sm tracking-wide">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-16 bg-stone-950 text-stone-400">
+    <div class="max-w-[1400px] mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8 mb-16">
+        <div>
+          <a href="#" class="font-display font-bold text-xl tracking-tight text-white mb-4 block">NEXORA</a>
+          <p class="text-sm leading-relaxed max-w-[30ch]">
+            Bayangol District, 4th Khoroo<br/>
+            Peace Avenue 24/3<br/>
+            Ulaanbaatar 16050, Mongolia
+          </p>
+        </div>
+        <div>
+          <h4 class="font-display text-sm text-white tracking-tight mb-4">Services</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#" class="hover:text-white transition-colors">Full-Stack Development</a></li>
+            <li><a href="#" class="hover:text-white transition-colors">Real-Time Systems</a></li>
+            <li><a href="#" class="hover:text-white transition-colors">Data Engineering</a></li>
+            <li><a href="#" class="hover:text-white transition-colors">Mobile Applications</a></li>
+            <li><a href="#" class="hover:text-white transition-colors">Cloud Architecture</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-display text-sm text-white tracking-tight mb-4">Connect</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#" class="hover:text-white transition-colors">GitHub</a></li>
+            <li><a href="#" class="hover:text-white transition-colors">LinkedIn</a></li>
+            <li><a href="#" class="hover:text-white transition-colors">Twitter / X</a></li>
+            <li><a href="#" class="hover:text-white transition-colors">hello@nexora.dev</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-stone-800 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+        <p class="text-xs text-stone-500">2026 Nexora. All rights reserved.</p>
+        <p class="text-xs text-stone-600">Built with care in Ulaanbaatar</p>
+      </div>
+    </div>
+  </footer>
+
+</Layout>
+
+<style>
+  /* ===== Base ===== */
+  body {
+    background-color: #fafaf9;
+  }
+
+  ::selection {
+    background-color: rgba(225, 29, 72, 0.15);
+    color: inherit;
+  }
+
+  /* ===== Scroll-driven fade-in-up animations ===== */
+  .fade-in-up {
+    opacity: 0;
+    transform: translateY(32px);
+    animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    animation-timeline: view();
+    animation-range: entry 0% entry 30%;
+  }
+
+  /* Fallback for browsers without animation-timeline support */
+  @supports not (animation-timeline: view()) {
+    .fade-in-up {
+      animation: fadeInUpFallback 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .animation-delay-100 {
+      animation-delay: 0.1s;
+    }
+
+    .animation-delay-200 {
+      animation-delay: 0.2s;
+    }
+
+    .animation-delay-300 {
+      animation-delay: 0.3s;
+    }
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(32px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fadeInUpFallback {
+    from {
+      opacity: 0;
+      transform: translateY(32px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* ===== Delay utility classes ===== */
+  .animation-delay-100 {
+    animation-delay: 0.1s;
+  }
+  .animation-delay-200 {
+    animation-delay: 0.2s;
+  }
+  .animation-delay-300 {
+    animation-delay: 0.3s;
+  }
+
+  /* ===== Pulse dot animation ===== */
+  .pulse-dot::before {
+    content: '';
+    position: absolute;
+    inset: -4px;
+    border-radius: 9999px;
+    background: inherit;
+    opacity: 0;
+    animation: pulseRing 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  .pulse-delay-1::before {
+    animation-delay: 0.5s;
+  }
+  .pulse-delay-2::before {
+    animation-delay: 1s;
+  }
+  .pulse-delay-3::before {
+    animation-delay: 1.5s;
+  }
+
+  @keyframes pulseRing {
+    0% {
+      opacity: 0.6;
+      transform: scale(1);
+    }
+    100% {
+      opacity: 0;
+      transform: scale(2.5);
+    }
+  }
+
+  /* ===== Chart bar animation ===== */
+  .chart-bar {
+    transition: height 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .bento-card:hover .chart-bar {
+    animation: barGrow 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  @keyframes barGrow {
+    0% { transform: scaleY(0.8); }
+    50% { transform: scaleY(1.1); }
+    100% { transform: scaleY(1); }
+  }
+
+  /* ===== Phone frame subtle float ===== */
+  .phone-frame {
+    animation: phoneFloat 6s ease-in-out infinite;
+  }
+
+  @keyframes phoneFloat {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+  }
+
+  /* ===== Hero image wrapper ===== */
+  .hero-image-wrapper img {
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .hero-image-wrapper:hover img {
+    transform: scale(1.02);
+  }
+
+  /* ===== Project accordion slider ===== */
+  .project-accordion {
+    container-type: inline-size;
+  }
+
+  .accordion-item {
+    min-width: 60px;
+  }
+
+  @container (max-width: 640px) {
+    .project-accordion {
+      flex-direction: column;
+      height: auto;
+    }
+
+    .accordion-item {
+      height: 120px;
+      flex: none !important;
+    }
+
+    .accordion-item:hover {
+      height: 280px;
+      flex: none !important;
+    }
+  }
+
+  /* ===== Process step connecting dots ===== */
+  .process-step {
+    position: relative;
+  }
+
+  .process-step > div:first-child {
+    position: relative;
+    z-index: 10;
+  }
+
+  /* ===== Bento card interactions ===== */
+  .bento-card {
+    transition: box-shadow 0.5s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .bento-card:hover {
+    transform: translateY(-4px);
+  }
+
+  /* ===== Code block syntax highlight shimmer ===== */
+  .bento-card code {
+    position: relative;
+  }
+
+  .bento-card:hover code::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(225, 29, 72, 0.04), transparent);
+    animation: codeShimmer 1.5s ease-in-out;
+  }
+
+  @keyframes codeShimmer {
+    from { left: -100%; }
+    to { left: 100%; }
+  }
+
+  /* ===== Form focus glow ===== */
+  input:focus,
+  textarea:focus {
+    box-shadow: 0 0 0 4px rgba(225, 29, 72, 0.08);
+  }
+
+  /* ===== Smooth scroll offset for nav ===== */
+  :target {
+    scroll-margin-top: 80px;
+  }
+
+  /* ===== Typography fine-tuning ===== */
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  /* ===== Subtle noise texture overlay ===== */
+  section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    opacity: 0.015;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-size: 128px 128px;
+  }
+
+  section {
+    position: relative;
+  }
+
+  /* ===== Scrollbar styling ===== */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #fafaf9;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #d6d3d1;
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #a8a29e;
+  }
+</style>

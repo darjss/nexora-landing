@@ -1,0 +1,260 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Nexora | Liquid Chrome" theme="dark">
+  <div class="bg-[#e4e4e7] text-zinc-900 font-sans min-h-screen relative overflow-x-hidden selection:bg-rose-500/30 selection:text-rose-900">
+    
+    <!-- ThreeJS WebGL Background (Liquid Object) -->
+    <div id="three-liquid" class="fixed inset-0 z-0 pointer-events-none"></div>
+
+    <!-- Frosted Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/30 backdrop-blur-2xl border-b border-white/50">
+      <div class="max-w-[1400px] mx-auto px-6 py-5 flex justify-between items-center">
+        <div class="font-display text-2xl tracking-tighter font-bold">NEXORA</div>
+        <div class="hidden md:flex gap-8 text-sm font-medium text-zinc-600">
+          <a href="#philosophy" class="hover:text-rose-600 transition-colors">Philosophy</a>
+          <a href="#process" class="hover:text-rose-600 transition-colors">Process</a>
+          <a href="#pricing" class="hover:text-rose-600 transition-colors">Pricing</a>
+        </div>
+        <a href="#contact" class="px-6 py-2.5 bg-zinc-900 text-white rounded-full text-sm font-medium hover:bg-rose-600 transition-colors">
+          Start Project
+        </a>
+      </div>
+    </header>
+
+    <main class="relative z-10 pt-40 mix-blend-multiply">
+      
+      <!-- Hero -->
+      <section class="min-h-[80vh] flex flex-col items-center justify-center text-center px-6 max-w-5xl mx-auto">
+        <h1 class="text-6xl md:text-9xl font-display font-black tracking-tighter leading-[0.9] mb-8 text-zinc-900">
+          Fluid<br/>Engineering.
+        </h1>
+        <p class="text-xl md:text-3xl text-zinc-600 max-w-3xl leading-relaxed mb-12">
+          We shape raw code into seamless, fluid digital experiences. Nexora is an elite development firm building products that feel inevitable.
+        </p>
+      </section>
+
+      <!-- Deep Content: Philosophy -->
+      <section id="philosophy" class="py-32 px-6 max-w-[1400px] mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 md:gap-32 items-center">
+          <div>
+            <h2 class="text-4xl md:text-6xl font-display font-bold mb-8">Rigid Systems.<br/>Fluid Interfaces.</h2>
+            <p class="text-lg text-zinc-700 leading-relaxed mb-6">
+              The best software hides its complexity. Underneath a seemingly weightless interface lies a deeply engineered, hyper-rigid system of APIs, databases, and microservices.
+            </p>
+            <p class="text-lg text-zinc-700 leading-relaxed mb-8">
+              Based in Ulaanbaatar, our engineering team obsesses over the duality of software: absolute strictness in the backend logic, and absolute fluidity in the user interface.
+            </p>
+            <div class="flex gap-4">
+              <span class="px-4 py-2 border border-zinc-300 rounded-full text-sm font-mono text-zinc-600">TypeScript</span>
+              <span class="px-4 py-2 border border-zinc-300 rounded-full text-sm font-mono text-zinc-600">Rust</span>
+              <span class="px-4 py-2 border border-zinc-300 rounded-full text-sm font-mono text-zinc-600">WebGL</span>
+            </div>
+          </div>
+          <!-- Right side left intentionally empty for the 3D object to shine through -->
+          <div class="hidden md:block h-[500px]"></div>
+        </div>
+      </section>
+
+      <!-- Detailed Process -->
+      <section id="process" class="py-32 bg-white/60 backdrop-blur-lg border-y border-zinc-200">
+        <div class="max-w-[1400px] mx-auto px-6">
+          <div class="mb-20 text-center">
+            <h2 class="text-5xl md:text-7xl font-display font-bold mb-6">How We Execute</h2>
+            <p class="text-xl text-zinc-600 max-w-2xl mx-auto">A transparent, rigorous, and highly iterative methodology.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Step 1 -->
+            <div class="bg-white p-10 rounded-[2rem] shadow-[0_20px_40px_-15px_rgba(0,0,0,0.05)]">
+              <div class="text-rose-600 font-mono text-sm mb-4">Phase 01</div>
+              <h3 class="text-2xl font-display font-bold mb-4">Architecture & Design</h3>
+              <p class="text-zinc-600 leading-relaxed mb-6">Before writing code, we architect the database schemas, map the API routes, and wireframe the user flow. We ensure the foundation is flawless.</p>
+              <ul class="space-y-3 border-t border-zinc-100 pt-6">
+                <li class="flex items-center gap-3 text-sm text-zinc-700">
+                  <svg class="w-4 h-4 text-rose-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg> Database Modeling
+                </li>
+                <li class="flex items-center gap-3 text-sm text-zinc-700">
+                  <svg class="w-4 h-4 text-rose-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg> Figma High-Fidelity UI
+                </li>
+              </ul>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="bg-white p-10 rounded-[2rem] shadow-[0_20px_40px_-15px_rgba(0,0,0,0.05)] md:-translate-y-8">
+              <div class="text-rose-600 font-mono text-sm mb-4">Phase 02</div>
+              <h3 class="text-2xl font-display font-bold mb-4">Development Sprints</h3>
+              <p class="text-zinc-600 leading-relaxed mb-6">We build in 2-week sprints, deploying continuously to a staging environment so you can touch and feel the progress in real-time.</p>
+              <ul class="space-y-3 border-t border-zinc-100 pt-6">
+                <li class="flex items-center gap-3 text-sm text-zinc-700">
+                  <svg class="w-4 h-4 text-rose-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg> Full-Stack Engineering
+                </li>
+                <li class="flex items-center gap-3 text-sm text-zinc-700">
+                  <svg class="w-4 h-4 text-rose-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg> Motion Integration
+                </li>
+              </ul>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="bg-white p-10 rounded-[2rem] shadow-[0_20px_40px_-15px_rgba(0,0,0,0.05)]">
+              <div class="text-rose-600 font-mono text-sm mb-4">Phase 03</div>
+              <h3 class="text-2xl font-display font-bold mb-4">Scale & Handoff</h3>
+              <p class="text-zinc-600 leading-relaxed mb-6">Rigorous QA, load testing, and SEO optimization. We deploy to global edge networks and provide complete documentation.</p>
+              <ul class="space-y-3 border-t border-zinc-100 pt-6">
+                <li class="flex items-center gap-3 text-sm text-zinc-700">
+                  <svg class="w-4 h-4 text-rose-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg> Edge Deployment
+                </li>
+                <li class="flex items-center gap-3 text-sm text-zinc-700">
+                  <svg class="w-4 h-4 text-rose-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg> Performance Audits
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing / Retainers -->
+      <section id="pricing" class="py-32 px-6 max-w-[1400px] mx-auto">
+        <div class="text-center mb-20">
+          <h2 class="text-5xl md:text-7xl font-display font-bold mb-6">Partnership Models</h2>
+          <p class="text-xl text-zinc-600 max-w-2xl mx-auto">We do not do hourly billing. We offer fixed-scope builds or dedicated retainers.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+          <!-- Tier 1 -->
+          <div class="p-10 bg-white border border-zinc-200 rounded-[2rem] hover:shadow-[0_30px_60px_-15px_rgba(0,0,0,0.1)] transition-shadow">
+            <h3 class="text-3xl font-display font-bold mb-2">Dedicated Team</h3>
+            <p class="text-zinc-500 mb-8">A full squad acting as your technical co-founders.</p>
+            <div class="text-5xl font-bold mb-8">Custom<span class="text-xl text-zinc-400 font-normal">/mo</span></div>
+            <ul class="space-y-4 mb-10">
+              <li class="flex items-center gap-3 text-zinc-700"><span class="w-1.5 h-1.5 bg-zinc-900 rounded-full"></span> Dedicated PM & Lead Engineer</li>
+              <li class="flex items-center gap-3 text-zinc-700"><span class="w-1.5 h-1.5 bg-zinc-900 rounded-full"></span> Unlimited development scope</li>
+              <li class="flex items-center gap-3 text-zinc-700"><span class="w-1.5 h-1.5 bg-zinc-900 rounded-full"></span> Weekly sprints & standups</li>
+              <li class="flex items-center gap-3 text-zinc-700"><span class="w-1.5 h-1.5 bg-zinc-900 rounded-full"></span> 24/7 Priority Support</li>
+            </ul>
+            <a href="#" class="block w-full py-4 bg-zinc-100 text-zinc-900 text-center rounded-xl font-medium hover:bg-zinc-200 transition-colors">Inquire Availability</a>
+          </div>
+
+          <!-- Tier 2 -->
+          <div class="p-10 bg-zinc-900 text-white border border-zinc-800 rounded-[2rem] relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-rose-500 rounded-full blur-[80px] opacity-50"></div>
+            <h3 class="text-3xl font-display font-bold mb-2 relative z-10">Fixed Scope</h3>
+            <p class="text-zinc-400 mb-8 relative z-10">End-to-end delivery of a specific product.</p>
+            <div class="text-5xl font-bold mb-8 relative z-10">From $15k</div>
+            <ul class="space-y-4 mb-10 relative z-10">
+              <li class="flex items-center gap-3 text-zinc-300"><span class="w-1.5 h-1.5 bg-rose-500 rounded-full"></span> Perfect for V1 / MVP builds</li>
+              <li class="flex items-center gap-3 text-zinc-300"><span class="w-1.5 h-1.5 bg-rose-500 rounded-full"></span> Fixed timeline & budget guarantee</li>
+              <li class="flex items-center gap-3 text-zinc-300"><span class="w-1.5 h-1.5 bg-rose-500 rounded-full"></span> Comprehensive handoff</li>
+              <li class="flex items-center gap-3 text-zinc-300"><span class="w-1.5 h-1.5 bg-rose-500 rounded-full"></span> 30 days post-launch support</li>
+            </ul>
+            <a href="#" class="block w-full py-4 bg-rose-600 text-white text-center rounded-xl font-medium hover:bg-rose-500 transition-colors relative z-10">Get an Estimate</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer id="contact" class="py-20 px-6 border-t border-zinc-300 bg-zinc-100/80 backdrop-blur-xl mt-20">
+        <div class="max-w-[1400px] mx-auto flex flex-col md:flex-row justify-between items-end gap-12">
+          <div>
+            <h2 class="text-5xl md:text-7xl font-display font-bold mb-6">Initiate.</h2>
+            <a href="mailto:hello@nexora.mn" class="text-2xl md:text-4xl text-rose-600 font-medium hover:text-rose-500 transition-colors">hello@nexora.mn</a>
+          </div>
+          <div class="text-right font-mono text-sm text-zinc-500 space-y-2">
+            <p>Nexora Development Agency</p>
+            <p>Ulaanbaatar, Mongolia</p>
+            <p>Operating Globally</p>
+            <p class="pt-4 text-xs">© 2026</p>
+          </div>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+</Layout>
+
+<script>
+  import * as THREE from 'three';
+
+  const initLiquid = () => {
+    const container = document.getElementById('three-liquid');
+    if (!container) return;
+
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(45, window.innerWidth / window.innerHeight, 0.1, 100);
+    camera.position.z = 10;
+
+    const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    container.appendChild(renderer.domElement);
+
+    // TorusKnot
+    const geometry = new THREE.TorusKnotGeometry(2.5, 0.8, 200, 32);
+    
+    // Normal material gives it that trippy, colorful fluid look
+    const material = new THREE.MeshNormalMaterial({
+        wireframe: false
+    });
+
+    const mesh = new THREE.Mesh(geometry, material);
+    
+    // Position it slightly off-center to the right for desktop
+    if(window.innerWidth > 768) {
+      mesh.position.x = 3;
+    }
+
+    scene.add(mesh);
+
+    let mouseX = 0;
+    let mouseY = 0;
+
+    document.addEventListener('mousemove', (e) => {
+        mouseX = (e.clientX / window.innerWidth) * 2 - 1;
+        mouseY = -(e.clientY / window.innerHeight) * 2 + 1;
+    });
+
+    // Scroll interaction
+    let scrollY = 0;
+    window.addEventListener('scroll', () => {
+        scrollY = window.scrollY;
+    });
+
+    const clock = new THREE.Clock();
+
+    const animate = () => {
+        requestAnimationFrame(animate);
+        const t = clock.getElapsedTime();
+
+        // Base rotation
+        mesh.rotation.x = t * 0.2 + mouseY * 0.5 + scrollY * 0.001;
+        mesh.rotation.y = t * 0.3 + mouseX * 0.5 + scrollY * 0.001;
+
+        // "Fluid" deformation via scale pulsing
+        mesh.scale.x = 1 + Math.sin(t * 2) * 0.05;
+        mesh.scale.y = 1 + Math.cos(t * 2.5) * 0.05;
+        mesh.scale.z = 1 + Math.sin(t * 1.5) * 0.05;
+
+        // Parallax scroll effect
+        mesh.position.y = -scrollY * 0.002;
+
+        renderer.render(scene, camera);
+    };
+
+    animate();
+
+    window.addEventListener('resize', () => {
+        camera.aspect = window.innerWidth / window.innerHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(window.innerWidth, window.innerHeight);
+        
+        if(window.innerWidth > 768) {
+            mesh.position.x = 3;
+        } else {
+            mesh.position.x = 0;
+        }
+    });
+  };
+
+  initLiquid();
+</script>

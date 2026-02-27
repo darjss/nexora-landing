@@ -1,0 +1,126 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Nexora | Asymmetric Editorial" theme="light">
+  <div class="min-h-[100dvh] bg-[#f7f5f0] text-stone-900 font-sans selection:bg-emerald-200 overflow-hidden relative">
+    
+    <!-- Subtle Grid Background -->
+    <div class="absolute inset-0 z-0 opacity-[0.03] pointer-events-none bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"></div>
+
+    <header class="relative z-10 flex justify-between items-start p-6 md:p-12 mix-blend-multiply">
+      <div class="text-xl font-display font-medium tracking-wide">Nexora.</div>
+      <div class="flex gap-8 text-sm uppercase tracking-widest text-stone-500">
+        <a href="#" class="hover:text-emerald-700 transition-colors">Work</a>
+        <a href="#" class="hover:text-emerald-700 transition-colors">Studio</a>
+        <a href="#" class="hover:text-emerald-700 transition-colors">Contact</a>
+      </div>
+    </header>
+
+    <main class="relative z-10 max-w-[1400px] mx-auto px-6 md:px-12 pb-32">
+      
+      <!-- Hero Section -->
+      <section class="pt-12 md:pt-24 pb-32 grid grid-cols-1 md:grid-cols-12 gap-8 items-end">
+        <div class="md:col-span-8 z-10">
+          <h1 class="text-[12vw] md:text-[8vw] leading-[0.85] font-display tracking-tighter text-stone-900 mb-8">
+            Digital<br/>
+            Craftsmanship.
+          </h1>
+        </div>
+        <div class="md:col-span-4 md:-ml-12 z-0 relative pb-4">
+           <div class="w-full h-[300px] md:h-[450px] overflow-hidden rounded-sm relative">
+             <img src="https://picsum.photos/seed/nexora-studio/800/1000" alt="Studio Vibe" class="w-full h-full object-cover grayscale opacity-90 hover:grayscale-0 transition-all duration-1000 hover:scale-105" />
+             <!-- Decorative Stamp -->
+             <div class="absolute bottom-4 right-4 w-16 h-16 rounded-full bg-emerald-700 text-white flex items-center justify-center text-xs font-mono uppercase tracking-widest transform rotate-12">
+               EST.
+               <br/>26
+             </div>
+           </div>
+        </div>
+      </section>
+
+      <!-- Intro Text -->
+      <section class="grid grid-cols-1 md:grid-cols-12 gap-8 mb-32 md:-mt-16 relative z-20">
+        <div class="md:col-start-2 md:col-span-5 bg-[#f7f5f0] p-8 md:p-12 shadow-[0_20px_40px_-15px_rgba(0,0,0,0.05)] border border-stone-200">
+          <p class="text-xl md:text-2xl leading-relaxed text-stone-600 font-light">
+            Based in Ulaanbaatar, Nexora operates at the intersection of aesthetic design and rigorous engineering. We build software that feels as premium as it performs.
+          </p>
+          <a href="#projects" class="inline-block mt-8 text-emerald-700 font-medium hover:text-emerald-800 uppercase tracking-widest text-sm relative group overflow-hidden">
+            <span class="relative z-10">Explore Selected Works</span>
+            <div class="absolute bottom-0 left-0 w-full h-[1px] bg-emerald-200 origin-left scale-x-100 group-hover:scale-x-0 transition-transform duration-300"></div>
+            <div class="absolute bottom-0 left-0 w-full h-[1px] bg-emerald-700 origin-right scale-x-0 group-hover:scale-x-100 transition-transform duration-300 delay-100"></div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Asymmetric Projects Grid -->
+      <section id="projects" class="mb-40">
+        
+        <div class="flex items-center gap-4 mb-16">
+          <h2 class="text-sm font-mono uppercase tracking-widest text-stone-400">01 / Index</h2>
+          <div class="flex-grow h-[1px] bg-stone-200"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-16">
+          
+          <!-- Project 1 (Offset Left) -->
+          <article class="md:col-span-7 group cursor-pointer">
+            <div class="overflow-hidden rounded-sm mb-6 bg-stone-200">
+              <img src="https://picsum.photos/seed/editorial1/1200/800" alt="E-Commerce" class="w-full aspect-[4/3] object-cover scale-100 group-hover:scale-105 transition-transform duration-1000 ease-[cubic-bezier(0.16,1,0.3,1)]" />
+            </div>
+            <div class="flex justify-between items-baseline">
+              <div>
+                <h3 class="text-3xl font-display mb-1 text-stone-800 group-hover:text-emerald-700 transition-colors">Aura Commerce</h3>
+                <p class="text-stone-500 font-light text-sm">Headless Architecture</p>
+              </div>
+              <span class="text-xs font-mono text-stone-400">2026</span>
+            </div>
+          </article>
+
+          <!-- Project 2 (Offset Right, pushed down) -->
+          <article class="md:col-start-7 md:col-span-6 md:mt-48 group cursor-pointer">
+            <div class="overflow-hidden rounded-sm mb-6 bg-stone-200">
+              <img src="https://picsum.photos/seed/editorial2/1000/1000" alt="Fintech" class="w-full aspect-square object-cover scale-100 group-hover:scale-105 transition-transform duration-1000 ease-[cubic-bezier(0.16,1,0.3,1)]" />
+            </div>
+            <div class="flex justify-between items-baseline">
+              <div>
+                <h3 class="text-3xl font-display mb-1 text-stone-800 group-hover:text-emerald-700 transition-colors">Vanguard Fin</h3>
+                <p class="text-stone-500 font-light text-sm">Web Application</p>
+              </div>
+              <span class="text-xs font-mono text-stone-400">2025</span>
+            </div>
+          </article>
+
+          <!-- Project 3 (Center wide) -->
+          <article class="md:col-span-10 md:col-start-2 mt-16 md:mt-32 group cursor-pointer">
+            <div class="overflow-hidden rounded-sm mb-6 bg-stone-200">
+              <img src="https://picsum.photos/seed/editorial3/1600/700" alt="Dashboard" class="w-full aspect-[21/9] object-cover scale-100 group-hover:scale-105 transition-transform duration-1000 ease-[cubic-bezier(0.16,1,0.3,1)]" />
+            </div>
+            <div class="flex justify-between items-baseline">
+              <div>
+                <h3 class="text-3xl font-display mb-1 text-stone-800 group-hover:text-emerald-700 transition-colors">Nexus OS</h3>
+                <p class="text-stone-500 font-light text-sm">SaaS Dashboard</p>
+              </div>
+              <span class="text-xs font-mono text-stone-400">2026</span>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="border-t border-stone-200 pt-16 flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+        <div>
+          <h2 class="text-4xl md:text-5xl font-display tracking-tight mb-4">Start a dialogue.</h2>
+          <a href="mailto:hello@nexora.mn" class="text-lg text-emerald-700 hover:text-emerald-800 transition-colors border-b border-emerald-200 hover:border-emerald-700 pb-1">hello@nexora.mn</a>
+        </div>
+        <div class="text-right flex flex-col gap-2 text-sm text-stone-500 uppercase tracking-widest font-mono">
+          <span>Nexora Agency</span>
+          <span>Ulaanbaatar, MN</span>
+          <span>© 2026</span>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+</Layout>

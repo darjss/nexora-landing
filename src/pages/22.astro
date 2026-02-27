@@ -1,0 +1,97 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const services = [
+  "FRONTEND ARCHITECTURE",
+  "SYSTEMS DESIGN",
+  "API DEVELOPMENT",
+  "TECHNICAL SEO",
+  "PERFORMANCE AUDIT",
+  "E-COMMERCE"
+];
+---
+
+<Layout title="Nexora | The Wireframe Grid" theme="light">
+  <main class="min-h-screen bg-[#F4F4F0] text-[#0000FF] font-mono selection:bg-[#0000FF] selection:text-[#F4F4F0]">
+    <div class="max-w-[100vw] overflow-hidden border-x-2 border-[#0000FF] mx-auto min-h-screen flex flex-col">
+      
+      <!-- Top Bar -->
+      <header class="grid grid-cols-3 border-b-2 border-[#0000FF] text-sm md:text-base uppercase font-bold tracking-widest divide-x-2 divide-[#0000FF]">
+        <div class="p-4 flex items-center justify-center hover:bg-[#0000FF] hover:text-[#F4F4F0] transition-colors cursor-pointer">
+          NEXORA V2.0
+        </div>
+        <div class="p-4 flex items-center justify-center hover:bg-[#0000FF] hover:text-[#F4F4F0] transition-colors cursor-pointer">
+          MONGOLIA
+        </div>
+        <div class="p-4 flex items-center justify-center hover:bg-[#0000FF] hover:text-[#F4F4F0] transition-colors cursor-pointer bg-[#0000FF] text-[#F4F4F0]">
+          INITIATE PROJECT
+        </div>
+      </header>
+
+      <!-- Massive Hero -->
+      <section class="border-b-2 border-[#0000FF] grid grid-cols-1 lg:grid-cols-4 divide-y-2 lg:divide-y-0 lg:divide-x-2 divide-[#0000FF] flex-grow">
+        <div class="lg:col-span-3 p-8 md:p-16 flex flex-col justify-center relative overflow-hidden">
+          <!-- Background Grid Lines -->
+          <div class="absolute inset-0 pointer-events-none opacity-20" style="background-image: linear-gradient(#0000FF 1px, transparent 1px), linear-gradient(90deg, #0000FF 1px, transparent 1px); background-size: 40px 40px;"></div>
+          
+          <h1 class="font-display text-[12vw] lg:text-[8vw] leading-[0.8] font-black uppercase tracking-tighter relative z-10 mix-blend-multiply">
+            Hyper<br/>
+            Engineered<br/>
+            Software.
+          </h1>
+        </div>
+        <div class="lg:col-span-1 flex flex-col divide-y-2 divide-[#0000FF]">
+          <div class="p-8 flex-grow flex items-end">
+            <p class="text-xl font-bold uppercase leading-tight">
+              We design and build digital infrastructure for high-growth companies. No compromise.
+            </p>
+          </div>
+          <div class="p-8 bg-[#0000FF] text-[#F4F4F0]">
+            <div class="text-6xl font-display font-black">99.9%</div>
+            <div class="text-sm uppercase font-bold mt-2">Uptime Guarantee</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Grid -->
+      <section class="border-b-2 border-[#0000FF] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 divide-y-2 md:divide-y-0 md:divide-x-2 lg:divide-x-2 lg:divide-y-0 divide-[#0000FF]">
+        {services.map((service, idx) => (
+          <div class="group relative overflow-hidden p-12 hover:bg-[#0000FF] hover:text-[#F4F4F0] transition-colors cursor-pointer border-b-2 md:border-b-0 lg:border-b-2 border-[#0000FF] last:border-b-0">
+            <div class="text-5xl font-display font-black opacity-20 mb-8">0{idx + 1}</div>
+            <h3 class="text-3xl font-display font-bold uppercase">{service}</h3>
+            <div class="absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12H19M19 12L12 5M19 12L12 19" />
+              </svg>
+            </div>
+          </div>
+        ))}
+      </section>
+
+      <!-- Scrolling Marquee Data -->
+      <div class="p-4 border-b-2 border-[#0000FF] bg-[#0000FF] text-[#F4F4F0] overflow-hidden whitespace-nowrap">
+         <div class="animate-[marquee_20s_linear_infinite] inline-block font-bold text-xl uppercase tracking-widest">
+           [DATA] 192.168.1.1 — SYSTEM OPTIMAL — DEPLOYING RESOURCES — NEXT.JS / ASTRO / TAILWIND — DATABASE SYNCED — [DATA] 192.168.1.1 — SYSTEM OPTIMAL — DEPLOYING RESOURCES — NEXT.JS / ASTRO / TAILWIND — DATABASE SYNCED — 
+         </div>
+      </div>
+
+      <!-- Footer / Contact -->
+      <footer class="grid grid-cols-1 md:grid-cols-2 divide-y-2 md:divide-y-0 md:divide-x-2 divide-[#0000FF]">
+        <div class="p-12 md:p-24 flex flex-col justify-center">
+          <h2 class="text-5xl md:text-7xl font-display font-black uppercase mb-8 leading-[0.9]">Start<br/>The<br/>Process.</h2>
+          <a href="mailto:hello@nexora.dev" class="text-2xl font-bold underline decoration-2 underline-offset-8 hover:bg-[#0000FF] hover:text-[#F4F4F0] w-max transition-colors p-2 -ml-2">HELLO@NEXORA.DEV</a>
+        </div>
+        <div class="p-12 md:p-24 bg-[url('https://picsum.photos/seed/tech/800/800')] bg-cover bg-center grayscale mix-blend-multiply opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-500 cursor-crosshair">
+          <!-- Image area placeholder -->
+        </div>
+      </footer>
+    </div>
+  </main>
+</Layout>
+
+<style>
+  @keyframes marquee {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-50%); }
+  }
+</style>

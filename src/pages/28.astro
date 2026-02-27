@@ -1,0 +1,42 @@
+---
+import Layout from '../layouts/Layout.astro';
+import TypographyScene from '../components/TypographyScene.jsx';
+---
+
+<Layout title="Nexora | Deep Scroll" theme="dark">
+  <div class="bg-black text-white min-h-screen relative font-sans selection:bg-[#ff00ff]/30 selection:text-white">
+    
+    <TypographyScene client:load />
+
+    <!-- Pointer events none so scroll passes through to R3F ScrollControls -->
+    <div class="fixed inset-0 z-10 pointer-events-none mix-blend-difference">
+      <header class="p-8 flex justify-between items-center w-full">
+        <div class="font-display text-xl font-bold tracking-widest">NXRA</div>
+        <div class="font-mono text-xs uppercase tracking-widest text-zinc-400">Scroll Down ↓</div>
+      </header>
+
+      <!-- Absolute positioned text that aligns with the scroll pages -->
+      <div class="absolute top-[50vh] left-12 md:left-24 max-w-2xl transform -translate-y-1/2">
+        <h2 class="text-4xl md:text-6xl font-black mb-6">Redefining the DOM.</h2>
+        <p class="text-lg md:text-xl font-mono text-zinc-400">We break out of standard HTML constraints.</p>
+      </div>
+
+      <div class="absolute top-[150vh] right-12 md:right-24 max-w-2xl transform -translate-y-1/2 text-right">
+        <h2 class="text-4xl md:text-6xl font-black mb-6">Backend Brutality.</h2>
+        <p class="text-lg md:text-xl font-mono text-zinc-400">Underneath the WebGL sits a fortress of Go and PostgreSQL.</p>
+      </div>
+
+      <div class="absolute top-[250vh] left-12 md:left-24 max-w-2xl transform -translate-y-1/2">
+        <h2 class="text-4xl md:text-6xl font-black mb-6 text-[#ff00ff]">0ms Latency.</h2>
+        <p class="text-lg md:text-xl font-mono text-zinc-400">Deployed to the edge. Instantly available worldwide.</p>
+      </div>
+
+      <div class="absolute top-[350vh] left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-center w-full px-4 pointer-events-auto">
+        <h2 class="text-6xl md:text-9xl font-black mb-12">Engage.</h2>
+        <a href="mailto:hello@nexora.mn" class="px-12 py-6 border-2 border-white hover:bg-white hover:text-black transition-colors rounded-full font-bold uppercase tracking-widest text-lg inline-block mix-blend-normal">
+          Start Project
+        </a>
+      </div>
+    </div>
+  </div>
+</Layout>

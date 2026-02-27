@@ -1,0 +1,597 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Nexora - Code from the Land of Eternal Blue Sky" description="Premium software development from Ulaanbaatar, Mongolia. Warm, reliable, worldwide." theme="light">
+
+  <!-- Topographic Background -->
+  <div class="topo-bg fixed inset-0 pointer-events-none z-0"></div>
+
+  <!-- Navigation -->
+  <nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50">
+    <div class="flex items-center gap-8 px-8 py-3 rounded-full bg-[#f5f0eb]/70 backdrop-blur-xl border border-[#d6cec4]/40 shadow-[0_8px_32px_-8px_rgba(180,83,9,0.08)]">
+      <a href="#top" class="font-display text-lg tracking-tight text-stone-900 italic">Nexora</a>
+      <div class="hidden md:flex items-center gap-6">
+        <a href="#work" class="text-sm text-stone-500 hover:text-[#b45309] transition-colors duration-300">Work</a>
+        <a href="#process" class="text-sm text-stone-500 hover:text-[#b45309] transition-colors duration-300">Process</a>
+        <a href="#about" class="text-sm text-stone-500 hover:text-[#b45309] transition-colors duration-300">About</a>
+        <a href="#contact" class="text-sm text-stone-500 hover:text-[#b45309] transition-colors duration-300">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="top" class="relative min-h-[100dvh] flex items-center z-10" style="background-color: #f5f0eb;">
+    <div class="max-w-[1300px] mx-auto px-6 py-28 md:py-40">
+      <div class="max-w-[800px]">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#b45309]/8 mb-8 anim-fade-up">
+          <span class="w-1.5 h-1.5 rounded-full bg-[#166534]"></span>
+          <span class="text-xs font-mono text-[#b45309] tracking-wide uppercase">Ulaanbaatar, Mongolia</span>
+        </div>
+        <h1 class="font-display text-5xl md:text-7xl lg:text-8xl tracking-tight leading-[0.9] text-stone-900 mb-8 anim-fade-up anim-delay-1">
+          Code from the land<br />of eternal blue sky.
+        </h1>
+        <p class="text-stone-600 text-lg leading-relaxed max-w-[55ch] mb-12 anim-fade-up anim-delay-2">
+          We are a software development collective rooted in Ulaanbaatar. We craft systems 
+          with the same patience and precision the steppe demands -- deliberate, resilient, 
+          built to endure.
+        </p>
+        <a href="#work" class="group inline-flex items-center gap-3 text-[#b45309] font-medium anim-fade-up anim-delay-3">
+          <span>See our work</span>
+          <svg class="w-4 h-4 transition-transform duration-500 group-hover:translate-y-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Selected Work - Sticky Scroll Stack -->
+  <section id="work" class="relative z-10 py-28 md:py-40" style="background-color: #f5f0eb;">
+    <div class="max-w-[1300px] mx-auto px-6">
+      <div class="mb-16">
+        <span class="text-xs font-mono text-[#b45309] tracking-wide uppercase mb-3 block">Selected Work</span>
+        <h2 class="font-display text-4xl md:text-5xl tracking-tight leading-[0.9] text-stone-900">Projects that matter</h2>
+      </div>
+
+      <div class="sticky-stack-container">
+        <!-- Project 1 -->
+        <div class="sticky-card" style="--card-index: 0;">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-0 rounded-[1.5rem] overflow-hidden bg-white shadow-[0_20px_60px_-15px_rgba(180,83,9,0.12)]">
+            <div class="aspect-[16/10] md:aspect-auto">
+              <img src="https://picsum.photos/seed/mongolia-plains/800/500" alt="Nomad Analytics dashboard" class="w-full h-full object-cover" loading="lazy" />
+            </div>
+            <div class="p-8 md:p-12 flex flex-col justify-center">
+              <span class="text-xs font-mono text-[#b45309] tracking-wide uppercase mb-2">01 -- Pastoral IoT</span>
+              <h3 class="font-display text-2xl md:text-3xl tracking-tight text-stone-900 mb-4">Nomad Analytics</h3>
+              <p class="text-stone-600 leading-relaxed mb-6 max-w-[45ch]">
+                Real-time livestock monitoring across the Mongolian steppe. Satellite-connected sensors 
+                track herd health, location, and weather conditions for nomadic herders.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span class="px-3 py-1 text-xs font-mono rounded-full bg-stone-100 text-stone-600">React</span>
+                <span class="px-3 py-1 text-xs font-mono rounded-full bg-stone-100 text-stone-600">Go</span>
+                <span class="px-3 py-1 text-xs font-mono rounded-full bg-stone-100 text-stone-600">InfluxDB</span>
+                <span class="px-3 py-1 text-xs font-mono rounded-full bg-stone-100 text-stone-600">MQTT</span>
+              </div>
+              <div class="pt-6 border-t border-stone-200">
+                <span class="font-mono text-2xl text-[#b45309] font-semibold">340K</span>
+                <span class="text-stone-500 text-sm ml-2">animals tracked across 12 provinces</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="sticky-card" style="--card-index: 1;">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-0 rounded-[1.5rem] overflow-hidden bg-white shadow-[0_20px_60px_-15px_rgba(180,83,9,0.12)]">
+            <div class="aspect-[16/10] md:aspect-auto">
+              <img src="https://picsum.photos/seed/tengri-sky/800/500" alt="Tengri Cloud platform" class="w-full h-full object-cover" loading="lazy" />
+            </div>
+            <div class="p-8 md:p-12 flex flex-col justify-center">
+              <span class="text-xs font-mono text-[#b45309] tracking-wide uppercase mb-2">02 -- Cloud Infrastructure</span>
+              <h3 class="font-display text-2xl md:text-3xl tracking-tight text-stone-900 mb-4">Tengri Cloud</h3>
+              <p class="text-stone-600 leading-relaxed mb-6 max-w-[45ch]">
+                Multi-tenant cloud infrastructure purpose-built for Central Asian markets. 
+                Low-latency edge nodes from Ulaanbaatar to Almaty, Tashkent, and beyond.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span class="px-3 py-1 text-xs font-mono rounded-full bg-stone-100 text-stone-600">Kubernetes</span>
+                <span class="px-3 py-1 text-xs font-mono rounded-full bg-stone-100 text-stone-600">Terraform</span>
+                <span class="px-3 py-1 text-xs font-mono rounded-full bg-stone-100 text-stone-600">PostgreSQL</span>
+              </div>
+              <div class="pt-6 border-t border-stone-200">
+                <span class="font-mono text-2xl text-[#b45309] font-semibold">2,800</span>
+                <span class="text-stone-500 text-sm ml-2">businesses served across the region</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="sticky-card" style="--card-index: 2;">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-0 rounded-[1.5rem] overflow-hidden bg-white shadow-[0_20px_60px_-15px_rgba(180,83,9,0.12)]">
+            <div class="aspect-[16/10] md:aspect-auto">
+              <img src="https://picsum.photos/seed/cashmere-goat/800/500" alt="Steppe Protocol interface" class="w-full h-full object-cover" loading="lazy" />
+            </div>
+            <div class="p-8 md:p-12 flex flex-col justify-center">
+              <span class="text-xs font-mono text-[#b45309] tracking-wide uppercase mb-2">03 -- Supply Chain</span>
+              <h3 class="font-display text-2xl md:text-3xl tracking-tight text-stone-900 mb-4">Steppe Protocol</h3>
+              <p class="text-stone-600 leading-relaxed mb-6 max-w-[45ch]">
+                Blockchain-verified provenance for Mongolian cashmere. Every fiber traced from goat 
+                to garment, giving luxury brands full supply chain transparency.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span class="px-3 py-1 text-xs font-mono rounded-full bg-stone-100 text-stone-600">Rust</span>
+                <span class="px-3 py-1 text-xs font-mono rounded-full bg-stone-100 text-stone-600">Solana</span>
+                <span class="px-3 py-1 text-xs font-mono rounded-full bg-stone-100 text-stone-600">GraphQL</span>
+              </div>
+              <div class="pt-6 border-t border-stone-200">
+                <span class="font-mono text-2xl text-[#b45309] font-semibold">$18M</span>
+                <span class="text-stone-500 text-sm ml-2">in verified cashmere exports</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="sticky-card" style="--card-index: 3;">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-0 rounded-[1.5rem] overflow-hidden bg-white shadow-[0_20px_60px_-15px_rgba(180,83,9,0.12)]">
+            <div class="aspect-[16/10] md:aspect-auto">
+              <img src="https://picsum.photos/seed/silk-road/800/500" alt="Khaan Commerce platform" class="w-full h-full object-cover" loading="lazy" />
+            </div>
+            <div class="p-8 md:p-12 flex flex-col justify-center">
+              <span class="text-xs font-mono text-[#b45309] tracking-wide uppercase mb-2">04 -- B2B Marketplace</span>
+              <h3 class="font-display text-2xl md:text-3xl tracking-tight text-stone-900 mb-4">Khaan Commerce</h3>
+              <p class="text-stone-600 leading-relaxed mb-6 max-w-[45ch]">
+                Cross-border B2B marketplace connecting Mongolian manufacturers -- cashmere, copper, 
+                rare earth -- with global buyers. Real-time pricing, logistics, and compliance.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span class="px-3 py-1 text-xs font-mono rounded-full bg-stone-100 text-stone-600">Vue</span>
+                <span class="px-3 py-1 text-xs font-mono rounded-full bg-stone-100 text-stone-600">Node.js</span>
+                <span class="px-3 py-1 text-xs font-mono rounded-full bg-stone-100 text-stone-600">Elasticsearch</span>
+              </div>
+              <div class="pt-6 border-t border-stone-200">
+                <span class="font-mono text-2xl text-[#b45309] font-semibold">450+</span>
+                <span class="text-stone-500 text-sm ml-2">manufacturers connected globally</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="sticky-card" style="--card-index: 4;">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-0 rounded-[1.5rem] overflow-hidden bg-white shadow-[0_20px_60px_-15px_rgba(180,83,9,0.12)]">
+            <div class="aspect-[16/10] md:aspect-auto">
+              <img src="https://picsum.photos/seed/mongolian-ger/800/500" alt="Ger OS interface" class="w-full h-full object-cover" loading="lazy" />
+            </div>
+            <div class="p-8 md:p-12 flex flex-col justify-center">
+              <span class="text-xs font-mono text-[#b45309] tracking-wide uppercase mb-2">05 -- Smart Home</span>
+              <h3 class="font-display text-2xl md:text-3xl tracking-tight text-stone-900 mb-4">Ger OS</h3>
+              <p class="text-stone-600 leading-relaxed mb-6 max-w-[45ch]">
+                Smart home automation designed for the Mongolian ger. Solar power management, 
+                temperature regulation, and connectivity in remote locations where traditional 
+                smart home solutions fail.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span class="px-3 py-1 text-xs font-mono rounded-full bg-stone-100 text-stone-600">Flutter</span>
+                <span class="px-3 py-1 text-xs font-mono rounded-full bg-stone-100 text-stone-600">MQTT</span>
+                <span class="px-3 py-1 text-xs font-mono rounded-full bg-stone-100 text-stone-600">Edge Computing</span>
+              </div>
+              <div class="pt-6 border-t border-stone-200">
+                <span class="font-mono text-2xl text-[#b45309] font-semibold">1,200</span>
+                <span class="text-stone-500 text-sm ml-2">smart homes deployed across rural Mongolia</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process / Timeline -->
+  <section id="process" class="relative z-10 py-28 md:py-40" style="background-color: #ede8e1;">
+    <div class="max-w-[1300px] mx-auto px-6">
+      <div class="mb-20">
+        <span class="text-xs font-mono text-[#b45309] tracking-wide uppercase mb-3 block">Our Process</span>
+        <h2 class="font-display text-4xl md:text-5xl tracking-tight leading-[0.9] text-stone-900">How we work</h2>
+      </div>
+
+      <div class="timeline-container">
+        <!-- Step 1 -->
+        <div class="timeline-item">
+          <div class="timeline-node">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-content">
+            <span class="font-mono text-xs text-[#b45309] uppercase tracking-wide">Phase 01</span>
+            <h3 class="font-display text-2xl tracking-tight text-stone-900 mt-2 mb-3">Listen</h3>
+            <p class="text-stone-600 leading-relaxed max-w-[50ch]">
+              We spend more time understanding your problem than most agencies spend building. 
+              Deep discovery sessions, stakeholder interviews, and technical audits 
+              before a single line of code.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="timeline-item">
+          <div class="timeline-node">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-content">
+            <span class="font-mono text-xs text-[#b45309] uppercase tracking-wide">Phase 02</span>
+            <h3 class="font-display text-2xl tracking-tight text-stone-900 mt-2 mb-3">Map</h3>
+            <p class="text-stone-600 leading-relaxed max-w-[50ch]">
+              Architecture documents, data flow diagrams, and infrastructure blueprints. 
+              We map every dependency, every edge case, every failure mode. 
+              Then we review it with you until it feels inevitable.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="timeline-item">
+          <div class="timeline-node">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-content">
+            <span class="font-mono text-xs text-[#b45309] uppercase tracking-wide">Phase 03</span>
+            <h3 class="font-display text-2xl tracking-tight text-stone-900 mt-2 mb-3">Build</h3>
+            <p class="text-stone-600 leading-relaxed max-w-[50ch]">
+              Two-week sprints with weekly demo calls. You see working software every 
+              seven days. No vanishing acts, no surprises. We ship increments, 
+              not promises.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="timeline-item">
+          <div class="timeline-node">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-content">
+            <span class="font-mono text-xs text-[#b45309] uppercase tracking-wide">Phase 04</span>
+            <h3 class="font-display text-2xl tracking-tight text-stone-900 mt-2 mb-3">Ship</h3>
+            <p class="text-stone-600 leading-relaxed max-w-[50ch]">
+              CI/CD pipelines, infrastructure-as-code, monitoring dashboards. 
+              We don't just deploy -- we instrument. Every service has health checks, 
+              alerts, and runbooks from day one.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="timeline-item">
+          <div class="timeline-node">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-content">
+            <span class="font-mono text-xs text-[#b45309] uppercase tracking-wide">Phase 05</span>
+            <h3 class="font-display text-2xl tracking-tight text-stone-900 mt-2 mb-3">Grow</h3>
+            <p class="text-stone-600 leading-relaxed max-w-[50ch]">
+              Post-launch optimization, performance tuning, and feature iteration. 
+              We stick around. Most of our clients have been with us for over two years.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="relative z-10 py-28 md:py-40" style="background-color: #f5f0eb;">
+    <div class="max-w-[1300px] mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-[1fr_0.8fr] gap-16 md:gap-24 items-center">
+        <div>
+          <span class="text-xs font-mono text-[#b45309] tracking-wide uppercase mb-3 block">About Us</span>
+          <h2 class="font-display text-4xl md:text-5xl tracking-tight leading-[0.9] text-stone-900 mb-8">
+            From Ulaanbaatar<br />to the world
+          </h2>
+          <div class="space-y-6 text-stone-600 leading-relaxed max-w-[55ch]">
+            <p>
+              Mongolia sits at UTC+8 -- between European evenings and American mornings. 
+              When your Berlin team signs off, we're deep in our most productive hours. 
+              When your New York team wakes up, our code reviews are waiting.
+            </p>
+            <p>
+              Ulaanbaatar has quietly become a hub for technical talent. A generation of 
+              engineers trained at top Mongolian and international universities, shaped by 
+              a culture that values resourcefulness above all else. When you grow up on the 
+              steppe, you learn to build things that work in any condition.
+            </p>
+            <p>
+              We combine world-class engineering with rates that make long-term partnerships 
+              sustainable. Not cheap -- efficient. Every dollar you spend with us goes further 
+              because we've optimized for output, not overhead.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-3 gap-8 mt-12 pt-12 border-t border-stone-300/50">
+            <div>
+              <span class="font-mono text-3xl text-[#b45309] font-semibold">47</span>
+              <p class="text-stone-500 text-sm mt-1">projects delivered</p>
+            </div>
+            <div>
+              <span class="font-mono text-3xl text-[#b45309] font-semibold">12</span>
+              <p class="text-stone-500 text-sm mt-1">countries served</p>
+            </div>
+            <div>
+              <span class="font-mono text-3xl text-[#b45309] font-semibold">99.7%</span>
+              <p class="text-stone-500 text-sm mt-1">average uptime</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="rounded-[1.5rem] overflow-hidden shadow-[0_20px_60px_-15px_rgba(180,83,9,0.12)]">
+          <img src="https://picsum.photos/seed/ulaanbaatar-city/600/800" alt="Ulaanbaatar cityscape" class="w-full h-full object-cover" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="relative z-10 py-28 md:py-40" style="background-color: #ede8e1;">
+    <div class="max-w-[1300px] mx-auto px-6">
+      <div class="mb-16">
+        <span class="text-xs font-mono text-[#b45309] tracking-wide uppercase mb-3 block">Testimonials</span>
+        <h2 class="font-display text-4xl md:text-5xl tracking-tight leading-[0.9] text-stone-900">What they say</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="p-8 md:p-10 rounded-[1.5rem] bg-[#f5f0eb]">
+          <svg class="w-8 h-8 text-[#b45309]/30 mb-6" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+          </svg>
+          <p class="text-stone-700 text-lg leading-relaxed mb-8">
+            "Nexora delivered our fintech platform in half the time we budgeted. Their 
+            architecture decisions were remarkably mature -- we haven't had to refactor 
+            a single core service in eighteen months. That almost never happens."
+          </p>
+          <div>
+            <p class="font-display text-stone-900 font-semibold">Batbold Enkhtur</p>
+            <p class="text-stone-500 text-sm">CTO, Mongol Fintech</p>
+          </div>
+        </div>
+
+        <div class="md:mt-12 p-8 md:p-10 rounded-[1.5rem] bg-[#f5f0eb]">
+          <svg class="w-8 h-8 text-[#b45309]/30 mb-6" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+          </svg>
+          <p class="text-stone-700 text-lg leading-relaxed mb-8">
+            "What impressed me most was how deeply they understood the cashmere industry. 
+            They didn't just build software -- they spent weeks learning our supply chain 
+            before proposing a solution. The result speaks for itself."
+          </p>
+          <div>
+            <p class="font-display text-stone-900 font-semibold">Sarangerel Dorj</p>
+            <p class="text-stone-500 text-sm">Founder, Gobi Textiles</p>
+          </div>
+        </div>
+
+        <div class="md:col-span-2 md:max-w-[600px] p-8 md:p-10 rounded-[1.5rem] bg-[#f5f0eb]">
+          <svg class="w-8 h-8 text-[#b45309]/30 mb-6" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+          </svg>
+          <p class="text-stone-700 text-lg leading-relaxed mb-8">
+            "The timezone overlap is genuinely a superpower. We're in Stockholm, so their 
+            working hours bridge our afternoon and the next morning perfectly. Async 
+            communication with Nexora is smoother than sync calls with local vendors."
+          </p>
+          <div>
+            <p class="font-display text-stone-900 font-semibold">Marcus Webb</p>
+            <p class="text-stone-500 text-sm">VP Engineering, Nordic SaaS Co</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Contact -->
+  <section id="contact" class="relative z-10 py-28 md:py-40" style="background-color: #e8e0d6;">
+    <div class="max-w-[1300px] mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-[1fr_1fr] gap-16 md:gap-24">
+        <div>
+          <h2 class="font-display text-4xl md:text-5xl tracking-tight leading-[0.9] text-stone-900 mb-6">
+            Let's start a<br />conversation.
+          </h2>
+          <p class="text-stone-600 leading-relaxed max-w-[50ch] mb-8">
+            Tell us about what you're building. We'll get back to you within a business day 
+            with an honest assessment of how we can help -- or a referral to someone who can.
+          </p>
+          <div class="space-y-4 text-stone-500 text-sm font-mono">
+            <p>hello@nexora.mn</p>
+            <p>+976 7011 2847</p>
+            <p>Ulaanbaatar, Mongolia // UTC+8</p>
+          </div>
+        </div>
+
+        <form class="space-y-6" onsubmit="event.preventDefault();">
+          <div>
+            <label class="block text-sm text-stone-700 mb-2">Your name</label>
+            <input type="text" placeholder="What should we call you?" class="w-full px-5 py-3.5 rounded-xl bg-white/80 border border-stone-300/50 text-stone-900 placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-[#b45309]/30 focus:border-[#b45309]/50 transition-all" />
+          </div>
+          <div>
+            <label class="block text-sm text-stone-700 mb-2">Email</label>
+            <input type="email" placeholder="you@company.com" class="w-full px-5 py-3.5 rounded-xl bg-white/80 border border-stone-300/50 text-stone-900 placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-[#b45309]/30 focus:border-[#b45309]/50 transition-all" />
+          </div>
+          <div>
+            <label class="block text-sm text-stone-700 mb-2">What are you building?</label>
+            <textarea rows="4" placeholder="A brief overview of your project, goals, and timeline..." class="w-full px-5 py-3.5 rounded-xl bg-white/80 border border-stone-300/50 text-stone-900 placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-[#b45309]/30 focus:border-[#b45309]/50 transition-all resize-none"></textarea>
+          </div>
+          <button type="submit" class="px-8 py-3.5 rounded-xl bg-[#b45309] text-white font-medium transition-all duration-200 hover:bg-[#92400e] active:scale-[0.98] shadow-[0_8px_24px_-8px_rgba(180,83,9,0.3)]">
+            Send message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="relative z-10 py-16 bg-stone-900 text-stone-400">
+    <div class="max-w-[1300px] mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+        <div>
+          <p class="font-display text-lg text-stone-200 italic mb-4">Nexora</p>
+          <p class="text-sm leading-relaxed max-w-[35ch]">
+            Software development collective<br />
+            Ulaanbaatar, Mongolia<br />
+            UTC+8
+          </p>
+        </div>
+        <div>
+          <p class="text-stone-300 text-sm font-medium mb-4 uppercase tracking-wide">Services</p>
+          <ul class="space-y-2 text-sm">
+            <li>Custom Software Development</li>
+            <li>API Architecture</li>
+            <li>Cloud Infrastructure</li>
+            <li>Mobile Applications</li>
+            <li>Data Engineering</li>
+          </ul>
+        </div>
+        <div>
+          <p class="text-stone-300 text-sm font-medium mb-4 uppercase tracking-wide">Connect</p>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#" class="hover:text-[#b45309] transition-colors">GitHub</a></li>
+            <li><a href="#" class="hover:text-[#b45309] transition-colors">LinkedIn</a></li>
+            <li><a href="#" class="hover:text-[#b45309] transition-colors">Twitter / X</a></li>
+            <li><a href="mailto:hello@nexora.mn" class="hover:text-[#b45309] transition-colors">hello@nexora.mn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-8 border-t border-stone-800 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+        <p class="text-xs text-stone-500">Powered by Mongolian grit and good coffee.</p>
+        <p class="text-xs text-stone-600 font-mono">47.9214 N, 106.9055 E</p>
+      </div>
+    </div>
+  </footer>
+
+</Layout>
+
+<style>
+  /* Topographic background */
+  .topo-bg {
+    background-image:
+      radial-gradient(circle at 20% 30%, rgba(180, 83, 9, 0.02) 0%, transparent 50%),
+      radial-gradient(circle at 80% 70%, rgba(22, 101, 52, 0.015) 0%, transparent 50%),
+      repeating-radial-gradient(circle at 50% 50%, transparent 0px, transparent 40px, rgba(180, 83, 9, 0.012) 41px, transparent 42px),
+      repeating-radial-gradient(circle at 30% 70%, transparent 0px, transparent 60px, rgba(180, 83, 9, 0.008) 61px, transparent 62px),
+      repeating-radial-gradient(circle at 70% 30%, transparent 0px, transparent 80px, rgba(180, 83, 9, 0.006) 81px, transparent 82px);
+  }
+
+  /* Fade-in-up animation */
+  .anim-fade-up {
+    opacity: 0;
+    transform: translateY(24px);
+    animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .anim-delay-1 { animation-delay: 0.15s; }
+  .anim-delay-2 { animation-delay: 0.3s; }
+  .anim-delay-3 { animation-delay: 0.45s; }
+
+  @keyframes fadeInUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Sticky scroll stack */
+  .sticky-stack-container {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .sticky-card {
+    position: sticky;
+    top: calc(80px + var(--card-index, 0) * 12px);
+    z-index: calc(var(--card-index, 0) + 1);
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  @media (max-width: 767px) {
+    .sticky-card {
+      position: relative;
+      top: auto;
+    }
+  }
+
+  /* Timeline */
+  .timeline-container {
+    position: relative;
+    padding-left: 48px;
+  }
+
+  .timeline-container::before {
+    content: '';
+    position: absolute;
+    left: 11px;
+    top: 8px;
+    bottom: 8px;
+    width: 1px;
+    background: linear-gradient(to bottom, #b45309, rgba(180, 83, 9, 0.1));
+  }
+
+  .timeline-item {
+    position: relative;
+    padding-bottom: 48px;
+  }
+
+  .timeline-item:last-child {
+    padding-bottom: 0;
+  }
+
+  .timeline-node {
+    position: absolute;
+    left: -48px;
+    top: 6px;
+  }
+
+  .timeline-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #b45309;
+    border: 3px solid #ede8e1;
+    position: relative;
+    left: 4px;
+  }
+
+  .timeline-dot::after {
+    content: '';
+    position: absolute;
+    inset: -4px;
+    border-radius: 50%;
+    border: 1px solid rgba(180, 83, 9, 0.2);
+  }
+
+  /* Scroll-driven animations (progressive enhancement) */
+  @supports (animation-timeline: view()) {
+    .timeline-item {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: scrollFadeIn 0.6s ease forwards;
+      animation-timeline: view();
+      animation-range: entry 0% entry 40%;
+    }
+
+    .sticky-card {
+      opacity: 0;
+      transform: translateY(30px);
+      animation: scrollFadeIn 0.8s ease forwards;
+      animation-timeline: view();
+      animation-range: entry 0% entry 30%;
+    }
+
+    @keyframes scrollFadeIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  }
+</style>

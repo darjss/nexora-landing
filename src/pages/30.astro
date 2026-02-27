@@ -1,0 +1,45 @@
+---
+import Layout from '../layouts/Layout.astro';
+import TerminalScene from '../components/TerminalScene.jsx';
+---
+
+<Layout title="Nexora | Root Access" theme="dark">
+  <div class="bg-[#050505] text-[#00ff00] min-h-[100dvh] relative font-mono selection:bg-[#00ff00]/30 selection:text-white overflow-hidden">
+    
+    <TerminalScene client:load />
+
+    <!-- Scanline Overlay -->
+    <div class="fixed inset-0 z-10 pointer-events-none opacity-20 bg-[linear-gradient(rgba(0,255,0,0)_50%,rgba(0,0,0,0.5)_50%),linear-gradient(90deg,rgba(255,0,0,0.06),rgba(0,255,0,0.02),rgba(0,0,255,0.06))] bg-[size:100%_4px,3px_100%]"></div>
+
+    <main class="relative z-20 min-h-[100dvh] p-8 md:p-16 flex flex-col justify-between pointer-events-none">
+      
+      <header class="flex justify-between items-start w-full text-xs md:text-sm">
+        <div>
+          <p>Login: root@nexora.mn</p>
+          <p>Last login: {new Date().toUTCString()}</p>
+        </div>
+        <div class="text-right">
+          <p>SYSTEM: ONLINE</p>
+          <p>LOAD: 0.01 0.05 0.04</p>
+        </div>
+      </header>
+
+      <div class="max-w-2xl pointer-events-auto bg-black/80 p-6 border border-[#00ff00]/30 backdrop-blur-sm">
+        <p class="mb-4">root@nexora:~# cat description.txt</p>
+        <p class="text-white mb-6">
+          Nexora is a highly specialized engineering team. We don't use templates. We don't write bloatware. We ship raw, optimized, highly secure applications for companies that demand performance.
+        </p>
+        <p class="mb-4">root@nexora:~# ls -la /projects</p>
+        <ul class="text-white space-y-2 mb-6">
+          <li class="hover:text-[#00ff00] cursor-pointer transition-colors">drwxr-xr-x 2 root root 4096 Feb 26 10:00 <a href="#">quantum_pay</a></li>
+          <li class="hover:text-[#00ff00] cursor-pointer transition-colors">drwxr-xr-x 2 root root 4096 Feb 25 14:30 <a href="#">atlas_logistics</a></li>
+          <li class="hover:text-[#00ff00] cursor-pointer transition-colors">drwxr-xr-x 2 root root 4096 Feb 20 09:15 <a href="#">synapse_ai</a></li>
+        </ul>
+        <p class="mb-4 flex items-center">
+          root@nexora:~# <span class="w-2 h-4 bg-[#00ff00] ml-2 animate-pulse"></span>
+        </p>
+      </div>
+
+    </main>
+  </div>
+</Layout>

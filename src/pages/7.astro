@@ -1,0 +1,139 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Nexora | Advanced Systems" theme="dark">
+
+  <div class="bg-[#050505] text-zinc-300 scroll-smooth selection:bg-orange-500/30 overflow-x-hidden">
+
+    <!-- Grid Background -->
+    <div class="fixed inset-0 z-[0] pointer-events-none opacity-[0.03]" 
+         style="background-image: linear-gradient(#ffffff 1px, transparent 1px), linear-gradient(90deg, #ffffff 1px, transparent 1px); background-size: 64px 64px;">
+    </div>
+
+    <!-- Glowing Orb -->
+    <div class="fixed top-[-20%] right-[-10%] w-[800px] h-[800px] rounded-full bg-orange-500/10 blur-[120px] pointer-events-none z-[0]"></div>
+
+    <nav class="border-b border-zinc-800/50 backdrop-blur-md sticky top-0 z-50">
+      <div class="max-w-[1400px] mx-auto px-6 md:px-12 h-20 flex justify-between items-center">
+        <div class="flex items-center gap-4">
+          <div class="w-8 h-8 rounded bg-gradient-to-br from-orange-400 to-orange-600"></div>
+          <span class="text-xl font-bold tracking-tight text-white">NEXORA</span>
+        </div>
+        <div class="hidden md:flex gap-8 text-sm font-medium text-zinc-400">
+          <a href="#" class="hover:text-white transition-colors">Services</a>
+          <a href="#" class="hover:text-white transition-colors">Architecture</a>
+          <a href="#" class="hover:text-white transition-colors">Metrics</a>
+        </div>
+        <button class="text-sm font-mono font-bold text-orange-400 uppercase tracking-widest border border-orange-500/30 px-6 py-2 rounded hover:bg-orange-500/10 active:scale-[0.98] transition-colors">
+          INIT_SYSTEM
+        </button>
+      </div>
+    </nav>
+
+    <main class="max-w-[1400px] mx-auto px-6 md:px-12 py-24 relative z-10">
+      
+      <!-- Hero -->
+      <section class="mb-32">
+        <div class="flex flex-col items-start gap-6 animate-stagger-1">
+          <div class="font-mono text-sm text-zinc-500 uppercase tracking-widest border border-zinc-800 px-4 py-2 rounded-sm bg-zinc-900/50">
+            [SYS_STATUS: ONLINE]
+          </div>
+          <h1 class="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-white leading-[1.1] max-w-4xl">
+            Engineer the <br/>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-amber-600">impossible.</span>
+          </h1>
+          <p class="text-lg md:text-xl text-zinc-400 max-w-2xl font-light mt-4">
+            We are the black-ops software team for visionary startups. Complex architectures, hyper-optimized conversions, and fluid interfaces built for the modern web.
+          </p>
+          <div class="flex gap-4 mt-8">
+            <button class="bg-white text-black px-8 py-4 font-bold rounded-sm hover:bg-zinc-200 active:scale-[0.98] transition-colors">
+              Deploy Vision
+            </button>
+            <button class="px-8 py-4 font-bold text-white border border-zinc-800 rounded-sm hover:border-zinc-600 active:scale-[0.98] transition-colors">
+              View Specs
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Data Cockpit -->
+      <section class="border-t border-zinc-800/50 pt-24">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-0 border-l border-zinc-800/50">
+          
+          <!-- Column 1 -->
+          <div class="border-r border-zinc-800/50 p-8 md:p-12 hover:bg-zinc-900/20 transition-colors duration-500 group relative">
+            <div class="absolute top-0 left-0 w-full h-[1px] bg-orange-500/0 group-hover:bg-orange-500/50 transition-colors duration-500"></div>
+            <div class="font-mono text-4xl text-white mb-4">01.</div>
+            <h3 class="text-2xl font-bold text-white mb-4">Deep Architecture</h3>
+            <p class="text-zinc-400 leading-relaxed">
+              We design scalable microservices and monolithic structures tailored strictly to your data flow. No generic templates.
+            </p>
+          </div>
+
+          <!-- Column 2 -->
+          <div class="border-r border-zinc-800/50 p-8 md:p-12 hover:bg-zinc-900/20 transition-colors duration-500 group relative">
+            <div class="absolute top-0 left-0 w-full h-[1px] bg-orange-500/0 group-hover:bg-orange-500/50 transition-colors duration-500"></div>
+            <div class="font-mono text-4xl text-white mb-4">02.</div>
+            <h3 class="text-2xl font-bold text-white mb-4">Fluid Interfaces</h3>
+            <p class="text-zinc-400 leading-relaxed">
+              Hardware-accelerated animations and mathematically perfect layouts. We respect the 60fps rule globally.
+            </p>
+          </div>
+
+          <!-- Column 3 -->
+          <div class="border-r border-zinc-800/50 p-8 md:p-12 hover:bg-zinc-900/20 transition-colors duration-500 group relative">
+            <div class="absolute top-0 left-0 w-full h-[1px] bg-orange-500/0 group-hover:bg-orange-500/50 transition-colors duration-500"></div>
+            <div class="font-mono text-4xl text-white mb-4">03.</div>
+            <h3 class="text-2xl font-bold text-white mb-4">Conversion Logic</h3>
+            <p class="text-zinc-400 leading-relaxed">
+              Every pixel is mapped to user psychology. We don't guess; we test and enforce high-converting paths.
+            </p>
+          </div>
+
+        </div>
+      </section>
+      
+      <!-- Metrics Strip -->
+      <section class="mt-24 border border-zinc-800/50 rounded-sm bg-zinc-900/10 backdrop-blur-sm overflow-hidden flex flex-col md:flex-row divide-y md:divide-y-0 md:divide-x divide-zinc-800/50">
+        <div class="p-8 flex-1 flex items-center justify-between group">
+          <span class="text-zinc-500 uppercase font-mono text-sm group-hover:text-orange-400 transition-colors">Uptime</span>
+          <span class="text-3xl text-white font-mono">99.999%</span>
+        </div>
+        <div class="p-8 flex-1 flex items-center justify-between group">
+          <span class="text-zinc-500 uppercase font-mono text-sm group-hover:text-orange-400 transition-colors">Latency</span>
+          <span class="text-3xl text-white font-mono">&lt; 12ms</span>
+        </div>
+        <div class="p-8 flex-1 flex items-center justify-between group">
+          <span class="text-zinc-500 uppercase font-mono text-sm group-hover:text-orange-400 transition-colors">Success Rate</span>
+          <span class="text-3xl text-white font-mono">98.4%</span>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+</Layout>
+
+<style>
+  .animate-stagger-1 > * {
+    opacity: 0;
+    animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+  .animate-stagger-1 > *:nth-child(1) { animation-delay: 100ms; }
+  .animate-stagger-1 > *:nth-child(2) { animation-delay: 200ms; }
+  .animate-stagger-1 > *:nth-child(3) { animation-delay: 300ms; }
+  .animate-stagger-1 > *:nth-child(4) { animation-delay: 400ms; }
+
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+</style>

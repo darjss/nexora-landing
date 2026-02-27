@@ -1,0 +1,33 @@
+{
+  "type": "module",
+  "name": "nexora-landing",
+  "version": "0.0.1",
+  "scripts": {
+    "astro": "astro",
+    "build": "astro check && astro build",
+    "deploy": "alchemy deploy",
+    "destroy": "alchemy destroy",
+    "dev": "alchemy dev",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.6",
+    "@astrojs/react": "^4.4.2",
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.5.0",
+    "@tailwindcss/vite": "^4.2.1",
+    "astro": "^5.10.0",
+    "framer-motion": "^12.34.3",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "tailwindcss": "^4.2.1",
+    "three": "^0.183.1"
+  },
+  "devDependencies": {
+    "@astrojs/cloudflare": "^12.6.0",
+    "@cloudflare/workers-types": "^4.20250805.0",
+    "alchemy": "0.87.0",
+    "miniflare": "^4.20250617.3",
+    "typescript": "^5.9.3"
+  }
+}

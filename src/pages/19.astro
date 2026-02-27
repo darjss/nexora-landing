@@ -1,0 +1,230 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Nexora | Infinite Wireframe" theme="dark">
+  <div class="bg-black text-white font-sans min-h-[100dvh] relative overflow-x-hidden selection:bg-fuchsia-500/40 selection:text-fuchsia-100">
+    
+    <!-- ThreeJS Tunnel Background -->
+    <div id="three-tunnel" class="fixed inset-0 z-0 pointer-events-none"></div>
+
+    <!-- UI Gradient Overlays to ensure text readability -->
+    <div class="fixed inset-0 z-0 pointer-events-none bg-gradient-to-b from-black via-transparent to-black opacity-80"></div>
+    <div class="fixed inset-0 z-0 pointer-events-none bg-[radial-gradient(ellipse_at_center,transparent_0%,black_100%)]"></div>
+
+    <main class="relative z-10 px-6 md:px-12 max-w-[1200px] mx-auto py-24 md:py-40">
+      
+      <!-- Intro / Hero -->
+      <section class="mb-40">
+        <div class="inline-flex items-center gap-3 px-4 py-2 border border-fuchsia-500/30 rounded-full bg-fuchsia-500/10 backdrop-blur-md mb-8">
+          <span class="text-fuchsia-400 font-mono text-xs tracking-widest uppercase">NEXORA / 2026</span>
+        </div>
+        <h1 class="text-6xl md:text-8xl lg:text-[7rem] font-black font-display tracking-tighter leading-[0.9] mb-10 text-transparent bg-clip-text bg-gradient-to-b from-white to-zinc-500">
+          Accelerate.<br/>Deploy.<br/>Dominate.
+        </h1>
+        <p class="text-xl md:text-2xl text-zinc-400 font-light max-w-2xl leading-relaxed mb-12">
+          We are the technical engine behind fast-growing startups and enterprises. Building hyper-performant web applications from Ulaanbaatar to the world.
+        </p>
+        <button class="px-10 py-5 bg-fuchsia-600 hover:bg-fuchsia-500 text-white font-bold tracking-widest uppercase text-sm transition-all hover:scale-105 hover:shadow-[0_0_40px_-10px_rgba(217,70,239,0.5)]">
+          Initialize Project
+        </button>
+      </section>
+
+      <!-- Massive Metric Blocks -->
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-40">
+        <div class="p-12 border border-white/10 bg-black/60 backdrop-blur-xl group hover:border-fuchsia-500/50 transition-colors">
+          <h3 class="text-zinc-500 font-mono text-sm uppercase tracking-widest mb-6">Performance Matrix</h3>
+          <div class="text-7xl md:text-8xl font-black text-white mb-4 group-hover:text-fuchsia-400 transition-colors">100/100</div>
+          <p class="text-zinc-400 leading-relaxed text-lg">Perfect Lighthouse scores are our baseline. We utilize static generation and edge-caching to deliver sub-100ms response times globally.</p>
+        </div>
+        <div class="p-12 border border-white/10 bg-black/60 backdrop-blur-xl group hover:border-fuchsia-500/50 transition-colors">
+          <h3 class="text-zinc-500 font-mono text-sm uppercase tracking-widest mb-6">System Architecture</h3>
+          <div class="text-7xl md:text-8xl font-black text-white mb-4 group-hover:text-fuchsia-400 transition-colors">Zero</div>
+          <p class="text-zinc-400 leading-relaxed text-lg">Zero downtime deployments. We build CI/CD pipelines that ensure seamless updates and impenetrable security for your mission-critical data.</p>
+        </div>
+      </section>
+
+      <!-- Deep Dive: The Stack -->
+      <section class="mb-40 p-12 md:p-20 border border-white/10 bg-black/80 backdrop-blur-2xl">
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 gap-8">
+          <div>
+            <h2 class="text-5xl md:text-6xl font-display font-black mb-4">The Nexora Stack</h2>
+            <p class="text-xl text-zinc-400 max-w-xl">We don't chase trends; we use battle-tested, modern tools to build software that outlasts the competition.</p>
+          </div>
+          <a href="#" class="font-mono text-fuchsia-400 hover:text-fuchsia-300 uppercase tracking-widest text-sm border-b border-fuchsia-500/30 pb-1">View Documentation</a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-y-12 gap-x-8">
+          <div>
+            <h4 class="text-2xl font-bold mb-4 flex items-center gap-3">
+              <span class="w-3 h-3 bg-fuchsia-500 block"></span> Frontend
+            </h4>
+            <p class="text-zinc-400 mb-6 leading-relaxed">Next.js and Astro for unparalleled speed. React for complex state management. Tailwind for absolute CSS control. Three.js for spatial computing.</p>
+          </div>
+          <div>
+            <h4 class="text-2xl font-bold mb-4 flex items-center gap-3">
+              <span class="w-3 h-3 bg-fuchsia-500 block"></span> Backend
+            </h4>
+            <p class="text-zinc-400 mb-6 leading-relaxed">Node.js and Go for high-throughput APIs. PostgreSQL for relational integrity. Redis for instant caching. GraphQL for flexible data querying.</p>
+          </div>
+          <div>
+            <h4 class="text-2xl font-bold mb-4 flex items-center gap-3">
+              <span class="w-3 h-3 bg-fuchsia-500 block"></span> Cloud/Ops
+            </h4>
+            <p class="text-zinc-400 mb-6 leading-relaxed">Vercel and AWS for edge-optimized hosting. Docker for containerization. GitHub Actions for continuous delivery and automated testing.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonial Block -->
+      <section class="mb-40 relative">
+        <div class="absolute -left-12 top-0 text-[15rem] font-serif text-white/5 leading-none">"</div>
+        <div class="relative z-10 px-8 border-l-4 border-fuchsia-500">
+          <p class="text-2xl md:text-4xl text-zinc-300 font-light leading-relaxed mb-8">
+            "Nexora completely rebuilt our core application in half the time we expected. The new platform handles 5x the traffic with zero latency spikes. They are absolute technical beasts."
+          </p>
+          <div class="flex items-center gap-4">
+            <div class="w-16 h-16 bg-zinc-800 rounded-full overflow-hidden">
+               <img src="https://picsum.photos/seed/face1/200/200" alt="Client" class="w-full h-full object-cover grayscale" />
+            </div>
+            <div>
+              <div class="text-white font-bold text-lg">Marcus Vance</div>
+              <div class="text-fuchsia-400 font-mono text-sm">CTO, Krios Logistics</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Huge Footer -->
+      <footer class="border-t border-white/10 pt-20">
+        <h2 class="text-6xl md:text-[6rem] font-display font-black leading-none mb-12">Let's Build.</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-12 mb-20">
+          <div class="md:col-span-8">
+            <p class="text-2xl text-zinc-400 leading-relaxed max-w-2xl mb-8">
+              Based in Ulaanbaatar. Partnering with visionary companies worldwide. Drop us a line with your project details and technical requirements.
+            </p>
+            <a href="mailto:hello@nexora.mn" class="text-4xl md:text-5xl text-fuchsia-500 hover:text-fuchsia-400 font-bold transition-colors">hello@nexora.mn</a>
+          </div>
+          <div class="md:col-span-4 flex flex-col gap-4 font-mono text-sm text-zinc-500 uppercase tracking-widest">
+            <a href="#" class="hover:text-white transition-colors">Twitter // X</a>
+            <a href="#" class="hover:text-white transition-colors">LinkedIn</a>
+            <a href="#" class="hover:text-white transition-colors">GitHub</a>
+            <a href="#" class="hover:text-white transition-colors mt-8">Privacy Policy</a>
+          </div>
+        </div>
+        
+        <div class="text-xs font-mono text-zinc-700 flex justify-between">
+          <span>&copy; 2026 NEXORA SYS</span>
+          <span>47.9212° N, 106.9186° E</span>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+</Layout>
+
+<script>
+  import * as THREE from 'three';
+
+  const initTunnel = () => {
+    const container = document.getElementById('three-tunnel');
+    if (!container) return;
+
+    const scene = new THREE.Scene();
+    scene.fog = new THREE.FogExp2(0x000000, 0.015);
+
+    const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 1, 1000);
+    camera.position.z = 0;
+
+    const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    container.appendChild(renderer.domElement);
+
+    // Create a wireframe tunnel (Cylinder)
+    const points = [];
+    for (let i = 0; i < 10; i++) {
+        points.push(new THREE.Vector2(Math.sin(i * 0.2) * 10 + 20, (i - 5) * 10));
+    }
+    
+    // Extrude along a path
+    class CustomCurve extends THREE.Curve {
+        constructor() {
+            super();
+        }
+        getPoint(t, optionalTarget = new THREE.Vector3()) {
+            // A long winding path
+            const tx = Math.cos(2 * Math.PI * t) * 20;
+            const ty = Math.sin(2 * Math.PI * t) * 20;
+            const tz = -t * 500; // go deep into Z
+            return optionalTarget.set(tx, ty, tz);
+        }
+    }
+
+    const path = new CustomCurve();
+    const geometry = new THREE.TubeGeometry(path, 150, 10, 16, false);
+    
+    const material = new THREE.MeshBasicMaterial({ 
+        color: 0xd946ef, // Fuchsia 500
+        wireframe: true,
+        transparent: true,
+        opacity: 0.15
+    });
+    
+    const tube = new THREE.Mesh(geometry, material);
+    scene.add(tube);
+
+    // Floating particles
+    const particlesGeo = new THREE.BufferGeometry();
+    const particlesCount = 1000;
+    const posArray = new Float32Array(particlesCount * 3);
+    for(let i=0; i<particlesCount*3; i+=3) {
+        posArray[i] = (Math.random() - 0.5) * 100;
+        posArray[i+1] = (Math.random() - 0.5) * 100;
+        posArray[i+2] = -Math.random() * 500;
+    }
+    particlesGeo.setAttribute('position', new THREE.BufferAttribute(posArray, 3));
+    const particleMat = new THREE.PointsMaterial({
+        size: 0.5,
+        color: 0xffffff,
+        transparent: true,
+        opacity: 0.5
+    });
+    const particles = new THREE.Points(particlesGeo, particleMat);
+    scene.add(particles);
+
+    // Animation Loop
+    let scrollY = 0;
+    window.addEventListener('scroll', () => {
+        scrollY = window.scrollY;
+    });
+
+    const clock = new THREE.Clock();
+
+    const animate = () => {
+        requestAnimationFrame(animate);
+        const t = clock.getElapsedTime();
+
+        // Move camera through the tunnel based on time and scroll
+        const camZ = -(t * 10 + scrollY * 0.1) % 500;
+        camera.position.z = camZ;
+        
+        // Gentle sway
+        camera.position.x = Math.sin(t * 0.5) * 2;
+        camera.position.y = Math.cos(t * 0.4) * 2;
+
+        renderer.render(scene, camera);
+    };
+
+    animate();
+
+    window.addEventListener('resize', () => {
+        camera.aspect = window.innerWidth / window.innerHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+  };
+
+  initTunnel();
+</script>
