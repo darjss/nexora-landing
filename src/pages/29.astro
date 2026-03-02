@@ -3,42 +3,531 @@ import Layout from '../layouts/Layout.astro';
 import GlassScene from '../components/GlassScene.jsx';
 ---
 
-<Layout title="Nexora | Clarity" theme="light">
-  <div class="bg-[#d4d4d8] text-zinc-900 min-h-[100dvh] relative font-sans selection:bg-indigo-500/20 selection:text-indigo-900 overflow-hidden">
-    
-    <GlassScene client:load />
+<Layout title="Nexora | Software Development" theme="light">
+  <div class="bg-zinc-50 text-zinc-900 relative font-sans selection:bg-teal-600/20 selection:text-teal-900 overflow-hidden">
 
-    <!-- UI Overlay -->
-    <div class="relative z-10 min-h-[100dvh] flex flex-col justify-between p-8 md:p-16 pointer-events-none mix-blend-multiply">
-      
-      <header class="grid grid-cols-3 items-start w-full font-mono text-sm uppercase tracking-widest text-zinc-600 pointer-events-auto">
-        <div>
-          <div class="text-zinc-900 font-bold mb-2">Nexora</div>
-          Software Dev
-        </div>
-        <div class="text-center">
-          <div class="text-zinc-900 font-bold mb-2">Location</div>
-          Ulaanbaatar
-        </div>
-        <div class="text-right">
-          <button class="hover:text-indigo-600 transition-colors">Menu +</button>
-        </div>
-      </header>
+    <!-- Hero Section with 3D -->
+    <div class="relative min-h-[100dvh]">
+      <GlassScene client:load />
 
-      <main class="grid grid-cols-1 md:grid-cols-12 gap-8 w-full items-end pointer-events-auto">
-        <div class="md:col-span-4">
-          <h2 class="text-3xl font-display font-bold mb-4 text-zinc-900">Absolute Clarity.</h2>
-          <p class="text-zinc-600 leading-relaxed">
-            We build software architectures that are fully transparent, highly performant, and beautifully refractive. We strip away the unnecessary until only pure function remains.
+      <div class="relative z-10 min-h-[100dvh] flex flex-col justify-between p-8 md:p-16 pointer-events-none">
+
+        <header class="grid grid-cols-3 items-start w-full font-mono text-sm uppercase tracking-widest text-zinc-600 pointer-events-auto">
+          <div>
+            <div class="text-zinc-900 font-bold mb-2">nxra.</div>
+            Software Dev
+          </div>
+          <div class="text-center">
+            <div class="text-zinc-900 font-bold mb-2">Location</div>
+            Ulaanbaatar
+          </div>
+          <div class="text-right">
+            <a href="#services" class="hover:text-teal-700 transition-colors">Menu +</a>
+          </div>
+        </header>
+
+        <main class="grid grid-cols-1 md:grid-cols-12 gap-8 w-full items-end pointer-events-auto">
+          <div class="md:col-span-4">
+            <h2 class="text-3xl font-display font-bold mb-4 text-zinc-900">Absolute Clarity.</h2>
+            <p class="text-zinc-600 leading-relaxed">
+              We build software architectures that are fully transparent, highly performant, and beautifully refractive. We strip away the unnecessary until only pure function remains.
+            </p>
+          </div>
+          <div class="md:col-span-4 md:col-start-9 text-right">
+            <a href="#contact" class="inline-flex items-center justify-center w-32 h-32 rounded-full border border-zinc-900 text-zinc-900 hover:bg-zinc-900 hover:text-white transition-colors uppercase tracking-widest text-xs font-bold active:scale-[0.97]">
+              Explore
+            </a>
+          </div>
+        </main>
+
+      </div>
+    </div>
+
+    <!-- Services Section -->
+    <section id="services" class="relative z-10 bg-zinc-100 border-t border-zinc-200" aria-labelledby="services-heading">
+      <div class="max-w-[1400px] mx-auto px-6 md:px-16 py-20 md:py-28">
+        
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 mb-14">
+          <div class="md:col-span-5">
+            <p class="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-3">Services</p>
+            <h2 id="services-heading" class="text-3xl md:text-4xl font-display font-bold text-zinc-900 tracking-tight leading-[1.15]">
+              Technical delivery for product teams
+            </h2>
+          </div>
+          <p class="md:col-span-5 md:col-start-8 text-zinc-600 leading-relaxed self-end">
+            Architecture to deployment. We execute the build so you stay focused on product direction.
           </p>
         </div>
-        <div class="md:col-span-4 md:col-start-9 text-right">
-          <a href="#" class="inline-flex items-center justify-center w-32 h-32 rounded-full border border-zinc-900 text-zinc-900 hover:bg-zinc-900 hover:text-white transition-colors uppercase tracking-widest text-xs font-bold">
-            Explore
-          </a>
-        </div>
-      </main>
 
-    </div>
+        <div class="border-t border-zinc-200">
+          <article class="grid grid-cols-1 md:grid-cols-[3rem_1fr_minmax(120px,0.4fr)] gap-4 md:gap-6 py-8 border-b border-zinc-200 group">
+            <p class="font-mono text-sm text-zinc-400">01</p>
+            <div>
+              <h3 class="text-xl font-display font-semibold text-zinc-900 mb-2 group-hover:text-teal-700 transition-colors">Full-Stack Development</h3>
+              <p class="text-zinc-600 leading-relaxed max-w-[50ch]">React, Next.js, and Astro frontends with Node, Go, or Python APIs. Stack selected for your constraints.</p>
+            </div>
+            <ul class="text-sm text-zinc-500 space-y-1 font-mono md:text-right self-center">
+              <li>React / Next / Astro</li>
+              <li>Node / Go / Python</li>
+              <li>Postgres / Redis</li>
+            </ul>
+          </article>
+
+          <article class="grid grid-cols-1 md:grid-cols-[3rem_1fr_minmax(120px,0.4fr)] gap-4 md:gap-6 py-8 border-b border-zinc-200 group">
+            <p class="font-mono text-sm text-zinc-400">02</p>
+            <div>
+              <h3 class="text-xl font-display font-semibold text-zinc-900 mb-2 group-hover:text-teal-700 transition-colors">API Design</h3>
+              <p class="text-zinc-600 leading-relaxed max-w-[50ch]">REST and GraphQL with auth, rate limits, and docs from day one. Clean contracts for frontend and mobile.</p>
+            </div>
+            <ul class="text-sm text-zinc-500 space-y-1 font-mono md:text-right self-center">
+              <li>REST / GraphQL</li>
+              <li>OAuth / JWT</li>
+              <li>OpenAPI</li>
+            </ul>
+          </article>
+
+          <article class="grid grid-cols-1 md:grid-cols-[3rem_1fr_minmax(120px,0.4fr)] gap-4 md:gap-6 py-8 border-b border-zinc-200 group">
+            <p class="font-mono text-sm text-zinc-400">03</p>
+            <div>
+              <h3 class="text-xl font-display font-semibold text-zinc-900 mb-2 group-hover:text-teal-700 transition-colors">Infrastructure</h3>
+              <p class="text-zinc-600 leading-relaxed max-w-[50ch]">CI/CD pipelines, container orchestration, and edge deployments. Global availability, minimal cold starts.</p>
+            </div>
+            <ul class="text-sm text-zinc-500 space-y-1 font-mono md:text-right self-center">
+              <li>Docker / K8s</li>
+              <li>Vercel / Cloudflare</li>
+              <li>GitHub Actions</li>
+            </ul>
+          </article>
+
+          <article class="grid grid-cols-1 md:grid-cols-[3rem_1fr_minmax(120px,0.4fr)] gap-4 md:gap-6 py-8 group">
+            <p class="font-mono text-sm text-zinc-400">04</p>
+            <div>
+              <h3 class="text-xl font-display font-semibold text-zinc-900 mb-2 group-hover:text-teal-700 transition-colors">Interface Engineering</h3>
+              <p class="text-zinc-600 leading-relaxed max-w-[50ch]">Pixel-accurate implementation with motion, accessibility compliance, and scalable component architecture.</p>
+            </div>
+            <ul class="text-sm text-zinc-500 space-y-1 font-mono md:text-right self-center">
+              <li>Tailwind / Motion</li>
+              <li>Radix / shadcn</li>
+              <li>WCAG 2.1 AA</li>
+            </ul>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work" class="relative z-10 bg-zinc-900" aria-labelledby="work-heading">
+      <div class="max-w-[1400px] mx-auto px-6 md:px-16 py-20 md:py-28">
+        
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 mb-14">
+          <div class="md:col-span-5">
+            <p class="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-3">Selected Work</p>
+            <h2 id="work-heading" class="text-3xl md:text-4xl font-display font-bold text-white tracking-tight leading-[1.15]">
+              Products in production
+            </h2>
+          </div>
+          <p class="md:col-span-5 md:col-start-8 text-zinc-400 leading-relaxed self-end">
+            Strategy, build, and deployment for teams shipping real products to real users.
+          </p>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          
+          <!-- Featured Project -->
+          <article class="lg:col-span-7 group">
+            <div class="h-full rounded-2xl overflow-hidden bg-zinc-800 border border-zinc-700/50">
+              <div class="aspect-[16/10] relative overflow-hidden">
+                <img 
+                  src="https://picsum.photos/seed/nxra-tarialan/1400/875" 
+                  alt="Investment application dashboard showing onboarding progress and document status"
+                  class="w-full h-full object-cover opacity-60 group-hover:opacity-75 group-hover:scale-[1.02] transition-all duration-500"
+                  loading="lazy"
+                  width="1400"
+                  height="875"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-zinc-900 via-zinc-900/50 to-transparent"></div>
+              </div>
+              <div class="p-6 md:p-8 -mt-16 relative">
+                <p class="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-2">Fintech</p>
+                <h3 class="text-2xl md:text-3xl font-display font-bold text-white mb-3 tracking-tight">Tarialan Capital</h3>
+                <p class="text-zinc-400 leading-relaxed mb-5 max-w-[45ch]">
+                  Onboarding rebuild with guided application flow, document management, and real-time status tracking.
+                </p>
+                <div class="flex items-center gap-5 pt-4 border-t border-zinc-700/50">
+                  <div>
+                    <p class="font-mono text-xl text-teal-400">61.9%</p>
+                    <p class="font-mono text-[10px] text-zinc-500 uppercase tracking-widest mt-0.5">Completion</p>
+                  </div>
+                  <div class="w-px h-8 bg-zinc-700/50"></div>
+                  <div>
+                    <p class="font-mono text-xl text-white">+23.5%</p>
+                    <p class="font-mono text-[10px] text-zinc-500 uppercase tracking-widest mt-0.5">vs. previous</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Side Stack -->
+          <div class="lg:col-span-5 grid grid-cols-1 gap-6">
+            
+            <article class="group">
+              <div class="h-full rounded-2xl bg-zinc-800 border border-zinc-700/50 p-6 md:p-8 flex flex-col justify-between hover:border-zinc-600 transition-colors">
+                <div>
+                  <p class="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-2">Operations</p>
+                  <h3 class="text-xl font-display font-semibold text-white mb-2 group-hover:text-teal-400 transition-colors">Aldar Field Ops</h3>
+                  <p class="text-zinc-400 leading-relaxed text-sm">
+                    Internal CRM handling proposals, milestone billing, and client communication across 12 accounts.
+                  </p>
+                </div>
+                <div class="mt-5 pt-4 border-t border-zinc-700/50">
+                  <p class="font-mono text-lg text-teal-400">-27.5%</p>
+                  <p class="font-mono text-[10px] text-zinc-500 uppercase tracking-widest mt-0.5">Time to invoice</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="group">
+              <div class="h-full rounded-2xl bg-zinc-800 border border-zinc-700/50 p-6 md:p-8 flex flex-col justify-between hover:border-zinc-600 transition-colors">
+                <div>
+                  <p class="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-2">Content</p>
+                  <h3 class="text-xl font-display font-semibold text-white mb-2 group-hover:text-teal-400 transition-colors">Munkh Advisory</h3>
+                  <p class="text-zinc-400 leading-relaxed text-sm">
+                    Bilingual publishing system with role-based editing, lead capture, and automated sequences.
+                  </p>
+                </div>
+                <div class="mt-5 pt-4 border-t border-zinc-700/50">
+                  <p class="font-mono text-lg text-teal-400">+46.8%</p>
+                  <p class="font-mono text-[10px] text-zinc-500 uppercase tracking-widest mt-0.5">Organic leads</p>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- Additional Projects Row -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-6">
+          <article class="group rounded-2xl bg-zinc-800 border border-zinc-700/50 p-6 hover:border-zinc-600 transition-colors">
+            <p class="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-2">E-Commerce</p>
+            <h3 class="text-lg font-display font-semibold text-white mb-2 group-hover:text-teal-400 transition-colors">Gobi Cashmere</h3>
+            <p class="text-zinc-400 leading-relaxed text-sm mb-4">
+              Headless commerce with inventory sync and multi-currency checkout.
+            </p>
+            <p class="font-mono text-sm text-teal-400">+34.2% conversion</p>
+          </article>
+
+          <article class="group rounded-2xl bg-zinc-800 border border-zinc-700/50 p-6 hover:border-zinc-600 transition-colors">
+            <p class="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-2">Healthcare</p>
+            <h3 class="text-lg font-display font-semibold text-white mb-2 group-hover:text-teal-400 transition-colors">Intermed Clinic</h3>
+            <p class="text-zinc-400 leading-relaxed text-sm mb-4">
+              Patient portal with booking, lab results, and secure messaging.
+            </p>
+            <p class="font-mono text-sm text-teal-400">12k+ monthly users</p>
+          </article>
+
+          <article class="group rounded-2xl bg-zinc-800 border border-zinc-700/50 p-6 hover:border-zinc-600 transition-colors sm:col-span-2 lg:col-span-1">
+            <p class="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-2">Logistics</p>
+            <h3 class="text-lg font-display font-semibold text-white mb-2 group-hover:text-teal-400 transition-colors">Khulan Freight</h3>
+            <p class="text-zinc-400 leading-relaxed text-sm mb-4">
+              Real-time shipment tracking with driver app and notifications.
+            </p>
+            <p class="font-mono text-sm text-teal-400">-41% support tickets</p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="relative z-10 bg-zinc-50" aria-labelledby="pricing-heading">
+      <div class="max-w-[1400px] mx-auto px-6 md:px-16 py-20 md:py-28">
+        
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 mb-14">
+          <div class="md:col-span-5">
+            <p class="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-3">Pricing</p>
+            <h2 id="pricing-heading" class="text-3xl md:text-4xl font-display font-bold text-zinc-900 tracking-tight leading-[1.15]">
+              Two ways to work
+            </h2>
+          </div>
+          <p class="md:col-span-5 md:col-start-8 text-zinc-600 leading-relaxed self-end">
+            Choose the structure that fits your roadmap. Both include source code ownership and documentation.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          
+          <!-- Launch Sprint -->
+          <article class="rounded-2xl bg-white border border-zinc-200 p-6 md:p-8 shadow-[0_1px_3px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_24px_-8px_rgba(0,0,0,0.08)] transition-shadow duration-300" aria-labelledby="sprint-heading">
+            <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4 mb-6">
+              <div>
+                <p class="font-mono text-xs uppercase tracking-widest text-teal-600 mb-2">Recommended</p>
+                <h3 id="sprint-heading" class="text-2xl font-display font-bold text-zinc-900 tracking-tight">Launch Sprint</h3>
+                <p class="text-zinc-500 text-sm mt-1">Fixed-scope product build</p>
+              </div>
+              <div class="sm:text-right">
+                <p class="font-mono text-2xl text-zinc-900">$3,800</p>
+                <p class="font-mono text-xs text-zinc-500 uppercase tracking-widest mt-0.5">starting</p>
+              </div>
+            </div>
+            
+            <p class="text-zinc-600 leading-relaxed mb-6">
+              Complete web product from strategy to launch. Includes design, development, deployment, and 30-day support.
+            </p>
+            
+            <div class="border-t border-zinc-200 pt-6">
+              <p class="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-4">Deliverables</p>
+              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm text-zinc-700">
+                <li class="flex items-center gap-2.5">
+                  <span class="w-1 h-1 rounded-full bg-teal-600 flex-shrink-0"></span>
+                  3-6 week delivery
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="w-1 h-1 rounded-full bg-teal-600 flex-shrink-0"></span>
+                  Full source code
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="w-1 h-1 rounded-full bg-teal-600 flex-shrink-0"></span>
+                  Design system
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="w-1 h-1 rounded-full bg-teal-600 flex-shrink-0"></span>
+                  Analytics setup
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="w-1 h-1 rounded-full bg-teal-600 flex-shrink-0"></span>
+                  30-day support
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="w-1 h-1 rounded-full bg-teal-600 flex-shrink-0"></span>
+                  Documentation
+                </li>
+              </ul>
+            </div>
+
+            <a 
+              href="#contact" 
+              class="mt-6 inline-flex items-center justify-center w-full rounded-lg bg-zinc-900 text-white py-3.5 text-sm font-semibold transition-all duration-200 hover:bg-zinc-800 focus:outline-none focus:ring-2 focus:ring-zinc-900 focus:ring-offset-2 active:scale-[0.98]"
+            >
+              Start a Sprint
+            </a>
+          </article>
+
+          <!-- Growth Retainer -->
+          <article class="rounded-2xl bg-zinc-900 border border-zinc-800 p-6 md:p-8" aria-labelledby="retainer-heading">
+            <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4 mb-6">
+              <div>
+                <p class="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-2">Ongoing</p>
+                <h3 id="retainer-heading" class="text-2xl font-display font-bold text-white tracking-tight">Growth Retainer</h3>
+                <p class="text-zinc-500 text-sm mt-1">Monthly development hours</p>
+              </div>
+              <div class="sm:text-right">
+                <p class="font-mono text-2xl text-teal-400">$2,400</p>
+                <p class="font-mono text-xs text-zinc-500 uppercase tracking-widest mt-0.5">per month</p>
+              </div>
+            </div>
+            
+            <p class="text-zinc-400 leading-relaxed mb-6">
+              Continuous development capacity for feature work, maintenance, and technical iteration. Flexible priority queue.
+            </p>
+            
+            <div class="border-t border-zinc-800 pt-6">
+              <p class="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-4">Includes</p>
+              <ul class="space-y-2.5 text-sm text-zinc-400">
+                <li class="flex items-center gap-2.5">
+                  <span class="w-1 h-1 rounded-full bg-teal-500 flex-shrink-0"></span>
+                  40+ hours monthly
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="w-1 h-1 rounded-full bg-teal-500 flex-shrink-0"></span>
+                  Weekly progress updates
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="w-1 h-1 rounded-full bg-teal-500 flex-shrink-0"></span>
+                  Priority communication
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="w-1 h-1 rounded-full bg-teal-500 flex-shrink-0"></span>
+                  Unused hours rollover
+                </li>
+              </ul>
+            </div>
+
+            <a 
+              href="#contact" 
+              class="mt-6 inline-flex items-center justify-center w-full rounded-lg bg-white text-zinc-900 py-3.5 text-sm font-semibold transition-all duration-200 hover:bg-zinc-100 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-zinc-900 active:scale-[0.98]"
+            >
+              Book a Retainer
+            </a>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="relative z-10 bg-zinc-100 border-t border-zinc-200" aria-labelledby="contact-heading">
+      <div class="max-w-[1400px] mx-auto px-6 md:px-16 py-20 md:py-28">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
+          
+          <!-- Left Column -->
+          <div class="lg:col-span-5">
+            <p class="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-3">Contact</p>
+            <h2 id="contact-heading" class="text-3xl md:text-4xl font-display font-bold text-zinc-900 tracking-tight leading-[1.15] mb-5">
+              Start a project
+            </h2>
+            <p class="text-zinc-600 leading-relaxed mb-8 max-w-[38ch]">
+              Share your requirements and timeline. We respond within one business day with a structured scope proposal.
+            </p>
+            
+            <div class="space-y-5">
+              <div class="border-t border-zinc-200 pt-5">
+                <p class="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-1.5">Email</p>
+                <a 
+                  href="mailto:hello@nexora.mn" 
+                  class="text-xl text-zinc-900 hover:text-teal-700 transition-colors font-display focus:outline-none focus:text-teal-700"
+                >
+                  hello@nexora.mn
+                </a>
+              </div>
+              <div class="border-t border-zinc-200 pt-5">
+                <p class="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-1.5">Next availability</p>
+                <p class="text-xl text-zinc-900 font-display">March 2026</p>
+              </div>
+              <div class="border-t border-zinc-200 pt-5">
+                <p class="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-1.5">Response time</p>
+                <p class="text-xl text-zinc-900 font-display">Within 24 hours</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form -->
+          <div class="lg:col-span-6 lg:col-start-7">
+            <form 
+              class="rounded-2xl bg-white border border-zinc-200 p-6 md:p-8 shadow-[0_1px_3px_rgba(0,0,0,0.04)]"
+              aria-label="Contact form"
+            >
+              <div class="space-y-5">
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="name" class="text-sm text-zinc-700 mb-1.5 block font-medium">Name</label>
+                    <input 
+                      type="text" 
+                      id="name"
+                      name="name" 
+                      required
+                      autocomplete="name"
+                      class="w-full rounded-lg border border-zinc-200 bg-white px-3.5 py-2.5 text-sm text-zinc-900 placeholder:text-zinc-400 outline-none transition-colors focus:border-zinc-900 focus:ring-1 focus:ring-zinc-900/10" 
+                      placeholder="Your name"
+                    />
+                  </div>
+
+                  <div>
+                    <label for="email" class="text-sm text-zinc-700 mb-1.5 block font-medium">Email</label>
+                    <input 
+                      type="email" 
+                      id="email"
+                      name="email" 
+                      required
+                      autocomplete="email"
+                      class="w-full rounded-lg border border-zinc-200 bg-white px-3.5 py-2.5 text-sm text-zinc-900 placeholder:text-zinc-400 outline-none transition-colors focus:border-zinc-900 focus:ring-1 focus:ring-zinc-900/10" 
+                      placeholder="you@company.com"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="company" class="text-sm text-zinc-700 mb-1.5 block font-medium">
+                    Company <span class="text-zinc-400 font-normal">(optional)</span>
+                  </label>
+                  <input 
+                    type="text" 
+                    id="company"
+                    name="company" 
+                    autocomplete="organization"
+                    class="w-full rounded-lg border border-zinc-200 bg-white px-3.5 py-2.5 text-sm text-zinc-900 placeholder:text-zinc-400 outline-none transition-colors focus:border-zinc-900 focus:ring-1 focus:ring-zinc-900/10" 
+                    placeholder="Company name"
+                  />
+                </div>
+
+                <div>
+                  <label for="brief" class="text-sm text-zinc-700 mb-1.5 block font-medium">Project details</label>
+                  <textarea 
+                    id="brief"
+                    name="brief" 
+                    rows="4" 
+                    required
+                    class="w-full rounded-lg border border-zinc-200 bg-white px-3.5 py-2.5 text-sm text-zinc-900 placeholder:text-zinc-400 outline-none transition-colors focus:border-zinc-900 focus:ring-1 focus:ring-zinc-900/10 resize-none" 
+                    placeholder="Describe your project, timeline, and goals..."
+                  ></textarea>
+                  <p class="text-xs text-zinc-500 mt-1.5">Include budget range if known.</p>
+                </div>
+
+                <fieldset>
+                  <legend class="text-sm text-zinc-700 mb-2.5 font-medium">Engagement type</legend>
+                  <div class="grid grid-cols-2 gap-3">
+                    <label class="flex items-center gap-2.5 rounded-lg border border-zinc-200 bg-white px-3.5 py-2.5 cursor-pointer hover:border-zinc-300 has-[:checked]:border-zinc-900 has-[:checked]:bg-zinc-50 transition-colors">
+                      <input 
+                        type="radio" 
+                        name="engagement" 
+                        value="sprint" 
+                        class="w-3.5 h-3.5 text-zinc-900 border-zinc-300 focus:ring-zinc-900 focus:ring-offset-0"
+                      />
+                      <span class="text-sm text-zinc-700">Sprint</span>
+                    </label>
+                    <label class="flex items-center gap-2.5 rounded-lg border border-zinc-200 bg-white px-3.5 py-2.5 cursor-pointer hover:border-zinc-300 has-[:checked]:border-zinc-900 has-[:checked]:bg-zinc-50 transition-colors">
+                      <input 
+                        type="radio" 
+                        name="engagement" 
+                        value="retainer" 
+                        class="w-3.5 h-3.5 text-zinc-900 border-zinc-300 focus:ring-zinc-900 focus:ring-offset-0"
+                      />
+                      <span class="text-sm text-zinc-700">Retainer</span>
+                    </label>
+                  </div>
+                </fieldset>
+
+                <button 
+                  type="submit" 
+                  class="w-full rounded-lg bg-zinc-900 text-white py-3.5 text-sm font-semibold transition-all duration-200 hover:bg-zinc-800 focus:outline-none focus:ring-2 focus:ring-zinc-900 focus:ring-offset-2 active:scale-[0.98]"
+                >
+                  Send inquiry
+                </button>
+
+              </div>
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative z-10 bg-zinc-900" role="contentinfo">
+      <div class="max-w-[1400px] mx-auto px-6 md:px-16 py-10 md:py-14">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-end">
+          <div class="md:col-span-4">
+            <p class="font-mono text-sm uppercase tracking-widest text-zinc-400 mb-2">nxra.</p>
+            <p class="text-zinc-500 text-sm leading-relaxed max-w-[26ch]">Software development from Ulaanbaatar, Mongolia.</p>
+          </div>
+          <nav class="md:col-span-4 md:col-start-6" aria-label="Footer navigation">
+            <ul class="flex flex-wrap gap-x-5 gap-y-1.5 text-sm text-zinc-500">
+              <li><a href="#services" class="hover:text-white focus:text-white focus:outline-none transition-colors">Services</a></li>
+              <li><a href="#work" class="hover:text-white focus:text-white focus:outline-none transition-colors">Work</a></li>
+              <li><a href="#pricing" class="hover:text-white focus:text-white focus:outline-none transition-colors">Pricing</a></li>
+              <li><a href="#contact" class="hover:text-white focus:text-white focus:outline-none transition-colors">Contact</a></li>
+            </ul>
+          </nav>
+          <p class="md:col-span-2 md:col-start-11 text-sm text-zinc-600 font-mono md:text-right">2026 Nexora</p>
+        </div>
+      </div>
+    </footer>
+
   </div>
 </Layout>
